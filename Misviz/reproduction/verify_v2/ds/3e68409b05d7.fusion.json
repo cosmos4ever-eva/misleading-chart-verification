@@ -1,0 +1,33 @@
+{
+  "key": "57ca2068aa1d9f786fbbf71510b183037a3da88b1d558527738e18cd516a01f8",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The only connected lines are stacked-area boundaries over chronologically ordered weekly dates; no line connects unordered categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is the weekly date sequence from Aug 13, 17 through May 6, 18, which is chronological; uneven gaps do not constitute scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks run from 0 to 3200 in 200-unit increments with uniform physical spacing; no tick-to-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The stacked bands have varying thicknesses, but their labels are residence-hall names rather than magnitude values, so no printed value conflicts with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2132,
+    "completion_tokens": 161,
+    "total_tokens": 2293,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1876
+  },
+  "created": 1797754005
+}

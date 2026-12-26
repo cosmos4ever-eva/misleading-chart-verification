@@ -1,0 +1,109 @@
+{
+  "rectangles": [
+    {
+      "label": 0.88,
+      "center": 205.0,
+      "start": 252,
+      "length": 1466,
+      "thickness": 100,
+      "track_px": null,
+      "relative_gap_pp": 99.1
+    },
+    {
+      "label": 80.41,
+      "center": 499.5,
+      "start": 264,
+      "length": 155,
+      "thickness": 109,
+      "track_px": null,
+      "relative_gap_pp": -73.5
+    },
+    {
+      "label": 95.69,
+      "center": 693.0,
+      "start": 273,
+      "length": 153,
+      "thickness": 106,
+      "track_px": null,
+      "relative_gap_pp": -89.6
+    },
+    {
+      "label": 86.49,
+      "center": 787.0,
+      "start": 277,
+      "length": 269,
+      "thickness": 90,
+      "track_px": null,
+      "relative_gap_pp": -72.0
+    },
+    {
+      "label": 1.92,
+      "center": 974.0,
+      "start": 284,
+      "length": 63,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": 2.3
+    }
+  ],
+  "baseline_spread": 32,
+  "axis_origin": "left",
+  "axes": [
+    {
+      "axis": "x",
+      "values": [
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "locations": [
+        226,
+        305,
+        384,
+        463,
+        545,
+        626,
+        705,
+        785,
+        865
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        1.92,
+        4.1,
+        17.56
+      ],
+      "locations": [
+        595,
+        705,
+        811
+      ],
+      "unit": "%",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": true
+    }
+  ],
+  "size": [
+    1800,
+    1649
+  ],
+  "signals": {
+    "review": true,
+    "ratio": true,
+    "track": false,
+    "axis": true
+  }
+}

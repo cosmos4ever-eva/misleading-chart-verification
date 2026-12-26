@@ -1,0 +1,36 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "values": [
+      [
+        "July",
+        200
+      ],
+      [
+        "August",
+        400
+      ],
+      [
+        "September",
+        300
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Bars align with y-axis ticks; orange dashed Average line at 200 ignored as reference."
+  },
+  "usage": {
+    "prompt_tokens": 9492,
+    "total_tokens": 9547,
+    "completion_tokens": 55,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 9311,
+      "text_tokens": 181
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. ",
+  "elapsed": 6.76,
+  "attempt": 1
+}

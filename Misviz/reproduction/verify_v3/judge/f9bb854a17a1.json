@@ -1,0 +1,33 @@
+{
+  "key": "74294e73ce9e67f1f0f3da28dfd2fd83da08b9457b1b89ea1fd5fef9009052f7",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed values on the 0–3000 linear scale: 2555, 1825, and 1095 days are proportional to their heights, and the 15-day bar is near zero."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical tick labels 500, 1000, 1500, 2000, 2500, and 3000 are evenly spaced at about 80–81 px per 500 days."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at zero at the common bar baseline; the 500-day tick is the first labeled tick above it."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Values increase upward from 0 to 3000, consistent with conventional vertical bar-chart orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1371,
+    "completion_tokens": 170,
+    "total_tokens": 1541,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1243
+  },
+  "created": 1797754505
+}

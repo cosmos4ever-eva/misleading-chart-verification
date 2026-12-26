@@ -1,0 +1,89 @@
+{
+  "id": "d98a83aec36c",
+  "key": "75b977c60feabc3b945c8be1a1da8093b04ca342f45b48bdf70374e19b546017",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart with reference line",
+        "ticks": [
+          "1938",
+          "1941",
+          "1944",
+          "1947",
+          "1950",
+          "1953",
+          "1956",
+          "1959",
+          "1962",
+          "1965",
+          "1968",
+          "1971",
+          "1974",
+          "1977",
+          "1980",
+          "1983",
+          "1986",
+          "1989",
+          "1992",
+          "1995",
+          "1998",
+          "2001",
+          "2004",
+          "2007",
+          "2010"
+        ],
+        "positions": [
+          1938,
+          1941,
+          1944,
+          1947,
+          1950,
+          1953,
+          1956,
+          1959,
+          1962,
+          1965,
+          1968,
+          1971,
+          1974,
+          1977,
+          1980,
+          1983,
+          1986,
+          1989,
+          1992,
+          1995,
+          1998,
+          2001,
+          2004,
+          2007,
+          2010
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Blue bars for Min Wage are arranged chronologically from 1938 to 2010, with year labels increasing left to right; a horizontal red Poverty reference line sits near 22,000 from about 1959 onward.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 450,
+        "completion_tokens": 230,
+        "total_tokens": 680,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 450
+      },
+      "model": "deepseek-flash",
+      "created": 1797753459
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

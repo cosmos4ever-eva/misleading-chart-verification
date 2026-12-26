@@ -1,0 +1,26 @@
+{
+  "key": "14c4ef034edbb305ef82cdfaaf153396faa955fc7f40b6fc96044928452ae123",
+  "data": {
+    "axes": "none; single 90% donut infographic",
+    "suspects": [],
+    "evidence": "printed 90% in center and text; no bar or axis ticks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 65,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 331
+  },
+  "created": 1797754377
+}

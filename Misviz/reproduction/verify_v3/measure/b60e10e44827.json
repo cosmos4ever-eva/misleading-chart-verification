@@ -1,0 +1,62 @@
+{
+  "rectangles": [
+    {
+      "label": 7,
+      "center": 171.0,
+      "start": 106,
+      "length": 61,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": -0.7
+    },
+    {
+      "label": 7,
+      "center": 285.0,
+      "start": 106,
+      "length": 62,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": -0.5
+    },
+    {
+      "label": 9,
+      "center": 399.0,
+      "start": 106,
+      "length": 83,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 22,
+      "center": 513.0,
+      "start": 106,
+      "length": 199,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": -0.7
+    },
+    {
+      "label": 55,
+      "center": 627.0,
+      "start": 106,
+      "length": 506,
+      "thickness": 86,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    }
+  ],
+  "baseline_spread": 0,
+  "axis_origin": "bottom",
+  "axes": [],
+  "size": [
+    684,
+    784
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

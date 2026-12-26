@@ -1,0 +1,21 @@
+{
+  "id": "6eadcb8ce190",
+  "predicted_misleader": "no misleader",
+  "finish": "stop",
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 2359,
+    "completion_tokens": 4,
+    "total_tokens": 2363,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1970,
+      "text_tokens": 389,
+      "cached_tokens": 0
+    }
+  },
+  "sha": "20bdd492c974d0b5d3c2c55e88fcfcb04edb59399dd5c5e67b6fac7f7362ca86",
+  "created": 1797771598
+}

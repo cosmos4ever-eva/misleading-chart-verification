@@ -1,0 +1,20 @@
+{
+  "id": "2e47e262ee9a",
+  "model": "qwen3.8-omni-flash",
+  "predicted_misleader": "misrepresentation",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 800,
+    "total_tokens": 803,
+    "completion_tokens": 3,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 392,
+      "text_tokens": 408
+    },
+    "completion_tokens_details": {
+      "text_tokens": 3
+    }
+  },
+  "sha": "20bdd492c974d0b5d3c2c55e88fcfcb04edb59399dd5c5e67b6fac7f7362ca86"
+}

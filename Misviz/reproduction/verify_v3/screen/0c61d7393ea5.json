@@ -1,0 +1,26 @@
+{
+  "key": "9d924c35a48ca2e658a70d5fce0918f9c3e53fe7d28e1a3dcadb6fcb827cdc17",
+  "data": {
+    "axes": "Vertical percentage scale 0.0% to 3.0% in 0.5% ticks; zero baseline.",
+    "suspects": [],
+    "evidence": "Bar heights encode percentages; no individual bar labels are printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 78,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 322
+  },
+  "created": 1797754363
+}

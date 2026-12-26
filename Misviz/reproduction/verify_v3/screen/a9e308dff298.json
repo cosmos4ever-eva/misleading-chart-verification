@@ -1,0 +1,26 @@
+{
+  "key": "26361cc77403c00f85fc429576fff8513dbb74690ff223d2c77d5b166b9c1011",
+  "data": {
+    "axes": "No bar axis; pie chart with printed percentages",
+    "suspects": [],
+    "evidence": "Pie slices labeled Yes 50% and No 49%; no bars or progress tracks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 68,
+    "total_tokens": 1346,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1150
+  },
+  "created": 1797754390
+}

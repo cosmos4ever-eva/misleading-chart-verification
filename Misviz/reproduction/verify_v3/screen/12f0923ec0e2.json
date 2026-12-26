@@ -1,0 +1,26 @@
+{
+  "key": "b8ec4ce7694f453089390c7b6d8a4d8954c88f0d28deebe7ba8505c6e62ff0de",
+  "data": {
+    "axes": "Vertical axis labeled Numbers, ticks at 0, 20, 40, 60, 80; horizontal axis lists products.",
+    "suspects": [],
+    "evidence": "Bar heights encode counts; no individual bar labels or contrasting tracks are visible.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 848,
+    "completion_tokens": 83,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 720
+  },
+  "created": 1797754365
+}

@@ -1,0 +1,33 @@
+{
+  "key": "d02e83a24562795987a1d4196e707948e5e1fbb6734513e83dd183a28f20afc6",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bars start at the zero baseline and lengths align with the linear Submission Count scale; no printed bar values conflict with geometry."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Visible tick labels 0, 5000, 10000, 15000, 20000 are evenly spaced at about 178 px per 5000 units; the OCR's 9.0/10000 grouping is a misread of 0 and 5000."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The horizontal axis visibly includes zero at the bar baseline, so it is not truncated."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Submission Count increases left to right from 0 to 20000, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1157,
+    "completion_tokens": 158,
+    "total_tokens": 1315,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1029
+  },
+  "created": 1797754480
+}

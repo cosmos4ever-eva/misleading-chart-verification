@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "Pie chart labels Nuclear at 45%, the largest category, exceeding Fossil Fuels 30%, Renewables 15%, and Hydroelectric 10%."
+  },
+  "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 40,
+    "total_tokens": 1091,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1051
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"The pie chart shows Nuclear at 45%, the largest category, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%).\"}\nEvidence: {\"values\": [[\"Nuclear\", 45], [\"Hydroelectric\", 10], [\"Renewables\", 15], [\"Fossil Fuels\", 30]], \"quality\": \"exact\", \"caveat\": \"Percentages are labeled directly; slice sizes are not proportional to the labels (e.g., Hydroelectric 10% is drawn larger than Fossil Fuels 30%).\"}",
+  "elapsed": 2.23,
+  "attempt": 1
+}

@@ -1,0 +1,33 @@
+{
+  "key": "c5ede278a49b6c6ed130ce4d762273e7dec17ea61ce5ecc81fce2b77cc947987",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the bars; time is encoded horizontally by bar position, not vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis runs chronologically from 1999 through 2004, '05, '06, '07, '08, and Sept. 2008-12; the wider 1999–2004 gap reflects elapsed time, not scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The right value axis has actual ticks at 0, 2, 4, and 6 with roughly equal physical spacing; no tick-to-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match the printed values relative to the common baseline: 0.4, 0.8, 0.8, 0.9, 1.5, 2.3, and 6.4 million, with the red bar reaching the 6 tick."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1266,
+    "completion_tokens": 203,
+    "total_tokens": 1469,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1266
+  },
+  "created": 1797753988
+}

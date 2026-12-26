@@ -1,0 +1,33 @@
+{
+  "key": "e3ba235c935b53c552adf6413dad314fd1584bf633b38d08996a1bf0665aea28",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects categories; each occupation row has a horizontal gray connector between two dots, not a trend line across categories."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists occupations, which are nominal and have no natural order; the sequence from Auto Mechanics to Secretaries does not scramble an ordered scale."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual x-axis ticks run 0%,10%,...,100% at evenly spaced positions across the plot; no tick spacing conflicts with the linear value scale."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Dot positions match the percentage scale: e.g., Secretaries' orange dot is near 95% and blue near 5%, while Maids' orange is near 90% and blue near 10%; no printed magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2613,
+    "completion_tokens": 175,
+    "total_tokens": 2788,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2357
+  },
+  "created": 1797772279
+}

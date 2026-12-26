@@ -1,0 +1,33 @@
+{
+  "key": "5d7399287dac96688153b5f1b0585c401de45288bddb021d837856d7927635b9",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The red segments are stacked within each year's bar, not connected across categories; the year axis is horizontal and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists 2010 through 2020 in chronological order; no ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No value-axis ticks are visible; the chart shows only bar heights and percentage labels, so tick spacing cannot conflict with physical gaps."
+    },
+    "M": {
+      "status": "high",
+      "why": "The red segment heights do not match the printed percentages on a common baseline: 2010 is labeled 0.3% but is visibly about 1/20 of the 2020 bar labeled 61%, and 2011 (1%) is about 1/10 of 2020 rather than roughly 1/61; the 2015 (18%) and 2016 (26%) heights also rise far less than their 1.44× value ratio."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1619,
+    "completion_tokens": 213,
+    "total_tokens": 1832,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1363
+  },
+  "created": 1797771610
+}

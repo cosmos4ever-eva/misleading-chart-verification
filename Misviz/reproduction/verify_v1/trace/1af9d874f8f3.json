@@ -1,0 +1,47 @@
+{
+  "id": "1af9d874f8f3",
+  "key": "674cb6139198b9007ed284ca969c330bf4342349c5c366c8a21b7254799e4059",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "1980",
+          "1990",
+          "2000",
+          "2010"
+        ],
+        "positions": [
+          1980,
+          1990,
+          2000,
+          2010
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "The horizontal axis is chronological from 1980 to 2010, with evenly spaced decade ticks. Each colored series connects successive values from left to right across the same time span; the lines cross but do not reverse or reorder the x-axis.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 960,
+        "completion_tokens": 106,
+        "total_tokens": 1066,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 960
+      },
+      "model": "deepseek-flash",
+      "created": 1797753445
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

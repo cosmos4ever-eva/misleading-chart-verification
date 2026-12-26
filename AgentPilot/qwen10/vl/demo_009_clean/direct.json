@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "C",
+    "evidence": "The line chart shows a consistent, accelerating increase in new tourists from 1880 to 1891, indicating strong growth—not decline—so growth planning is appropriate."
+  },
+  "usage": {
+    "prompt_tokens": 1374,
+    "completion_tokens": 47,
+    "total_tokens": 1421,
+    "completion_tokens_details": {
+      "text_tokens": 47
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 112,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the Town Z new-tourist trend dashboard for 1880-1891, then choose the follow-up route for the tourism operations trend. Use the Town Z new-tourist dashboard as the evidence source for the tourism trend routing decision.",
+  "elapsed": 5.46,
+  "attempt": 1
+}

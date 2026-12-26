@@ -1,0 +1,41 @@
+{
+  "id": "6dd2aa3b23b8",
+  "v1": [],
+  "v2": [
+    "inappropriate use of line chart"
+  ],
+  "geometry": {
+    "years": [
+      1935,
+      1959,
+      1961,
+      1967,
+      1983,
+      1999,
+      2003,
+      2010,
+      2018
+    ],
+    "year_deltas": [
+      24,
+      2,
+      6,
+      16,
+      16,
+      4,
+      7,
+      8
+    ],
+    "x_deltas": [
+      94,
+      101,
+      102,
+      102,
+      103,
+      93,
+      102,
+      93
+    ],
+    "uneven_values_at_regular_spacing": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "d4558f1cb290",
+  "key": "650d3a57261148f6c6ace4db07f24904f20e023887e10a8859d728426a29195b",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "Argentina",
+          "Australia",
+          "Bangladesh",
+          "Brazil",
+          "Canada",
+          "China",
+          "Colombia",
+          "Egypt",
+          "France",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Iran",
+          "Italy",
+          "Japan",
+          "Malaysia",
+          "Mexico",
+          "Pakistan",
+          "Philippines",
+          "Russia",
+          "Saudi Arabia",
+          "South Korea",
+          "Spain",
+          "Taiwan",
+          "Thailand",
+          "Turkey",
+          "Ukraine",
+          "United Kingdom",
+          "United States",
+          "Vietnam"
+        ],
+        "positions": [],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Three connected lines (Day 1, Day 7, Day 30) run across 30 country categories on the x-axis; the countries are arranged alphabetically rather than by retention value, and the y-axis is a percentage scale from 0% to 40%.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 581,
+        "completion_tokens": 165,
+        "total_tokens": 746,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 581
+      },
+      "model": "deepseek-flash",
+      "created": 1797753458
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

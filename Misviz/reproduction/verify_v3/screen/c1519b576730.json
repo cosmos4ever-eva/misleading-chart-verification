@@ -1,0 +1,26 @@
+{
+  "key": "a282f2b72e2ec7b22cd1f935eb3967130843af8a020eb0e260eea12c97d70271",
+  "data": {
+    "axes": "Dual y-axes: left U.S. Coal Electricity (TWh), 0-2200; right Life Expectancy at Birth (years), 65-81; x-axis years 1950-2010.",
+    "suspects": [],
+    "evidence": "Two line series encode values against printed axis ticks; no individual bar labels or bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 104,
+    "total_tokens": 726,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 494
+  },
+  "created": 1797754394
+}

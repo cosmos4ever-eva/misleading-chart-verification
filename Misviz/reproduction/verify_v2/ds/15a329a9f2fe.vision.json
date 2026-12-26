@@ -1,0 +1,21 @@
+{
+  "key": "fcff20996e48b1a2844067f7b7d1ebc6dc948e07ee8b60d9d2c57de582963642",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "All three panels use vertical bars from a zero baseline. Era categories run chronologically 1960-1970 through 2020-2030; manufacturer and model categories are nominal and sorted by descending count. Value axes have evenly spaced ticks (0-50 by 10, 0-14 by 2, 0-7 by 1) with matching physical gaps. Bar heights align with the printed tick grid (e.g., 2010-2020 about 43, Ford 12, 240Z 6); no conflicting magnitude labels or connecting lines are visible.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2567,
+    "completion_tokens": 151,
+    "total_tokens": 2718,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2439
+  },
+  "created": 1797753991
+}

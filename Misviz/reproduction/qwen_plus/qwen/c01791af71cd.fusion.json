@@ -1,0 +1,33 @@
+{
+  "key": "b3323870f88338c4dc6a139ef105f83f4b5f7d316e928790938758cd59d3fa2a",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Bars are grouped by categorical time periods; no line connects unordered categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category sequence is chronological: Before September, September, October, November, First 2 Weeks of December, Last 2 Weeks of December."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis is linear with evenly spaced ticks from 0 to 50 in increments of 2; no tick spacing conflicts with the printed values."
+    },
+    "M": {
+      "status": "high",
+      "why": "In October, the blue Men bar is labeled 19.5% and the pink Women bar 21%, but the blue bar is visibly taller than the pink bar; the printed values and bar heights conflict."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1568,
+    "completion_tokens": 162,
+    "total_tokens": 1730,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1312
+  },
+  "created": 1797772263
+}

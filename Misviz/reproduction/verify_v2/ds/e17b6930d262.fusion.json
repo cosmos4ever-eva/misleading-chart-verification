@@ -1,0 +1,33 @@
+{
+  "key": "ce1bc3706794dd1df1efd2faec749279b35ff91d9bd45087b3709f2cec18b224",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "The thick red line connects monthly category points (Juil 2018 through Juil 2019), including a steep segment from the June point to the final July point placed above the map; the horizontal axis is categorical months, not a continuous time scale."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Month ticks run chronologically from Juil 2018 through A, S, O, N, D, Jan, F, M, A, M, J to Juil 2019; no naturally ordered category is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric value-axis ticks are shown; the only visible axis is the categorical month axis, so tick-gap conflicts cannot be confirmed."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Printed values are broadly consistent with the red point heights relative to the common baseline (e.g., 66,9, 138,5, 937,1 and 2 254,8 km²); the pale blue bars are unlabeled and cannot be checked against printed values."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1669,
+    "completion_tokens": 224,
+    "total_tokens": 1893,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1413
+  },
+  "created": 1797754031
+}

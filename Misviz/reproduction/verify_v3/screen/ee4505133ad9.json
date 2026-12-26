@@ -1,0 +1,26 @@
+{
+  "key": "c947a144e8a595a23bef966a16dec05f6960ee5f4f138e5c3acee69c404b5895",
+  "data": {
+    "axes": "Vertical count axes 0 to 5 in integer ticks; no printed bar values",
+    "suspects": [],
+    "evidence": "Bar heights align with vertical tick scales; no individual numeric labels",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 69,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1150
+  },
+  "created": 1797754405
+}

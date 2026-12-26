@@ -1,0 +1,33 @@
+{
+  "key": "b6d71188415f000beb0e1aa35eee3d53821c94355bff0222d3dd0337d32ef53b",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The colored lines connect values across the ordered time axis (1980–2010); category labels are placed at line ends, not connected as unordered categories."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category labels are nominal meeting venues (Online, Through friends, At a bar/restaurant, Co-workers, In college, Prim./Sec. school, In church); no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual x-axis ticks 1980, 1990, 2000, 2010 are evenly spaced (about 254, 255, 253 px), and y-axis ticks 0%–70% are evenly spaced at 10% intervals."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The chart uses lines rather than bars or areas; no magnitude labels are paired with geometric bar or stack sizes to compare."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1854,
+    "completion_tokens": 191,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1598
+  },
+  "created": 1797771587
+}

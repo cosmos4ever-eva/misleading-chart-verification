@@ -1,0 +1,26 @@
+{
+  "key": "68f85748c0343ec215522d533ea015b336c8c4656b2279c999ce5e8263b3dfc9",
+  "data": {
+    "axes": "Vertical count of names, linear ticks 0 to 175 in steps of 25; horizontal birth year, ticks 1960 to 2020 in steps of 10.",
+    "suspects": [],
+    "evidence": "Bar heights encode counts against the vertical axis; no individual bar labels are printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 93,
+    "total_tokens": 708,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 487
+  },
+  "created": 1797754368
+}

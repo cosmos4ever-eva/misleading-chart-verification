@@ -1,0 +1,34 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "July",
+        200
+      ],
+      [
+        "August",
+        400
+      ],
+      [
+        "September",
+        300
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Bars align with labeled y-axis ticks; the dashed Average line at 300 is excluded."
+  },
+  "usage": {
+    "prompt_tokens": 816,
+    "completion_tokens": 48,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 816
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. ",
+  "elapsed": 1.67,
+  "attempt": 1
+}

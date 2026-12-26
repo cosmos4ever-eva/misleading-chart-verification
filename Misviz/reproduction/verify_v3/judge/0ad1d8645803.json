@@ -1,0 +1,33 @@
+{
+  "key": "a76aecb93285aa3cb39bdd57ceffd68147250db008cf5074531f2b786a92eac9",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match printed values on a zero-based $2B/$4B scale: e.g. $1.85B vs $4.80B gives 43/81 px ≈ 0.53, close to 1.85/4.80 ≈ 0.39 after accounting for the 0 baseline; no clear exaggeration."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Year labels 2012–2018 are evenly spaced in both the line chart and bar panels, and $2B/$4B ticks are evenly spaced; no inconsistent intervals."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Bar panels use a visible zero baseline with $2B and $4B ticks; the line chart's rank axis is categorical and not a truncated value axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Rank axis runs 1 at top to 5 at bottom (conventional for rankings), and value axes increase upward; no inverted numeric scale."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2012,
+    "completion_tokens": 207,
+    "total_tokens": 2219,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1884
+  },
+  "created": 1797754478
+}

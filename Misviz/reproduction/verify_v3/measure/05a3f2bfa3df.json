@@ -1,0 +1,107 @@
+{
+  "rectangles": [
+    {
+      "label": 61,
+      "center": 345.5,
+      "start": 208,
+      "length": 765,
+      "thickness": 49,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 55,
+      "center": 435.0,
+      "start": 207,
+      "length": 557,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -17.4
+    },
+    {
+      "label": 53,
+      "center": 525.0,
+      "start": 207,
+      "length": 526,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -18.1
+    },
+    {
+      "label": 52,
+      "center": 616.0,
+      "start": 207,
+      "length": 508,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -18.8
+    },
+    {
+      "label": 48,
+      "center": 708.0,
+      "start": 207,
+      "length": 407,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -25.5
+    },
+    {
+      "label": 47,
+      "center": 798.0,
+      "start": 207,
+      "length": 396,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -25.3
+    },
+    {
+      "label": 46,
+      "center": 888.5,
+      "start": 207,
+      "length": 383,
+      "thickness": 47,
+      "track_px": null,
+      "relative_gap_pp": -25.3
+    },
+    {
+      "label": 46,
+      "center": 979.0,
+      "start": 207,
+      "length": 383,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -25.3
+    },
+    {
+      "label": 38,
+      "center": 1068.0,
+      "start": 207,
+      "length": 191,
+      "thickness": 48,
+      "track_px": null,
+      "relative_gap_pp": -37.3
+    },
+    {
+      "label": 36,
+      "center": 1158.5,
+      "start": 207,
+      "length": 174,
+      "thickness": 47,
+      "track_px": null,
+      "relative_gap_pp": -36.3
+    }
+  ],
+  "baseline_spread": 1,
+  "axis_origin": "left",
+  "axes": [],
+  "size": [
+    1080,
+    1240
+  ],
+  "signals": {
+    "review": true,
+    "ratio": true,
+    "track": false,
+    "axis": false
+  }
+}

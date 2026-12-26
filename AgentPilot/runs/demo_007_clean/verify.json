@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Chart title and plotted trend show cases rising from about 1000 in 2012 to roughly 2900 in 2023, supporting increasing-activity follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1157,
+    "completion_tokens": 42,
+    "total_tokens": 1199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1157
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"Chart title states increasing respiratory infection cases from 2012 to 2023, with cases rising from about 1000 to over 2800, indicating increasing activity.\"}\nEvidence: {\"values\": [[\"2012\", 1000], [\"2013\", 1050], [\"2014\", 1450], [\"2015\", 1150], [\"2016\", 1350], [\"2017\", 1500], [\"2018\", 2150], [\"2019\", 2100], [\"2020\", 2080], [\"2021\", 2800], [\"2022\", 3180], [\"2023\", 2900]], \"quality\": \"estimated\", \"caveat\": \"Point values estimated from a 0\\u20133200 y-axis with 800-unit gridlines; no data labels are shown.\"}\nComputed: {\"mean\": 1892.5, \"maximum\": [\"2022\", 3180], \"first\": [\"2012\", 1000], \"last\": [\"2023\", 2900], \"last_minus_first\": 1900}",
+  "elapsed": 1.37,
+  "attempt": 1
+}

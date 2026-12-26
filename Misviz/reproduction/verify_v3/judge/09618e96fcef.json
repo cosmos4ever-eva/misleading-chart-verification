@@ -1,0 +1,33 @@
+{
+  "key": "7c8ab2d86b7ee51083b58dcd0cc58256d35248e7d5911baccbfeb38400149f2a",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Three separate infographic percentages (84%, 76%, 20%) are shown with decorative pie-like icons; no shared 0-100 track or comparable bar lengths to conflict with printed values."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick marks; the three percentages are independent statistics, not a continuous scale."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No axis or baseline is present; the percentages are standalone labels rather than plotted bars."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis or directional scale exists to be inverted."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 721,
+    "completion_tokens": 126,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 209
+  },
+  "created": 1797754478
+}

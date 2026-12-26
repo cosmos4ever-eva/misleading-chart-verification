@@ -1,0 +1,33 @@
+{
+  "key": "30bd6d3f6866bd3f080d69b1d6942d5d188bc6bcfebcb5d82892e5a86e693bb4",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The red line connects monthly time categories in chronological order; time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis runs Jul, A, S, O, N, D, Jan, F, M, A, M, J, Jul, which is chronological and not scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The visible month ticks are evenly spaced along the horizontal axis, including D to Jan; the apparent compression is not supported by the tick positions."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The labeled values are broadly consistent with the bar and point heights relative to the common baseline, including the two 66.9 values and the much taller 2254.8 endpoint."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 159,
+    "total_tokens": 2197,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1782
+  },
+  "created": 1797772298
+}

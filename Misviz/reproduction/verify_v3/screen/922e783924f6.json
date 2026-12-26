@@ -1,0 +1,48 @@
+{
+  "key": "69c7679e999f53f650fba5500bca055e88ba9a467bb5bae8a17c39c15d123513",
+  "data": {
+    "axes": "percent of votes, 0-100% implied by printed percentages",
+    "suspects": [],
+    "evidence": "printed percentages beside each horizontal progress bar",
+    "directive": "axis check",
+    "direction": "h",
+    "track": true,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        54,
+        395,
+        175,
+        280,
+        968
+      ],
+      [
+        32,
+        395,
+        175,
+        430,
+        968
+      ],
+      [
+        13,
+        395,
+        175,
+        605,
+        968
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 91,
+    "total_tokens": 766,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 547
+  },
+  "created": 1797754384
+}

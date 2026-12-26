@@ -1,0 +1,26 @@
+{
+  "key": "0878f5039d2bf5ec11e57acd1bc59d6949564ef472d9c608eec9628d94d37947",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "In 'Most Popular Manufacturer', category axis lists Ford, Ferrari, Lamborghini, Porsche, Datsun, Nissan, Aston Martin, Mercedes, Toyota, BMW, Bugatti, Chevrolet, Honda, Mazda, McLaren, Koenigsegg, Pagani. Datsun appears before Nissan (chronologically Datsun rebranded to Nissan in 1982), and Chevrolet appears after Bugatti but before Honda—no natural order (alphabetical would be Bugatti, Chevrolet, Ford, Honda…). Axis is scrambled relative to alphabetical or historical sequence; nominal categories do not require sorting, but the ordering is non-alphabetical and non-chronological without justification. No L (time is horizontal, ordered), no T (tick spacing matches linear scale: 0–14 in equal steps), no M (bar heights match labeled values: e.g., Ford=13, Ferrari=10, Lamborghini=10, visually consistent).",
+    "directive": "Confirm intended ordering logic for manufacturer axis; if none, O is valid."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 4236,
+    "completion_tokens": 246,
+    "total_tokens": 4482,
+    "completion_tokens_details": {
+      "text_tokens": 246
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 3942,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771568
+}

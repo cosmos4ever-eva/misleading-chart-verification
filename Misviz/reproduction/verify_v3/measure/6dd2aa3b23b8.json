@@ -1,0 +1,93 @@
+{
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        100.0,
+        90.0,
+        80.0,
+        70.0,
+        60.0,
+        50.0,
+        40.0,
+        30.0,
+        20.0,
+        10.0,
+        0.0
+      ],
+      "locations": [
+        125,
+        187,
+        248,
+        311,
+        372,
+        434,
+        495,
+        556,
+        618,
+        679,
+        741
+      ],
+      "unit": "%",
+      "nonzero": false,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "x",
+      "values": [
+        1935.0,
+        1959.0,
+        1961.0,
+        1967.0,
+        1983.0,
+        1999.0,
+        2003.0,
+        2010.0,
+        2018.0
+      ],
+      "locations": [
+        119,
+        213,
+        314,
+        416,
+        518,
+        621,
+        714,
+        816,
+        909
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": true
+    },
+    {
+      "axis": "x",
+      "values": [
+        70.0,
+        66.0,
+        64.0
+      ],
+      "locations": [
+        53,
+        323,
+        423
+      ],
+      "unit": "%",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1800,
+    1113
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "key": "5ef25d8a74c8dd0e3d36f3e492ba12df0693b779395d24655c5d11ce5aa808f7",
+  "data": {
+    "axes": "Vertical scale 0-70 in percent, ticks every 10; zero baseline shown.",
+    "suspects": [
+      "First bar labeled 26% but drawn near 65 on the 0-70 scale; other bars also appear inconsistent with labels."
+    ],
+    "evidence": "Printed percentage labels above each bar; vertical axis ticks 0-70.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        26,
+        118,
+        650,
+        315,
+        null
+      ],
+      [
+        61,
+        210,
+        650,
+        290,
+        null
+      ],
+      [
+        53,
+        310,
+        650,
+        370,
+        null
+      ],
+      [
+        52,
+        405,
+        650,
+        380,
+        null
+      ],
+      [
+        49,
+        505,
+        650,
+        410,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 146,
+    "total_tokens": 1056,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 782
+  },
+  "created": 1797754381
+}

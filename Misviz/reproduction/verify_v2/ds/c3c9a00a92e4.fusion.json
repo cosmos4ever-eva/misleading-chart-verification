@@ -1,0 +1,33 @@
+{
+  "key": "fbe0cc6fbc730a8efbe26b21e8369a1ef2ca8d31f520eeb1f431c15992487cf8",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the console categories, and time is not encoded vertically; the chart uses separate vertical bars."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal consoles grouped by generation (PlayStation original, PlayStation 2, Xbox original, PlayStation 3, Xbox 360, PlayStation 4, Xbox One); no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks run from 0 to 170 in equal 10-unit steps, and their physical gaps are uniform; no tick spacing conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights from the common zero baseline match the printed values: 102.49, 155, 24, 83.8, 84, 53.4, and 26; no magnitude-label inconsistency is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1613,
+    "completion_tokens": 184,
+    "total_tokens": 1797,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1357
+  },
+  "created": 1797754025
+}

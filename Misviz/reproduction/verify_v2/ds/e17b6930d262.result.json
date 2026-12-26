@@ -1,0 +1,29 @@
+{
+  "id": "e17b6930d262",
+  "v1": [
+    "inappropriate use of line chart",
+    "inappropriate item order",
+    "truncated axis"
+  ],
+  "v2": [
+    "inappropriate use of line chart",
+    "inappropriate item order",
+    "truncated axis"
+  ],
+  "geometry": {
+    "years": [
+      2018,
+      2019,
+      2019
+    ],
+    "year_deltas": [
+      1,
+      0
+    ],
+    "x_deltas": [
+      418,
+      395
+    ],
+    "uneven_values_at_regular_spacing": false
+  }
+}

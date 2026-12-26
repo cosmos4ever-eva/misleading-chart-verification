@@ -1,0 +1,111 @@
+{
+  "key": "a0020188ca4ebaea204698706a42d583e1b5a56d269cb46296a26c389190cc82",
+  "data": {
+    "axes": "Vertical linear scale 0-50 in steps of 2, percent; zero baseline shown.",
+    "suspects": [],
+    "evidence": "Printed percentage labels above each bar encode values; bar heights align with the 0-50 axis.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        9.3,
+        170,
+        790,
+        650,
+        null
+      ],
+      [
+        15.8,
+        220,
+        790,
+        610,
+        null
+      ],
+      [
+        5.3,
+        300,
+        790,
+        720,
+        null
+      ],
+      [
+        8.2,
+        350,
+        790,
+        700,
+        null
+      ],
+      [
+        19.5,
+        440,
+        790,
+        560,
+        null
+      ],
+      [
+        21,
+        490,
+        790,
+        550,
+        null
+      ],
+      [
+        43.3,
+        580,
+        790,
+        300,
+        null
+      ],
+      [
+        39.9,
+        630,
+        790,
+        330,
+        null
+      ],
+      [
+        18.4,
+        720,
+        790,
+        570,
+        null
+      ],
+      [
+        12.7,
+        770,
+        790,
+        640,
+        null
+      ],
+      [
+        4.2,
+        860,
+        790,
+        740,
+        null
+      ],
+      [
+        2.4,
+        910,
+        790,
+        760,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 210,
+    "total_tokens": 894,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 556
+  },
+  "created": 1797754394
+}

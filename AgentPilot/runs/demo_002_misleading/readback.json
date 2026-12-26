@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Chart shows April 250K, May 450K, June 350K; average is 350K, so April is below average and 'Low-sales review' is correct."
+  },
+  "usage": {
+    "prompt_tokens": 1023,
+    "completion_tokens": 46,
+    "total_tokens": 1069,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1023
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"April sales are 250K, below the 300K three-month average (250+400+350)/3, so 'Low-sales review' is appropriate.\"}\nEvidence: {\"values\": [[\"April\", 250], [\"May\", 450], [\"June\", 350]], \"quality\": \"exact\", \"caveat\": \"Bar heights align with the 50-unit y-axis ticks; the red dashed Average line is at 250 and is excluded.\"}",
+  "elapsed": 1.22,
+  "attempt": 1
+}

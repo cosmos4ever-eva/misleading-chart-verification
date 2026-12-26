@@ -1,0 +1,35 @@
+{
+  "rectangles": [
+    {
+      "label": 22,
+      "center": 61.5,
+      "start": 192,
+      "length": 178,
+      "thickness": 37,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 5,
+      "center": 131.5,
+      "start": 192,
+      "length": 123,
+      "thickness": 39,
+      "track_px": null,
+      "relative_gap_pp": 46.4
+    }
+  ],
+  "baseline_spread": 0,
+  "axis_origin": "left",
+  "axes": [],
+  "size": [
+    375,
+    223
+  ],
+  "signals": {
+    "review": true,
+    "ratio": true,
+    "track": false,
+    "axis": false
+  }
+}

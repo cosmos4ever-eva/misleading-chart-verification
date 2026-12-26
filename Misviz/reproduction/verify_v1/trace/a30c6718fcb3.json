@@ -1,0 +1,41 @@
+{
+  "id": "a30c6718fcb3",
+  "key": "df31f3d5e9254e3a4dabd53680fd9d3887b5de1cc5289a7d173b4e6e1101f488",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "Role-Playing Games",
+          "Action",
+          "Shooter"
+        ],
+        "positions": [],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Three genre categories are arranged left to right with vertical gridlines; three colored lines connect markers across them. Male rises from about 50% to 57%, Female falls from about 44% to 25%, and Non-Gender rises from about 6% to 17%. The x-axis is categorical rather than numeric or temporal.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 467,
+        "completion_tokens": 112,
+        "total_tokens": 579,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 467
+      },
+      "model": "deepseek-flash",
+      "created": 1797753453
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [],
+  "after": [
+    "inappropriate use of line chart"
+  ]
+}

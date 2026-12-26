@@ -1,0 +1,23 @@
+
+            You are an expert in data visualization analysis. Your task is to identify misleaders present in the given visualization.
+
+            Please carefully examine the visualization and detect its misleaders. Provide all relevant misleaders, up to three, as a comma separated list.
+            In most cases only one misleader is relevant.
+            If you detect none of the above types of misleaders in the visualization, respond with "no misleader".
+
+            The available misleaders to select are, by alphabetical order:
+            - discretized continuous variable
+            - dual axis
+            - inappropriate axis range
+            - inappropriate item order
+            - inappropriate use of line chart
+            - inappropriate use of pie chart
+            - inconsistent binning size
+            - inconsistent tick intervals
+            - inverted axis
+            - misrepresentation
+            - truncated axis
+            - 3d
+
+            Provide only the final answer, without additional explanation.
+            

@@ -1,0 +1,33 @@
+{
+  "key": "9d947049ce07150de8edf172958d4840717117e1346ba1db471257b961debaac",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "All four lines connect points along the ordered time axis (1950–2010); no unordered categories are linked and time is horizontal."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is time, labeled 1950, 1960, 1970, 1980, 1990, 2000, 2010 in ascending order with even spacing; no categorical scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0%, 25%, 50%, 75%, 100% are evenly spaced vertically (about 190 px per 25%), matching equal value differences on a linear scale."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No bars or area fills; line heights relative to the 0% baseline are consistent with the percentage scale, and no magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1123,
+    "completion_tokens": 183,
+    "total_tokens": 1306,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 867
+  },
+  "created": 1797772250
+}

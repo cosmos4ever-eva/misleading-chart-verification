@@ -1,0 +1,21 @@
+{
+  "key": "e91c1f30c93e3f8e582ecef01aebddc9c3563efa6c8a8c0cf974ee0e91f36282",
+  "data": {
+    "axes": "Age (0–90, 5-year ticks) vs Population (0K–200K, 20K ticks)",
+    "suspects": [],
+    "evidence": "L: continuous lines connect ordered age categories; no vertical time encoding. O: age ticks increase 0,5,...,90 evenly; no categorical scrambling. T: vertical ticks are evenly spaced at 20K intervals and horizontal ticks at 5-year intervals; no conflicting gaps. M: blue and pink bands share a common baseline and their thicknesses track the printed population scale; no inconsistent magnitude labels.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2049,
+    "completion_tokens": 132,
+    "total_tokens": 2181,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1921
+  },
+  "created": 1797753990
+}

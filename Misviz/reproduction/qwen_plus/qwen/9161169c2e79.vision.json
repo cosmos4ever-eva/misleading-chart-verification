@@ -1,0 +1,26 @@
+{
+  "key": "4117f5544bbdbc5855c1360ec925ce8ba60e0b20f6503e1e1d9f88b737a79ca7",
+  "data": {
+    "axes": "word count (ordered numeric, horizontal) vs number of songs (ordered numeric, vertical)",
+    "suspects": [
+      "T"
+    ],
+    "evidence": "Horizontal axis labeled 'Word count' shows tick marks at 0, 200, 400, 600, 800, 1000 — equal physical spacing confirms linear scale. Vertical axis labeled 'Number of songs' shows ticks at 0, 200, 400, 600, 800, 1000, 1200 — equal spacing confirms linear scale. No visible tick misalignment (T not triggered by spacing). Category axis is horizontal word count (numeric, ordered), not scrambled (O not triggered). No line connects unordered categories (L not triggered). Stacked areas: geometric heights match printed y-values (e.g., at x≈150, total height ≈1300, with blue ~900, green ~300, brown ~100 — ratios plausible; no magnitude-label mismatch visible, M not triggered).",
+    "directive": "None — all four risks ruled out by visible evidence; no numerical confirmation needed."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 4044,
+    "completion_tokens": 263,
+    "total_tokens": 4307,
+    "completion_tokens_details": {
+      "text_tokens": 263
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 3750,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771674
+}

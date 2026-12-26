@@ -1,0 +1,21 @@
+{
+  "key": "f414fa710d00799548b3360f98620c90e7d073157ead31bd4db0e2d586a35d9b",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Category axis groups consoles by generation (5th–8th) and lists nominal console names; no naturally ordered category axis is scrambled. Bars are vertical from a common zero baseline, with printed labels 102,49, 155, 24, 83,8, 84, 53,4, and 26; heights are consistent with these values. Y-axis ticks run 0–170 in equal 10-unit steps with matching physical gaps; no connecting line or vertical time encoding is present.",
+    "directive": "No numerical confirmation needed; the chart shows no L, O, T, or M risk."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1303,
+    "completion_tokens": 145,
+    "total_tokens": 1448,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1175
+  },
+  "created": 1797754023
+}

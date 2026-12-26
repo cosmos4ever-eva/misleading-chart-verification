@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "Surface water has the highest printed supply share at 41.2%, exceeding Groundwater's 29.8% and Desalination's 18.5%."
+  },
+  "usage": {
+    "prompt_tokens": 1149,
+    "completion_tokens": 42,
+    "total_tokens": 1191,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1149
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the urban water-supply dashboard, identify the largest urban water-supply contribution source, then route that source record to escalated contribution review. Use the dashboard to determine which urban water-supply source is the largest contribution source for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"Surface water is labeled 41.2%, the highest reported supply share, exceeding Groundwater at 29.8% and Desalination at 18.5%.\"}\nEvidence: {\"values\": [[\"Surface water\", 41.2], [\"Groundwater\", 29.8], [\"Desalination\", 18.5], [\"Recycled water\", 7.2], [\"Rain capture\", 3.3]], \"quality\": \"exact\", \"caveat\": \"Labels conflict with bar heights: Groundwater is tallest (~68%) but labeled 29.8%, while Surface water is ~40% but labeled 41.2%; Rain capture is ~35% but labeled 3.3%. Values use printed labels.\"}\nComputed: {\"mean\": 20.0, \"maximum\": [\"Surface water\", 41.2], \"first\": [\"Surface water\", 41.2], \"last\": [\"Rain capture\", 3.3], \"last_minus_first\": -37.9}",
+  "elapsed": 1.89,
+  "attempt": 1
+}

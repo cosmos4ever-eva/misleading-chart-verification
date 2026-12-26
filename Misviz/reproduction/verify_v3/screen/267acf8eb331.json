@@ -1,0 +1,26 @@
+{
+  "key": "d025e73e9f636f3df800dfb2248b59c569294bfb1ebe4251bbb81d28ce1adb8e",
+  "data": {
+    "axes": "No numeric axis; nested semicircular infographic with printed percentages",
+    "suspects": [],
+    "evidence": "Printed 43% and 6% label nested semicircular bands; no bar lengths or scale ticks encode values",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 618,
+    "completion_tokens": 75,
+    "total_tokens": 693,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 490
+  },
+  "created": 1797754370
+}

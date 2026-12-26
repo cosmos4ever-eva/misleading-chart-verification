@@ -1,0 +1,33 @@
+{
+  "key": "ec3bbdc0a8a251b236d7ee8dbb216b1c479d036296daa1b9643a36e7a3a2b6e0",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects categories; the chart uses separate vertical bars for OCEANIA, LATIN AMERICA, NORTH AMERICA, AFRICA, EUROPE and ASIA, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis runs OCEANIA, LATIN AMERICA, NORTH AMERICA, AFRICA, EUROPE, ASIA in increasing share order (1, 7, 7, 9, 22, 55); no naturally ordered categorical sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "There are no visible numeric axis ticks or value scale; the percentages are bar labels, so no tick-gap conflict can be confirmed."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights are consistent with labels: OCEANIA's 1% is a short but visible bar, LATIN AMERICA and NORTH AMERICA at 7% are equal, AFRICA at 9% is slightly taller, EUROPE at 22% is about three times the 7% bars, and ASIA at 55% is about 7.9 times the 7% bars."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1344,
+    "completion_tokens": 254,
+    "total_tokens": 1598,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1088
+  },
+  "created": 1797772253
+}

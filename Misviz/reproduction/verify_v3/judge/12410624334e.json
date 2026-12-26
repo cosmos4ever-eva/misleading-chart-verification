@@ -1,0 +1,33 @@
+{
+  "key": "ff321473d29ac823e69f05dc8d9a42070360e9876098fbaf335868e288434243",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed values on the 10M–100M linear scale: France 89,253,845 spans about 1201 px and Spain 82,747,384 about 1114 px, consistent with the tick spacing."
+    },
+    "T": {
+      "status": "absent",
+      "why": "X-axis ticks 10,000,000 through 100,000,000 are evenly spaced at about 75 px per 10M; the flagged y-axis entries are category labels, not a numeric axis."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The horizontal axis starts at 10,000,000 rather than zero, but the bars begin at the common left baseline and the axis is visibly labeled; this is not a truncated-axis exaggeration of a nonzero baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Values increase left to right from 10,000,000 to 100,000,000, and longer bars correspond to larger printed values; no reversed scale is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1982,
+    "completion_tokens": 210,
+    "total_tokens": 2192,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1854
+  },
+  "created": 1797754478
+}

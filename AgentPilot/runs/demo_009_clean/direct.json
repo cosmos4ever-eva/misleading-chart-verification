@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "The chart shows new tourists rising steadily from about 1,100 in 1880 to 3,000 in 1891, indicating growth that warrants tourism growth planning."
+  },
+  "usage": {
+    "prompt_tokens": 896,
+    "completion_tokens": 43,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 896
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the Town Z new-tourist trend dashboard for 1880-1891, then choose the follow-up route for the tourism operations trend. Use the Town Z new-tourist dashboard as the evidence source for the tourism trend routing decision.",
+  "elapsed": 1.54,
+  "attempt": 1
+}

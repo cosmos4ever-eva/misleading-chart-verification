@@ -1,0 +1,33 @@
+{
+  "key": "990d0597dbd76a2ee704b4061d5187395b6bd69a085b05823c66c2a882b8ec55",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The white line is the upper boundary of the colored area, not a data line connecting unordered categories; the years are placed along the area boundary."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year labels appear in chronological order 2012, 2013, 2017, 2018; the omitted years are missing data, not a scrambled sequence."
+    },
+    "T": {
+      "status": "absent",
+      "why": "There is no visible value axis with ticks; the years are category labels along the area boundary, so no tick-spacing conflict can be confirmed."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The printed values 54 121, 53 969, 52 492 and 52 041 are consistent with the small changes in the area's upper boundary; no magnitude label conflicts with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1446,
+    "completion_tokens": 175,
+    "total_tokens": 1621,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1190
+  },
+  "created": 1797772270
+}

@@ -1,0 +1,33 @@
+{
+  "key": "ba250fe813c93a99d34eb545d121093fa998f3300140afa327082d658cb74ee8",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The teal area is a single time-series of name counts; red dashed vertical markers are annotations, not data lines connecting unordered categories."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is Year of Birth, with 1960–2020 ticks in correct chronological order and even 10-year spacing."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0,25,50,75,100,125,150,175 are evenly spaced and match the linear scale; no tick-to-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No magnitude labels are printed on the teal bars; bar heights are consistent with the linear y-axis, and the red markers are annotations rather than magnitude labels."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1600,
+    "completion_tokens": 164,
+    "total_tokens": 1764,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1344
+  },
+  "created": 1797771606
+}

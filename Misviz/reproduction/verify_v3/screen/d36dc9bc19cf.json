@@ -1,0 +1,78 @@
+{
+  "key": "a204fcef33cb8302078d1e62d98fae70fdae88c1ba68b43552b98c3e6519a564",
+  "data": {
+    "axes": "horizontal percent scale, ticks 0 to 90 by 10",
+    "suspects": [
+      "printed percentages do not match bar lengths"
+    ],
+    "evidence": "printed percentage labels beside bars; bar lengths align with 0-90 tick grid",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        0.88,
+        112,
+        140,
+        952,
+        null
+      ],
+      [
+        80.41,
+        260,
+        140,
+        878,
+        null
+      ],
+      [
+        95.69,
+        380,
+        140,
+        820,
+        null
+      ],
+      [
+        86.49,
+        500,
+        140,
+        300,
+        null
+      ],
+      [
+        1.92,
+        620,
+        140,
+        190,
+        null
+      ],
+      [
+        4.1,
+        740,
+        140,
+        170,
+        null
+      ],
+      [
+        17.56,
+        860,
+        140,
+        170,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1260,
+    "completion_tokens": 155,
+    "total_tokens": 1415,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1132
+  },
+  "created": 1797754397
+}

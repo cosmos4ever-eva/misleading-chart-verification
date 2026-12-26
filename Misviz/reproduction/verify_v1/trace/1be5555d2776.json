@@ -1,0 +1,98 @@
+{
+  "id": "1be5555d2776",
+  "key": "762777bfe6c5bc1207996acb9d4a3ec118ba4725fd0d5896b99b9134676b93ce",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "Jun",
+          "Aug",
+          "Oct",
+          "Dec",
+          "Feb",
+          "Apr",
+          "Jun",
+          "Aug",
+          "Oct",
+          "Dec",
+          "Feb",
+          "Apr",
+          "Jun",
+          "Aug",
+          "Oct",
+          "Dec",
+          "Feb",
+          "Apr",
+          "Jun",
+          "Aug",
+          "Oct",
+          "Dec",
+          "Feb",
+          "Apr",
+          "Jun",
+          "Aug",
+          "Oct",
+          "Dec",
+          "Feb",
+          "Apr"
+        ],
+        "positions": [
+          6,
+          8,
+          10,
+          12,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          2,
+          4
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "A single blue line connects successive monthly observations from left to right. The x-axis labels repeat Jun through Apr in chronological order across the 2013-2018 title span, with no visible reversal or gap in the sequence. The y-axis is labeled Motherlover and runs from 0 to 105."
+      },
+      "usage": {
+        "prompt_tokens": 923,
+        "completion_tokens": 209,
+        "total_tokens": 1132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 923
+      },
+      "model": "deepseek-flash",
+      "created": 1797753445
+    }
+  ],
+  "sequence": "irregular",
+  "removed": [],
+  "after": [
+    "inappropriate use of line chart"
+  ]
+}

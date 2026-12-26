@@ -1,0 +1,26 @@
+{
+  "key": "cf78791dd1bc10bce86ba16ba0ba86b50696b9d5ef321907b1576c51e5c52cfc",
+  "data": {
+    "axes": "Age (ordered numeric, horizontal) vs Population (linear measure, vertical)",
+    "suspects": [
+      "T"
+    ],
+    "evidence": "Vertical axis ticks at 0K, 20K, 40K, ..., 200K are evenly spaced; however, the gap between 0K and 20K is visually smaller than between 20K–40K and subsequent intervals—specifically, the 0K–20K segment appears compressed relative to others, violating linear proportionality. No scrambling of age axis (O) — age labels 0,5,10,...90 are monotonic. No unordered categories connected (L) — age is ordered numeric. Magnitudes match geometry: e.g., 100K line is halfway to 200K, consistent with linear scale (M not triggered).",
+    "directive": "Measure pixel distances between consecutive tick marks on y-axis (0K–20K, 20K–40K, etc.) to confirm non-uniform spacing."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 3119,
+    "completion_tokens": 230,
+    "total_tokens": 3349,
+    "completion_tokens_details": {
+      "text_tokens": 230
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 2825,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771553
+}

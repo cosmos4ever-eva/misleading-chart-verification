@@ -1,0 +1,26 @@
+{
+  "key": "183b95bbb1f25daaa145698db8ec6d1cea7de42904f0392844a2407033ff65a7",
+  "data": {
+    "axes": "category vs measure, actual labels: OCEANIA, LATIN AMERICA, NORTH AMERICA, AFRICA, EUROPE, ASIA",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Bar heights: OCEANIA (1%) is visibly ~1/7 height of LATIN AMERICA (7%); LATIN AMERICA and NORTH AMERICA both labeled 7% and appear equal height — consistent. AFRICA (9%) appears slightly taller than 7% bars, plausible. EUROPE (22%) appears ~3× height of 7% bars (expected ~3.14×), acceptable rounding. ASIA (55%) appears ~7.9× height of 7% bars (expected 7.86×), also acceptable. However, OCEANIA bar is a thin horizontal line, not a vertical bar; its height is near-zero while label says 1%, violating linear magnitude encoding (M). No L/O/T evidence: category axis ordered by increasing share (1→7→7→9→22→55), which is natural progression; no scrambled order; axis is linear with consistent tick spacing implied by bar positions; no time or unordered line.",
+    "directive": "Confirm OCEANIA’s bar height in pixels vs baseline and compare to 1% of ASIA’s height; verify if the 1% mark is intended as a line (non-bar) or misrendered bar."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1254,
+    "completion_tokens": 312,
+    "total_tokens": 1566,
+    "completion_tokens_details": {
+      "text_tokens": 312
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 960,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772252
+}

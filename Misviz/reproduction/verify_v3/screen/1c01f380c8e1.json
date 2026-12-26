@@ -1,0 +1,26 @@
+{
+  "key": "98ac7d415ad356bb44143c64a73b1f47417dfb935446442d5a34610fa6515b51",
+  "data": {
+    "axes": "Vertical axis 0 to 1,000 murders, inverted with 0 at top; ticks every 200.",
+    "suspects": [],
+    "evidence": "Line and filled area encode annual murder counts; only endpoints 873 and 721 are printed.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 83,
+    "total_tokens": 641,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 430
+  },
+  "created": 1797754370
+}

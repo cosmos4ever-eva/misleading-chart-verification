@@ -1,0 +1,33 @@
+{
+  "key": "bde29c02c278e8d02187d3178189abee0df33a33305e66617f59fa49c25f17a8",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths track printed values on a linear scale: 266.6, 203.5, 198.4, 183.7, and 126.3 produce relative gaps within about 1 percentage point."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Bottom axis ticks run 100 to 280 in even 20-point steps with consistent screen spacing."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The horizontal axis starts at 100, but the bars begin at that same visible baseline and the chart is a direct value comparison rather than a truncated change chart."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Values increase left to right, matching the conventional horizontal numeric direction."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1763,
+    "completion_tokens": 150,
+    "total_tokens": 1913,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1635
+  },
+  "created": 1797754494
+}

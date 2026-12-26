@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "C",
+    "evidence": "Revenue shows consistent growth from Q1 to Q4 (1100 → ~1500), with no decline; Q2–Q3 plateau is followed by strong Q4 increase, indicating growth trajectory."
+  },
+  "usage": {
+    "prompt_tokens": 1351,
+    "completion_tokens": 54,
+    "total_tokens": 1405,
+    "completion_tokens_details": {
+      "text_tokens": 54
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 89,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 3.98,
+  "attempt": 1
+}

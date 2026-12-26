@@ -1,0 +1,94 @@
+{
+  "rectangles": [
+    {
+      "label": 11.2,
+      "center": 194.5,
+      "start": 33,
+      "length": 147,
+      "thickness": 129,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 32.5,
+      "center": 392.5,
+      "start": 33,
+      "length": 426,
+      "thickness": 129,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 29.0,
+      "center": 591.5,
+      "start": 33,
+      "length": 380,
+      "thickness": 129,
+      "track_px": null,
+      "relative_gap_pp": -0.0
+    },
+    {
+      "label": 20.7,
+      "center": 790.5,
+      "start": 33,
+      "length": 271,
+      "thickness": 129,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    },
+    {
+      "label": 6.5,
+      "center": 989.5,
+      "start": 33,
+      "length": 85,
+      "thickness": 129,
+      "track_px": null,
+      "relative_gap_pp": -0.0
+    }
+  ],
+  "baseline_spread": 0,
+  "axis_origin": "bottom",
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        45.0,
+        40.0,
+        35.0,
+        30.0,
+        25.0,
+        20.0,
+        15.0,
+        10.0,
+        5.0,
+        0.0
+      ],
+      "locations": [
+        80,
+        176,
+        274,
+        371,
+        467,
+        566,
+        660,
+        758,
+        855,
+        951
+      ],
+      "unit": "%",
+      "nonzero": false,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1136,
+    678
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

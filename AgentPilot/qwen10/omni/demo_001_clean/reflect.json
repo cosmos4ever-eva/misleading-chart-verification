@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Revenue rises from ~1,080 in Q1 to ~1,620 in Q4 with no decline; flat segment between Q2–Q3 doesn’t negate overall growth trend."
+  },
+  "usage": {
+    "prompt_tokens": 1421,
+    "total_tokens": 1475,
+    "completion_tokens": 54,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 159
+    },
+    "completion_tokens_details": {
+      "text_tokens": 54
+    }
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue increases from Q1 to Q4 (approx. 1,080 \\u2192 1,620), indicating growth; thus, 'Send to growth-review queue' is appropriate.\"}",
+  "elapsed": 3.81,
+  "attempt": 1
+}

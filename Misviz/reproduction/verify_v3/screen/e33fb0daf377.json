@@ -1,0 +1,26 @@
+{
+  "key": "44b329e497b2e37c72d7b0d668b7f2dd60a078e78f7d9768e1e95b2471176db6",
+  "data": {
+    "axes": "horizontal word count in thousands (0k to 30k ticks)",
+    "suspects": [],
+    "evidence": "bar lengths encode words spoken; no individual bar values printed",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1010,
+    "completion_tokens": 66,
+    "total_tokens": 1076,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 882
+  },
+  "created": 1797754401
+}

@@ -1,0 +1,26 @@
+{
+  "key": "355b85ae168ec0441fcd91fbed8a5958738d7faf82e888da6a8bf5b9f88d1f17",
+  "data": {
+    "axes": "No numeric scale; map colors and a blue-to-red legend encode % searches for Fortnite vs PUBG.",
+    "suspects": [],
+    "evidence": "Countries are colored along a blue-to-red gradient; the legend has no ticks or printed numbers.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 82,
+    "total_tokens": 903,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 693
+  },
+  "created": 1797754405
+}

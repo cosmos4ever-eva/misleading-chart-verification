@@ -1,0 +1,26 @@
+{
+  "key": "77f746f45da15a7a8c20cafe07ea888d264f2d883c0b735da9a9692ffe46887d",
+  "data": {
+    "axes": "Vertical percentage scale 0% to 70% in 10% steps; horizontal years 1980 to 2010.",
+    "suspects": [],
+    "evidence": "Line positions encode percentages against dotted horizontal gridlines; no individual bar values are printed.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 84,
+    "total_tokens": 1056,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 844
+  },
+  "created": 1797754368
+}

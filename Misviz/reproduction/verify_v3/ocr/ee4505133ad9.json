@@ -1,0 +1,80 @@
+[
+  [
+    "Gender of perpetrators of sexual violence",
+    493,
+    27,
+    0.995
+  ],
+  [
+    "Against male victims",
+    248,
+    130,
+    0.994
+  ],
+  [
+    "Against female victims",
+    747,
+    130,
+    0.995
+  ],
+  [
+    "Male & Female",
+    144,
+    226,
+    0.956
+  ],
+  [
+    "Female",
+    345,
+    246,
+    1.0
+  ],
+  [
+    "Male & Female",
+    930,
+    300,
+    0.931
+  ],
+  [
+    "Female",
+    898,
+    330,
+    1.0
+  ],
+  [
+    "Male",
+    599,
+    363,
+    0.998
+  ],
+  [
+    "Male",
+    180,
+    461,
+    0.996
+  ],
+  [
+    "Number of past sexual abusers of juvenile sex offenders",
+    496,
+    576,
+    0.995
+  ],
+  [
+    "Maleperpetrators",
+    246,
+    637,
+    0.996
+  ],
+  [
+    "Femaleperpetrators",
+    746,
+    637,
+    0.997
+  ],
+  [
+    "Source: Stemple et al.2016",
+    899,
+    983,
+    0.965
+  ]
+]

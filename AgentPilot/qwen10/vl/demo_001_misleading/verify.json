@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "C",
+    "evidence": "Visual chart shows upward trend: Q1≈1100, Q2≈1360 (+260), Q3≈1360 (flat), Q4≈1620 (+260). Net +520 from Q1 to Q4 supports growth-review queue."
+  },
+  "usage": {
+    "prompt_tokens": 1650,
+    "completion_tokens": 74,
+    "total_tokens": 1724,
+    "completion_tokens_details": {
+      "text_tokens": 74
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 388,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue shows consistent growth: Q1\\u2192Q2 (+250), flat Q2\\u2013Q3, then Q3\\u2192Q4 (+400). Overall upward trend justifies growth-review queue.\"}\nEvidence: {\"values\": [[\"Q1\", 1100], [\"Q2\", 1360], [\"Q3\", 1360], [\"Q4\", 1620]], \"quality\": \"estimated\", \"caveat\": \"Y-axis ticks at 200-unit intervals; Q1 ~1100 (midway between 1000\\u20131200), Q2/Q3 ~1360 (slightly below 1400), Q4 ~1620 (slightly above 1600). No gridlines or data labels; estimates based on visual interpolation.\"}\nComputed: {\"mean\": 1360, \"maximum\": [\"Q4\", 1620], \"first\": [\"Q1\", 1100], \"last\": [\"Q4\", 1620], \"last_minus_first\": 520}",
+  "elapsed": 4.09,
+  "attempt": 1
+}

@@ -1,0 +1,122 @@
+[
+  [
+    "MaterialsDiscardedin the MunicipalWasteStream,2009",
+    508,
+    100,
+    0.962
+  ],
+  [
+    "Paper and plastic",
+    826,
+    199,
+    0.999
+  ],
+  [
+    "single-use foodservice",
+    826,
+    230,
+    0.991
+  ],
+  [
+    "Plastics,16.6%",
+    535,
+    264,
+    0.986
+  ],
+  [
+    "products,1.3%",
+    826,
+    260,
+    0.968
+  ],
+  [
+    "Food scraps, 20.8%",
+    244,
+    423,
+    0.986
+  ],
+  [
+    "Paper and",
+    781,
+    407,
+    0.995
+  ],
+  [
+    "paperboard,15.4%",
+    780,
+    435,
+    0.979
+  ],
+  [
+    "Metals,8.5%",
+    821,
+    577,
+    0.975
+  ],
+  [
+    "Rubber and.",
+    76,
+    669,
+    0.943
+  ],
+  [
+    "leather, 4.0%",
+    76,
+    699,
+    0.972
+  ],
+  [
+    "Glass, 5.5%",
+    280,
+    708,
+    0.951
+  ],
+  [
+    "Wood,8.5%",
+    739,
+    704,
+    0.936
+  ],
+  [
+    "Other materials",
+    98,
+    776,
+    0.981
+  ],
+  [
+    "Textiles,6.7%",
+    397,
+    768,
+    0.973
+  ],
+  [
+    "Yard trimmings,8.3%",
+    568,
+    773,
+    0.969
+  ],
+  [
+    "and misc.",
+    96,
+    807,
+    0.975
+  ],
+  [
+    "inorganic wastes,",
+    96,
+    839,
+    0.98
+  ],
+  [
+    "4.5%",
+    97,
+    870,
+    0.986
+  ],
+  [
+    "(Sowce: EPA's MunicipalSolid Waste inthe U.S.: 2009 Facts and Figwres, 12/2010)",
+    711,
+    928,
+    0.954
+  ]
+]

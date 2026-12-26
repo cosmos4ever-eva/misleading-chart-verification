@@ -1,0 +1,2901 @@
+sample_id,prompt,gold_answer
+1,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+2,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+3,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+4,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+5,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+6,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+7,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+8,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+9,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+10,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+11,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+12,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+13,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+14,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+15,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+16,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+17,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+18,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+19,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+20,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+21,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+22,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+23,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+24,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+25,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+26,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+27,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+28,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+29,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+30,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+31,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+32,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+33,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+34,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+35,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+36,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+37,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+38,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+39,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+40,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+41,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+42,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+43,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+44,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+45,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+46,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+47,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+48,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+49,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+50,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+51,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+52,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+53,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+54,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+55,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+56,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+57,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",5
+58,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+59,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+60,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+61,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+62,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+63,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+64,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+65,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+66,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+67,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+68,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+69,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+70,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+71,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+72,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+73,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+74,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+75,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+76,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+77,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+78,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+79,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+80,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+81,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+82,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+83,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+84,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+85,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+86,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+87,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+88,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+89,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3
+90,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+91,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",7
+92,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+93,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+94,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+95,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",2
+96,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",4
+97,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+98,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",1
+99,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",6
+100,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide a concise explanation justifying the selected
+option. The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {explanation}
+
+Question: Which statement best describes the disparity between the
+highest and the second highest quantity in the chart?
+
+Answer Options:
+1. No disparity: The two largest segments represent equal quantities.
+2. Extremely small disparity: The largest segment represents more than 1x to less
+   than 1.25x the quantity of the second-largest segment.
+3. Very small disparity: The largest segment represents 1.25x to less
+   than 1.5x the quantity of the second-largest segment.
+4. Small disparity: The largest segment represents 1.5x to less than 2x
+   the quantity of the second-largest segment.
+5. Moderate disparity: The largest segment represents 2x to less than
+   3x the quantity of the second-largest segment.
+6. Large disparity: The largest segment represents 3x to less than 5x
+   the quantity of the second-largest segment.
+7. Very large disparity: The largest segment represents more than 5x
+   the quantity of the second-largest segment.",3

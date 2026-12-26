@@ -1,0 +1,132 @@
+{
+  "key": "ad7b8be6c256f6464f886ce9d1a232a3d11681a3d0f254b68fb637afe24cceb2",
+  "data": {
+    "axes": "Horizontal linear scale in Kg; ticks at 0, 500,000,000, 1,000,000,000, and 1,500,000,000 Kg.",
+    "suspects": [],
+    "evidence": "Printed values beside each horizontal bar encode production in Kg; bar lengths align with the linear scale.",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        1920000000,
+        175,
+        175,
+        735,
+        null
+      ],
+      [
+        292000000,
+        175,
+        175,
+        260,
+        null
+      ],
+      [
+        178000000,
+        175,
+        175,
+        227,
+        null
+      ],
+      [
+        110000000,
+        175,
+        175,
+        207,
+        null
+      ],
+      [
+        110000000,
+        175,
+        175,
+        207,
+        null
+      ],
+      [
+        76347000,
+        175,
+        175,
+        197,
+        null
+      ],
+      [
+        39898000,
+        175,
+        175,
+        187,
+        null
+      ],
+      [
+        24318000,
+        175,
+        175,
+        182,
+        null
+      ],
+      [
+        15892000,
+        175,
+        175,
+        179,
+        null
+      ],
+      [
+        9694000,
+        175,
+        175,
+        177,
+        null
+      ],
+      [
+        7093000,
+        175,
+        175,
+        176,
+        null
+      ],
+      [
+        6388000,
+        175,
+        175,
+        176,
+        null
+      ],
+      [
+        5614000,
+        175,
+        175,
+        176,
+        null
+      ],
+      [
+        5485000,
+        175,
+        175,
+        176,
+        null
+      ],
+      [
+        5080000,
+        175,
+        175,
+        176,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 264,
+    "total_tokens": 1180,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 788
+  },
+  "created": 1797754405
+}

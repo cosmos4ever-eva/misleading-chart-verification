@@ -1,0 +1,2201 @@
+sample_id,prompt,gold
+319,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+928,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+1217,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1947,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+3058,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+3096,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+3918,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+4440,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+4488,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+4748,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+5110,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+5428,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+5504,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+5527,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+5693,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+6095,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+6325,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+6724,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+6858,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+6918,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+7165,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+7397,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+7415,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+8237,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+8238,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+8776,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+8952,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+9139,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+9240,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+9345,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+9479,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+9836,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+10015,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+10071,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+10229,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+10396,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+11324,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12056,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12077,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12434,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12436,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+12606,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12687,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+12886,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+13117,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+13166,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+13175,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+13434,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+13650,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+13911,"Analyze the chart and determine the correct option.
+Select the option that best matches the actual data values.
+
+Provide a single-sentence explanation covering:
+1. Why the selected option is correct.
+2. Why the other options do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+236,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+249,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+254,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",5
+503,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+660,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+699,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+884,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+902,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+985,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1104,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+1137,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1286,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1300,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1411,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1511,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1609,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1632,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1643,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1685,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",2
+1823,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+1855,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1896,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+1999,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2109,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2162,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2179,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2225,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2229,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2300,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2312,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+2317,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2405,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2594,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+2615,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2673,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2685,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+2763,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+2827,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+3218,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+3253,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+3257,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+3310,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",6
+3341,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+3458,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+3595,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+3735,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+3796,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4
+4012,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",7
+4016,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",3
+4085,"Analyze the chart and determine the correct option.
+Select the option number that best matches the actual data values.
+
+Provide a single-sentence explanation that includes:
+1. Why the chosen option is correct.
+2. Why the alternatives do not apply.
+
+Format strictly as:
+Option {1–7}: {explanation}
+
+Question:
+How large is the biggest fluctuation in the chart compared to the overall change 
+from the start to the end of the line?
+
+Answer Options:
+1. No fluctuation: The largest fluctuation is effectively zero.
+2. Extremely small fluctuation: Largest fluctuation is < 10% of the total start-to-end change.
+3. Very small fluctuation: Largest fluctuation is 10%–25% of the total change.
+4. Small fluctuation: Largest fluctuation is 25%–50% of the total change.
+5. Large fluctuation: Largest fluctuation is 50%–75% of the total change.
+6. Very large fluctuation: Largest fluctuation is 75%–100% of the total change.
+7. Extremely large fluctuation: Largest fluctuation ≥ 100% of the total change.",4

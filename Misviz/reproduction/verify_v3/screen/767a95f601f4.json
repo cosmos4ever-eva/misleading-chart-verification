@@ -1,0 +1,26 @@
+{
+  "key": "a8799468fa4fcec9f004f19a0ea5d112fc138a8cb35a01127337f83a54e2f33e",
+  "data": {
+    "axes": "Vertical linear scale 10-50 percent, ticks every 10; horizontal time periods.",
+    "suspects": [],
+    "evidence": "Blue point labels print percentages for each period; line connects points.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 10,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 72,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 428
+  },
+  "created": 1797754380
+}

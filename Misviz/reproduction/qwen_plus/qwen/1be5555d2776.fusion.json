@@ -1,0 +1,33 @@
+{
+  "key": "3615e433123a12e63e70f492ca4526c9aee82847b1ee72ffe7bcee1da404328a",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The blue line connects points along a chronological month axis; no unordered categories are connected and time is horizontal, not vertical."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The month ticks progress chronologically in two-month steps (Jun, Aug, Oct, Dec, Feb, Apr, repeating across years); the omitted intervening months are not a scrambling of the visible order."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The vertical axis ticks are evenly spaced at 5-unit intervals from 0 to 105, matching their physical gaps; no conflicting tick spacing is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The line is a continuous time series without magnitude labels attached to geometric marks; no inconsistent size-to-value comparison is present."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1779,
+    "completion_tokens": 159,
+    "total_tokens": 1938,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1523
+  },
+  "created": 1797771594
+}

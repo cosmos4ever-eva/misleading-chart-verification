@@ -1,0 +1,26 @@
+{
+  "key": "8b81ca24531fe993cebac01c1accff63db1617d32de745c252f0e05f1bd4a1a2",
+  "data": {
+    "axes": "category vs measure, actual labels: x='Role-Playing Games', 'Action', 'Shooter'; y='0%', '10%', '20%', '30%', '40%', '50%', '60%'",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis labels are ordered as 'Role-Playing Games', 'Action', 'Shooter'—a natural progression by genre popularity or release chronology is not evident; however, genres are nominal and do not have an inherent order, so no scrambling (O) is present. No L: lines connect ordered categories (x-axis is nominal, not time/ordered numeric). No T: tick marks at 0%,10%...60% are evenly spaced linearly and match physical gaps. No M: point positions align with labeled percentages (e.g., Male at ~50% on RPG, ~56% on Shooter; Female ~44%→31%→25%; Non-Gender ~7%→12%→17%)—ratios match printed values within visual tolerance; no magnitude-label mismatch.",
+    "directive": "None required—no risk confirmed; all four risks ruled out by visible evidence."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 900,
+    "completion_tokens": 265,
+    "total_tokens": 1165,
+    "completion_tokens_details": {
+      "text_tokens": 265
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 606,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771702
+}

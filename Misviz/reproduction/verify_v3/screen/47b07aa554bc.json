@@ -1,0 +1,26 @@
+{
+  "key": "82e27f105bc3ee9c440fbe9579fcd029ee9fa7ac67e0482de322e8c8abd9dc54",
+  "data": {
+    "axes": "No numeric axis; infographic uses nested circles and printed percentages.",
+    "suspects": [],
+    "evidence": "Printed labels give 4% and 42%; circles encode proportions without ticks or bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 72,
+    "total_tokens": 810,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 610
+  },
+  "created": 1797754376
+}

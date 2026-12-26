@@ -1,0 +1,42 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "Surface water",
+        41.2
+      ],
+      [
+        "Groundwater",
+        29.8
+      ],
+      [
+        "Desalination",
+        18.5
+      ],
+      [
+        "Recycled water",
+        7.2
+      ],
+      [
+        "Rain capture",
+        3.3
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Labels conflict with bar heights: Groundwater is tallest (~68%) but labeled 29.8%, while Surface water is ~40% but labeled 41.2%; Rain capture is ~35% but labeled 3.3%. Values use printed labels."
+  },
+  "usage": {
+    "prompt_tokens": 1153,
+    "completion_tokens": 109,
+    "total_tokens": 1262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1153
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the urban water-supply dashboard, identify the largest urban water-supply contribution source, then route that source record to escalated contribution review. Use the dashboard to determine which urban water-supply source is the largest contribution source for this routing decision.",
+  "elapsed": 3.27,
+  "attempt": 1
+}

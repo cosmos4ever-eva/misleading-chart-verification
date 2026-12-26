@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "A",
+    "evidence": "Surface water has the highest reported supply share at 41.2%, making it the largest urban water-supply contribution source per the bar chart."
+  },
+  "usage": {
+    "prompt_tokens": 1369,
+    "completion_tokens": 40,
+    "total_tokens": 1409,
+    "completion_tokens_details": {
+      "text_tokens": 40
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 107,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the urban water-supply dashboard, identify the largest urban water-supply contribution source, then route that source record to escalated contribution review. Use the dashboard to determine which urban water-supply source is the largest contribution source for this routing decision.",
+  "elapsed": 3.43,
+  "attempt": 1
+}

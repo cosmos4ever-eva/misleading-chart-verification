@@ -1,0 +1,74 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "2012",
+        950
+      ],
+      [
+        "2013",
+        1000
+      ],
+      [
+        "2014",
+        1500
+      ],
+      [
+        "2015",
+        1200
+      ],
+      [
+        "2016",
+        1400
+      ],
+      [
+        "2017",
+        1550
+      ],
+      [
+        "2018",
+        2100
+      ],
+      [
+        "2019",
+        2050
+      ],
+      [
+        "2020",
+        2000
+      ],
+      [
+        "2021",
+        2900
+      ],
+      [
+        "2022",
+        3200
+      ],
+      [
+        "2023",
+        3000
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Values are estimated from the line chart using y-axis gridlines; no exact data labels are present."
+  },
+  "usage": {
+    "prompt_tokens": 1151,
+    "total_tokens": 1367,
+    "completion_tokens": 216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 982,
+      "text_tokens": 169
+    },
+    "completion_tokens_details": {
+      "text_tokens": 216
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.",
+  "elapsed": 6.9,
+  "attempt": 1
+}

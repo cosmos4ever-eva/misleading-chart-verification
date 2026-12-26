@@ -1,0 +1,26 @@
+{
+  "key": "cac9565be57b84efcb11d8d617f0b2a46896d4abd88bbd0be5b0d2d3ccfa7bf5",
+  "data": {
+    "axes": "Vertical percent of assets, 0% to 100% in 20% ticks; six net-worth categories.",
+    "suspects": [],
+    "evidence": "Stacked colored segments encode asset shares; no individual bar values printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 78,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 322
+  },
+  "created": 1797754388
+}

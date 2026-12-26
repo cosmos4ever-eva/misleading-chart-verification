@@ -1,0 +1,26 @@
+{
+  "key": "3aa44d8e88d324ca287252651f044ec03b654f9492fcd3d81881fd80e2e377ff",
+  "data": {
+    "axes": "Horizontal percentage scale 0% to 100%, ticks every 10%; no printed values on individual bars.",
+    "suspects": [],
+    "evidence": "Orange and blue dots mark women's and men's percentages for each occupation; gray connectors are not filled bars or tracks.",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1158,
+    "completion_tokens": 87,
+    "total_tokens": 1245,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1030
+  },
+  "created": 1797754396
+}

@@ -1,0 +1,33 @@
+{
+  "key": "eb268a3c37974d6e1d2c893d35665d86a5cfba01f4beaff6129d6fae38afddb3",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bars align with the 0–3.0% axis; e.g., Weightlifting reaches about 2.65% and Modern Pentathlon about 0.15%, with no clear length/value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Tick gaps are approximately 90 px for each 0.5% step from 0.0% to 3.0%; the apparent 0.5% label is consistent with the regular scale."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis visibly includes 0.0% at the baseline, so nonzero values are not exaggerated by a truncated baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical percentage scale increases upward from 0.0% to 3.0%, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 172,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 640
+  },
+  "created": 1797754478
+}

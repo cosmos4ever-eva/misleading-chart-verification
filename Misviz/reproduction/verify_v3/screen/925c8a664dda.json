@@ -1,0 +1,125 @@
+{
+  "key": "746ac04da963664b141e42739e7f0d969fe3b49993ecdd615719c6573715e297",
+  "data": {
+    "axes": "Percent shares; no visible axis ticks or scale line",
+    "suspects": [],
+    "evidence": "Printed percentages beside paired horizontal bars encode values; bar lengths appear proportional",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        31.2,
+        225,
+        303,
+        420,
+        null
+      ],
+      [
+        24.1,
+        310,
+        331,
+        420,
+        null
+      ],
+      [
+        16.0,
+        395,
+        359,
+        420,
+        null
+      ],
+      [
+        15.1,
+        480,
+        383,
+        420,
+        null
+      ],
+      [
+        6.9,
+        565,
+        405,
+        420,
+        null
+      ],
+      [
+        6.5,
+        650,
+        409,
+        420,
+        null
+      ],
+      [
+        0.2,
+        735,
+        419,
+        420,
+        null
+      ],
+      [
+        65.4,
+        225,
+        600,
+        846,
+        null
+      ],
+      [
+        0.8,
+        310,
+        600,
+        602,
+        null
+      ],
+      [
+        10.4,
+        395,
+        600,
+        640,
+        null
+      ],
+      [
+        0.7,
+        480,
+        600,
+        602,
+        null
+      ],
+      [
+        1.1,
+        565,
+        600,
+        603,
+        null
+      ],
+      [
+        0.6,
+        650,
+        600,
+        602,
+        null
+      ],
+      [
+        21.1,
+        735,
+        600,
+        680,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1290,
+    "completion_tokens": 218,
+    "total_tokens": 1508,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1162
+  },
+  "created": 1797754385
+}

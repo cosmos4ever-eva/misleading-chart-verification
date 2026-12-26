@@ -1,0 +1,46 @@
+{
+  "id": "c01791af71cd",
+  "key": "204aefaaf01b25143d075ec0f5d1ddff6c9394f06319c873b8e8cb26ba14367e",
+  "before": [
+    "inappropriate item order",
+    "3d"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "grouped bar chart",
+        "ticks": [
+          "Before September",
+          "September",
+          "October",
+          "November",
+          "First 2 Weeks of December",
+          "Last 2 Weeks of December"
+        ],
+        "positions": [],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Six chronological shopping-period categories run left to right, each with paired blue Men and pink Women bars; no connecting lines. Values are labeled above bars, with November highest for both groups.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 672,
+        "completion_tokens": 97,
+        "total_tokens": 769,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 672
+      },
+      "model": "deepseek-flash",
+      "created": 1797753456
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [],
+  "after": [
+    "inappropriate item order",
+    "3d"
+  ]
+}

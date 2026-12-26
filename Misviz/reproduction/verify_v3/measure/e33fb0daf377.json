@@ -1,0 +1,13 @@
+{
+  "axes": [],
+  "size": [
+    800,
+    1600
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

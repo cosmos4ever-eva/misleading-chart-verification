@@ -1,0 +1,26 @@
+{
+  "key": "a3094ffe69ae7f123cda09de3d693e0c5000a2682aa987b34e51a6993e28853b",
+  "data": {
+    "axes": "No numeric axis; pie chart with a 60-80% label",
+    "suspects": [],
+    "evidence": "Pie slices encode proportions; no bars or scale ticks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 66,
+    "total_tokens": 536,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 342
+  },
+  "created": 1797754385
+}

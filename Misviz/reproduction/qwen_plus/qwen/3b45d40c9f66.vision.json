@@ -1,0 +1,26 @@
+{
+  "key": "457cd56d495ba896eb37b84fa33a26ec746ee1c1ee92debe40b8c3dcf29eccb8",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Flesch Kincaid Reading Ease bar ends at ~60 on x-axis but labeled 58.75; No. of Words bar ends at ~155 but labeled 155 (matches); No. of Sentences bar ends at ~84 and labeled 84 (matches); % of Complex Words bar ends at ~16 but labeled 15.96 (within rounding); Automated Readability Index bar ends at ~5 but labeled 4.99 (matches); SMOG Index bar ends at ~3.8 but labeled 3.83 (matches); Gunning Fog Score bar ends at ~3.1 but labeled 3.13 (matches); Flesch Kincaid Grade Level bar ends at ~5.6 but labeled 5.56 (matches). Only Flesch Kincaid Reading Ease shows visible geometric length (~60 units) exceeding its label (58.75) by >1 unit beyond typical rounding tolerance for linear scale.",
+    "directive": "Measure exact pixel length of Flesch Kincaid Reading Ease bar from baseline to tip and compare to full-scale 160-unit width to confirm if 58.75 is inconsistent."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 826,
+    "completion_tokens": 288,
+    "total_tokens": 1114,
+    "completion_tokens_details": {
+      "text_tokens": 288
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 532,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771598
+}

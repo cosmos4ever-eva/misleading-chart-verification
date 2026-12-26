@@ -1,0 +1,21 @@
+{
+  "id": "94c175d5f76b",
+  "predicted_misleader": "inappropriate use of pie chart",
+  "finish": "stop",
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 511,
+    "completion_tokens": 7,
+    "total_tokens": 518,
+    "completion_tokens_details": {
+      "text_tokens": 7
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 122,
+      "text_tokens": 389,
+      "cached_tokens": 0
+    }
+  },
+  "sha": "20bdd492c974d0b5d3c2c55e88fcfcb04edb59399dd5c5e67b6fac7f7362ca86",
+  "created": 1797771624
+}

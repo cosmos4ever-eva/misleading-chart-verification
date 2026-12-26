@@ -1,0 +1,26 @@
+{
+  "key": "1efe9d7296299fa0b209096059f1214f12b109d3ff2f71fbf84358977c878468",
+  "data": {
+    "axes": "No numeric axis or scale ticks; infographic uses a grid of tank icons with 8 white icons highlighted.",
+    "suspects": [],
+    "evidence": "Text states 8 days and 12 years; no individual bar labels or measurable axis.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 81,
+    "total_tokens": 1011,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 802
+  },
+  "created": 1797754391
+}

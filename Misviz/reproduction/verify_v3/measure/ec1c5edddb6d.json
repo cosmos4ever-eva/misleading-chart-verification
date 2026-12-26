@@ -1,0 +1,137 @@
+{
+  "rectangles": [
+    {
+      "label": 13.0,
+      "center": 134.5,
+      "start": 250,
+      "length": 381,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 11.8,
+      "center": 183.0,
+      "start": 250,
+      "length": 346,
+      "thickness": 34,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 11.6,
+      "center": 231.5,
+      "start": 250,
+      "length": 340,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 9.3,
+      "center": 279.5,
+      "start": 250,
+      "length": 272,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    },
+    {
+      "label": 8.97,
+      "center": 327.5,
+      "start": 250,
+      "length": 261,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": -0.5
+    },
+    {
+      "label": 5.3,
+      "center": 376.0,
+      "start": 250,
+      "length": 155,
+      "thickness": 36,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    },
+    {
+      "label": 5.3,
+      "center": 424.0,
+      "start": 250,
+      "length": 155,
+      "thickness": 36,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    },
+    {
+      "label": 5.1,
+      "center": 472.5,
+      "start": 250,
+      "length": 149,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    },
+    {
+      "label": 2.9,
+      "center": 520.5,
+      "start": 250,
+      "length": 85,
+      "thickness": 35,
+      "track_px": null,
+      "relative_gap_pp": 0.0
+    },
+    {
+      "label": 2.6,
+      "center": 569.0,
+      "start": 250,
+      "length": 76,
+      "thickness": 36,
+      "track_px": null,
+      "relative_gap_pp": -0.1
+    }
+  ],
+  "baseline_spread": 0,
+  "axis_origin": "left",
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "locations": [
+        200,
+        272,
+        344,
+        419,
+        491,
+        564,
+        635,
+        709,
+        782
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1071,
+    664
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": true
+  }
+}

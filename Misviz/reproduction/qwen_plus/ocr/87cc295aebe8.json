@@ -1,0 +1,68 @@
+[
+  [
+    "Democracy Index and the Word \"Democratic\" in the Name of the Country",
+    433,
+    44,
+    0.972
+  ],
+  [
+    "10",
+    15,
+    71,
+    0.999
+  ],
+  [
+    "Fulldemocracy",
+    532,
+    132,
+    0.998
+  ],
+  [
+    "Flaweddemocracy",
+    548,
+    185,
+    0.997
+  ],
+  [
+    "Hybrid regime",
+    529,
+    240,
+    0.999
+  ],
+  [
+    "Authoritarian",
+    525,
+    291,
+    0.999
+  ],
+  [
+    "Countrieswiththeword\"Democratic\"intheirname",
+    700,
+    344,
+    0.98
+  ],
+  [
+    "Full democracies",
+    76,
+    976,
+    0.994
+  ],
+  [
+    "Flawed democracies",
+    261,
+    977,
+    0.974
+  ],
+  [
+    "Hybrid regimes",
+    495,
+    978,
+    0.967
+  ],
+  [
+    "Authoritarian",
+    722,
+    977,
+    1.0
+  ]
+]

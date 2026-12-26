@@ -1,0 +1,39 @@
+{
+  "id": "0ad1d8645803",
+  "v1": [
+    "inappropriate axis range",
+    "truncated axis"
+  ],
+  "v2": [
+    "inappropriate axis range",
+    "truncated axis"
+  ],
+  "geometry": {
+    "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "year_deltas": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "x_deltas": [
+      113,
+      115,
+      116,
+      114,
+      115,
+      115
+    ],
+    "uneven_values_at_regular_spacing": false
+  }
+}

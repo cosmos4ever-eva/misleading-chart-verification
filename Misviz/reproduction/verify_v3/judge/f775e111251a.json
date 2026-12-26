@@ -1,0 +1,33 @@
+{
+  "key": "e166a916044d26b35ad6f90272548baf6b249350b3cbae5e90b60b236dd36263",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Orange fills are not proportional to printed percentages: 26% is 248 px, 22% is 228 px, 11% is 95 px, 13% is 107 px, 11% is 95 px, 7% is 69 px, and 10% is 86 px. The 13% bar is longer than the 11% bars, but the 10% bar is shorter than the 11% bars; the 7% bar is also disproportionately long relative to 10%."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick labels are visible; the percentages are printed at the right of each bar, so tick-interval consistency cannot be assessed."
+    },
+    "L": {
+      "status": "absent",
+      "why": "All bars share the same left baseline, and the chart is presented as a percentage breakdown rather than a truncated numeric axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is shown; the bars are ordered by category rather than by a visibly reversed scale."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1107,
+    "completion_tokens": 223,
+    "total_tokens": 1330,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 979
+  },
+  "created": 1797754507
+}

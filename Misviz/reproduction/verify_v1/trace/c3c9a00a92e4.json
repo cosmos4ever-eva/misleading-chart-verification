@@ -1,0 +1,53 @@
+{
+  "id": "c3c9a00a92e4",
+  "key": "41ddcf9c6caeba61a21a099776a688dbbb6c2e8111305402f75a6ce509172b83",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "grouped bar chart",
+        "ticks": [
+          "PlayStation (original)",
+          "PlayStation 2",
+          "Xbox (original)",
+          "PlayStation 3",
+          "Xbox 360",
+          "PlayStation 4",
+          "Xbox One"
+        ],
+        "positions": [
+          102.49,
+          155,
+          24,
+          83.8,
+          84,
+          53.4,
+          26
+        ],
+        "line": "categorical_x",
+        "order": "grouped_valid",
+        "evidence": "Bars are arranged left to right in four generation groups: 5th (PlayStation original), 6th (PlayStation 2, Xbox original), 7th (PlayStation 3, Xbox 360), and 8th (PlayStation 4, Xbox One). Values are printed above the bars and match the vertical axis; no connecting line is present.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 785,
+        "completion_tokens": 167,
+        "total_tokens": 952,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 785
+      },
+      "model": "deepseek-flash",
+      "created": 1797753457
+    }
+  ],
+  "sequence": "irregular",
+  "removed": [],
+  "after": [
+    "inappropriate item order"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        25000.0,
+        20000.0,
+        15000.0,
+        10000.0,
+        5000.0
+      ],
+      "locations": [
+        29,
+        180,
+        331,
+        482,
+        630
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    576,
+    445
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

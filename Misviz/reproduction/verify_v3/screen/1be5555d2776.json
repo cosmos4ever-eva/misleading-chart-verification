@@ -1,0 +1,26 @@
+{
+  "key": "67ded77a6899a62a2456a6209b8b1284cfc097662e8e3a13b886f236b8c2024b",
+  "data": {
+    "axes": "Vertical linear scale 0-105 in steps of 5, labeled Motherlover; horizontal timeline labeled Month.",
+    "suspects": [],
+    "evidence": "A single blue line encodes values against horizontal gridlines; no individual bar labels or contrasting bar tracks.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 84,
+    "total_tokens": 1019,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 807
+  },
+  "created": 1797754369
+}

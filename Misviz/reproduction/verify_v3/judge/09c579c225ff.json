@@ -1,0 +1,33 @@
+{
+  "key": "63a7cd3ffb0dfbf46d42261b63b42f3f578e75e6b660cb9970338e043fcc1008",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "The 6.4 million bar is about 75 px tall, nearly the same as the 2.3 million bar at 76 px, while the 0–6 axis implies 6.4 should be roughly 2.8 times taller; the 6.4 bar is also visibly truncated at the top."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Right-axis ticks 0, 2, 4, 6 are evenly spaced and align with the bar scale; category spacing is irregular but categories are not a numeric axis."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 0 at the bottom, so the baseline is not truncated."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0 to 6, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1238,
+    "completion_tokens": 176,
+    "total_tokens": 1414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1238
+  },
+  "created": 1797754476
+}

@@ -1,0 +1,26 @@
+{
+  "key": "3a0e8d9b5b22047c60a7c67241c0ca5f042eca3b4fdbbd1a21db6f1442ff7197",
+  "data": {
+    "axes": "No axis; three infographic percentages of 256 dog bite fatalities, 2000-2009.",
+    "suspects": [],
+    "evidence": "Printed percentages 84%, 76%, and 20% accompany three circular infographic segments.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 473,
+    "completion_tokens": 81,
+    "total_tokens": 554,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 473
+  },
+  "created": 1797754361
+}

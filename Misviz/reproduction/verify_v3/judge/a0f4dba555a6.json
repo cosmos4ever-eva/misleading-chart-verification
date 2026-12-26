@@ -1,0 +1,33 @@
+{
+  "key": "f5dc8b6d648e72ad08173aea758d00dd54c9562727e621b87c8f95f05389e2ee",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Stacked bars reach 100% and segment heights align with the 0–100% axis; no clear physical-length conflict with printed values."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks are evenly spaced at 20% intervals from 0% to 100%; x-axis uses ordered net-worth categories, so unequal category spacing is not an inconsistent numeric interval."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 0% and is not visibly truncated."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0% to 100%, and net-worth categories increase left to right; no inversion is evident."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 884,
+    "completion_tokens": 148,
+    "total_tokens": 1032,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 756
+  },
+  "created": 1797754490
+}

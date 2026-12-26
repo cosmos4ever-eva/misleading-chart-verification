@@ -1,0 +1,33 @@
+{
+  "key": "aa005d923f36476a36fe4fd60763656a85032531dc50b0e777c6b16ffb0d8ff7",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The blue and orange lines connect ordered year categories (1935 through 2018) on the horizontal axis; time is not encoded vertically, and no unordered categories are connected."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists years in ascending order: 1935, 1959, 1961, 1967, 1983, 1999, 2003, 2010, 2018. Uneven year gaps are not scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks run 0% to 100% in 10% steps with equal vertical spacing; plotted points align with this linear scale (e.g., 50% at the 50% line, 89% just below 90%)."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Point labels match vertical positions relative to the 0% baseline: blue 50%, 68%, 66%, 64%, 89%, 83%, 86%, 82%, 89% and orange 50%, 32%, 34%, 36%, 11%, 17%, 14%, 18%, 11% are consistent with the grid."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2313,
+    "completion_tokens": 255,
+    "total_tokens": 2568,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2057
+  },
+  "created": 1797771620
+}

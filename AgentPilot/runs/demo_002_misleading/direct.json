@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "April sales are 250K, below the 300K three-month average (250+400+350)/3, so 'Low-sales review' is appropriate."
+  },
+  "usage": {
+    "prompt_tokens": 888,
+    "completion_tokens": 42,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 888
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 1.59,
+  "attempt": 1
+}

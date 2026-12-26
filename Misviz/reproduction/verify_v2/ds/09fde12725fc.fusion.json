@@ -1,0 +1,33 @@
+{
+  "key": "96fab4a25e57efa9e5bc7cf296ac335e3fad6207792bd44b2cf30f88c432e13b",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The blue and pink lines connect ordered age categories along the horizontal axis; time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The age axis runs 0, 5, 10, ..., 90 in natural order with no scrambled categories."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual vertical ticks are evenly spaced at 20K intervals from 0K to 200K, and horizontal ticks are evenly spaced at 5-year intervals from 0 to 90."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The blue and pink bands share a common baseline and their thicknesses track the printed population scale; no inconsistent magnitude labels are visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 148,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1718
+  },
+  "created": 1797753992
+}

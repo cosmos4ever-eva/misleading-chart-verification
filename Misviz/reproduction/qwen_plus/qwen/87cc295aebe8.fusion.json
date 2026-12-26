@@ -1,0 +1,33 @@
+{
+  "key": "d6f3d935b157a6daa9ae964738e063cb0f04f8abc38bd1066bfb107906c23d0c",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects unordered categories or encodes time vertically; the red marks are vertical bars within a descending area chart."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis reads Full democracies, Flawed democracies, Hybrid regimes, Authoritarian in the natural ordered sequence; no scrambling is visible."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0 through 10 are evenly spaced and aligned with evenly spaced horizontal gridlines; no tick-gap conflict."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The area heights descend from about 10 to about 1 in step with the y-axis scale; no printed magnitude labels conflict with the geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1967,
+    "completion_tokens": 146,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1711
+  },
+  "created": 1797772243
+}

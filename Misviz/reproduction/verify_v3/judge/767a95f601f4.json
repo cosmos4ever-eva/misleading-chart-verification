@@ -1,0 +1,33 @@
+{
+  "key": "591ca6564151c391be9fec20043eb5b38baee48105cbfa306de0c10d7a55e721",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Plotted point heights match printed percentages on the 10-50 linear scale; e.g., 10.7 sits just above 10 and 50 sits at 50."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 10,20,30,40,50 are evenly spaced at about 142 px per 10 units; x categories are evenly spaced."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The y-axis starts at 10 rather than zero, but the chart is a line chart with labeled values and no bars; the nonzero baseline does not visibly exaggerate bar lengths."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 10 to 50, consistent with conventional numeric orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1185,
+    "completion_tokens": 162,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1057
+  },
+  "created": 1797754486
+}

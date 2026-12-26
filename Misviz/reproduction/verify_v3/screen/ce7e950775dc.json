@@ -1,0 +1,26 @@
+{
+  "key": "a5bde273b886c2fe74165a66bbd409c5e1aee079b6e55266c315e3c108d2237f",
+  "data": {
+    "axes": "No axis; single 85% pie-chart infographic",
+    "suspects": [],
+    "evidence": "Printed 85% labels a pie sector; no bar or progress track",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 466,
+    "completion_tokens": 67,
+    "total_tokens": 533,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 338
+  },
+  "created": 1797754397
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "C",
+    "evidence": "Case count rises steadily from near 0 on Mar03 to ~1450 by Mar22, a clear increasing trend warranting rising-case escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1386,
+    "total_tokens": 1431,
+    "completion_tokens": 45,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 124
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 12.1,
+  "attempt": 1
+}

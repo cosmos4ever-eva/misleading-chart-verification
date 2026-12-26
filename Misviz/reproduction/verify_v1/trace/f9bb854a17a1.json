@@ -1,0 +1,47 @@
+{
+  "id": "f9bb854a17a1",
+  "key": "0328167dca870e5e806685134a85d968c28c7bf38a1b6758021b0f5d77bfead7",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart",
+        "ticks": [
+          "Canada",
+          "United States",
+          "United Kingdom",
+          "China"
+        ],
+        "positions": [
+          2555,
+          1825,
+          1095,
+          15
+        ],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Four vertical cyan bars are arranged left to right for Canada, United States, United Kingdom, and China, with values 2555, 1825, 1095, and 15 labeled above them. The categories are nominal countries, and the bars decrease monotonically in height; no connecting line is present.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 834,
+        "completion_tokens": 116,
+        "total_tokens": 950,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 834
+      },
+      "model": "deepseek-flash",
+      "created": 1797753461
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

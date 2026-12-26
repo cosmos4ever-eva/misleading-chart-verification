@@ -1,0 +1,26 @@
+{
+  "key": "572c1e7c7197fd99d80b633b39f8f89cbc395b2b699c2ab75d00bc88f9ee5169",
+  "data": {
+    "axes": "No axis; pie chart with percentage labels",
+    "suspects": [],
+    "evidence": "Percentages printed beside pie slices encode market share",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 465,
+    "completion_tokens": 58,
+    "total_tokens": 523,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 337
+  },
+  "created": 1797754386
+}

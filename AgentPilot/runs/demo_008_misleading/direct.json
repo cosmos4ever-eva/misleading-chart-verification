@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July visitors are 200, below the three-month average of 300 (200+400+300)/3, so select 'Low-visitor review' for July."
+  },
+  "usage": {
+    "prompt_tokens": 889,
+    "completion_tokens": 42,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 889
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. ",
+  "elapsed": 1.62,
+  "attempt": 1
+}

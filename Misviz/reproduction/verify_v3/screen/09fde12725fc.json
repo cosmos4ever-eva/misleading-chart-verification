@@ -1,0 +1,26 @@
+{
+  "key": "a22e905ed9c6baa58ef40055579ff78f9c096a0cc04ac8212a08018fd2cad2a0",
+  "data": {
+    "axes": "Vertical population axis 0K to 200K in 20K ticks; horizontal age axis 0 to 90 in 5-year ticks.",
+    "suspects": [],
+    "evidence": "Two colored line series encode population by age; no bars or progress bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1195,
+    "completion_tokens": 88,
+    "total_tokens": 1283,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1067
+  },
+  "created": 1797754363
+}

@@ -1,0 +1,53 @@
+{
+  "id": "3b45d40c9f66",
+  "key": "9ec8b0f40b5b931c605a9b63ff239aaabe14240a38efd5893927a51c6b2363da",
+  "before": [
+    "inappropriate axis range",
+    "inappropriate use of line chart",
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "horizontal bar chart",
+        "ticks": [
+          "Average syllables per word",
+          "% of Complex Words",
+          "No. of Complex Words",
+          "No. of Words",
+          "No. of Sentences",
+          "Automated Readability Index",
+          "SMOG Index",
+          "Gunning Fog Score",
+          "Flesch Kincaid Grade Level",
+          "Flesch Kincaid Reading Ease"
+        ],
+        "positions": [],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Ten nominal text metrics are listed vertically, each with a horizontal bar and a printed value; the bars use two different horizontal scales (percent at top, counts at bottom), and the categories have no inherent sequence.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 137,
+        "total_tokens": 593,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 456
+      },
+      "model": "deepseek-flash",
+      "created": 1797753446
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": [
+    "inappropriate axis range",
+    "inappropriate use of line chart"
+  ]
+}

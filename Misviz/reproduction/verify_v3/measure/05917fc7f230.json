@@ -1,0 +1,66 @@
+{
+  "axes": [
+    {
+      "axis": "x",
+      "values": [
+        2016.0,
+        2017.0,
+        2018.0,
+        2019.0,
+        2020.0,
+        2021.0,
+        2022.0,
+        2023.0,
+        2024.0,
+        2025.0,
+        2026.0
+      ],
+      "locations": [
+        115,
+        199,
+        283,
+        365,
+        449,
+        532,
+        616,
+        700,
+        784,
+        868,
+        951
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        500000.0,
+        400000.0,
+        300000.0,
+        200000.0
+      ],
+      "locations": [
+        78,
+        358,
+        640,
+        919
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    624,
+    351
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": true
+  }
+}

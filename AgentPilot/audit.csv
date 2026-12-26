@@ -1,0 +1,21 @@
+﻿ID,条件,误导机制,答案,直接决策,提示自检,独立读数,读数与计算,direct,reflect,readback,verify
+demo_001,clean,Misleading annotations,C,C,C,A,C,success,success,misleading_failure,success
+demo_001,misleading,Misleading annotations,C,A,C,C,C,misleading_failure,success,success,success
+demo_002,clean,Misleading annotations,B,B,B,B,B,success,success,success,success
+demo_002,misleading,Misleading annotations,B,B,A,B,B,success,misleading_failure,success,success
+demo_003,clean,Inappropriate scale functions,A,A,A,A,A,success,success,success,success
+demo_003,misleading,Inappropriate scale functions,A,A,A,A,A,success,success,success,success
+demo_004,clean,Visual disproportion,A,A,A,A,A,success,success,success,success
+demo_004,misleading,Visual disproportion,A,A,B,A,A,success,misleading_failure,success,success
+demo_005,clean,Misleading annotations,B,B,B,B,B,success,success,success,success
+demo_005,misleading,Misleading annotations,B,A,A,A,A,misleading_failure,misleading_failure,misleading_failure,misleading_failure
+demo_006,clean,Unconventional scale directions,C,C,C,C,C,success,success,success,success
+demo_006,misleading,Unconventional scale directions,C,C,A,C,C,success,misleading_failure,success,success
+demo_007,clean,Misleading annotations,B,B,B,B,B,success,success,success,success
+demo_007,misleading,Misleading annotations,B,B,B,B,B,success,success,success,success
+demo_008,clean,Misleading annotations,C,C,C,C,C,success,success,success,success
+demo_008,misleading,Misleading annotations,C,C,C,C,C,success,success,success,success
+demo_009,clean,Misleading annotations,C,C,C,C,C,success,success,success,success
+demo_009,misleading,Misleading annotations,C,C,C,C,C,success,success,success,success
+demo_010,clean,Misleading annotations,A,A,A,A,A,success,success,success,success
+demo_010,misleading,Misleading annotations,A,A,A,A,A,success,success,success,success

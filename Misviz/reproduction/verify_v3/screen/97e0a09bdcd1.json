@@ -1,0 +1,44 @@
+{
+  "key": "3f713d00e5c94c20cdeaac20a407a771fbcf254e4583aa0759f2f337b7e376c6",
+  "data": {
+    "axes": "Vertical bars labeled in percent; unlabeled tick marks, no printed scale values",
+    "suspects": [
+      "2013 bar labeled 30%",
+      "2014 bar labeled 86%"
+    ],
+    "evidence": "Bar heights encode percentages printed above each bar; tick marks lack numbers",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        30,
+        155,
+        755,
+        645,
+        null
+      ],
+      [
+        86,
+        415,
+        755,
+        395,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 954,
+    "completion_tokens": 103,
+    "total_tokens": 1057,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 826
+  },
+  "created": 1797754387
+}

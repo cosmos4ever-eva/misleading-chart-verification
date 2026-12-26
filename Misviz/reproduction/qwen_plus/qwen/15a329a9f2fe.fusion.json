@@ -1,0 +1,33 @@
+{
+  "key": "b3b129c0265e940f4ef35cbdf404f392767de06444f24cfda2c95e68d6c176af",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "All three charts use vertical bars over categorical labels; no line connects unordered categories and time is horizontal in the era chart."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Manufacturer and model axes are nominal categories; the era axis is chronological. No naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Era ticks 0–50, manufacturer ticks 0–14, and model ticks 0–7 are evenly spaced and match their linear gridlines."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match printed values: e.g., Ford 12, Ferrari 9, Lamborghini 9, Porsche 8; 918 2, 240Z 6, F40 4, NSX 5, Supra 3."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2431,
+    "completion_tokens": 173,
+    "total_tokens": 2604,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2175
+  },
+  "created": 1797771569
+}

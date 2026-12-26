@@ -1,0 +1,57 @@
+{
+  "id": "a60228609e0f",
+  "key": "619b37a57e72ec69fb90eace6e4e0c83eacd69d05f42139811b0530c26302ed1",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "stacked area chart",
+        "ticks": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "positions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "The x-axis is labeled Season and shows consecutive integer ticks 1 through 9 in ascending order. Colored stacked bands connect values across these seasons, with the bottom Michael band declining to zero at season 8 and the remaining bands continuing through season 9.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 904,
+        "completion_tokens": 122,
+        "total_tokens": 1026,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 904
+      },
+      "model": "deepseek-flash",
+      "created": 1797753454
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

@@ -1,0 +1,26 @@
+{
+  "key": "d0fb7761a92c39631acc88cd7c713fe73f7e67dba12025f1d3e666cc72d55b90",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis (hall names) is sorted by average draw magnitude (descending top-to-bottom: Avg. Amelia Earhart at top ~2800 kW, Avg. Cary Quad at bottom ~400 kW), not by natural order (e.g., alphabetical, building number, or physical layout). This is a scrambled naturally unordered categorical axis—nominal categories should not be reordered unless explicitly justified; here no such justification is visible. No L: time is horizontal and correctly ordered. No T: y-axis ticks (0,200,...,3200) match physical spacing linearly. No M: layer heights correspond to value differences (e.g., gap between 400 and 600 = 200 units, matches visual thickness); no label–size mismatch observed.",
+    "directive": "Confirm hall list ordering is intentional (e.g., user-specified sort) rather than accidental scrambling; if nominal, it violates O."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 2556,
+    "completion_tokens": 226,
+    "total_tokens": 2782,
+    "completion_tokens_details": {
+      "text_tokens": 226
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 2262,
+      "text_tokens": 294,
+      "cached_tokens": 2176
+    }
+  },
+  "created": 1797771659
+}

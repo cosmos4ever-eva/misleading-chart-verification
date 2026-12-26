@@ -1,0 +1,33 @@
+{
+  "key": "4ef9ce2c9fcf9aa551e52073bbc41c6a33590a3790ee77adcc424c1480fadb57",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the bars; the categories are discrete vertical bars, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal cartoonists/studios (Trey Parker and Matt Stone, Matt Groening, Hanna-Barbera, John Lasseter, Stephen Hillenburg, Tim Burton, Mike Judge, Seth MacFarlane, Terry Gilliam); no naturally ordered sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks are 0, 100, 200, 300, 400, 500, 600, 700, 800, 900, evenly spaced on a linear scale with matching physical gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights align with the linear grid: Trey Parker and Matt Stone near 800, Matt Groening near 500, Hanna-Barbera near 300, John Lasseter near 100, and the remaining bars below 100; no printed magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1147,
+    "completion_tokens": 220,
+    "total_tokens": 1367,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 891
+  },
+  "created": 1797754032
+}

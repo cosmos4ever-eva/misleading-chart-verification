@@ -1,0 +1,46 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "2010",
+        2000
+      ],
+      [
+        "2011",
+        2200
+      ],
+      [
+        "2012",
+        2400
+      ],
+      [
+        "2013",
+        2600
+      ],
+      [
+        "2014",
+        2800
+      ],
+      [
+        "2015",
+        3000
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Single straight line with no markers; intermediate years estimated by linear interpolation. Y-axis units are not specified."
+  },
+  "usage": {
+    "prompt_tokens": 816,
+    "completion_tokens": 76,
+    "total_tokens": 892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 816
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the City A population dashboard for 2010-2015, then choose the follow-up route for the population planning workflow. Use the City A population dashboard as the evidence source for the population trend routing decision.",
+  "elapsed": 1.8,
+  "attempt": 1
+}

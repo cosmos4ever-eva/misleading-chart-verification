@@ -1,0 +1,33 @@
+{
+  "key": "d920152fb52b6e58f0f40d97588d4dabb2bab0b74c8df41be245b7dfabc9d3f4",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Horizontal bars connect each nominal category to its own value; no line connects categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal response options, not a naturally ordered sequence; no ranks, dates, or ordered levels are scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual bottom ticks run 0,10,20,...,90 at evenly spaced vertical gridlines; the linear spacing matches the printed tick values."
+    },
+    "M": {
+      "status": "high",
+      "why": "The 0.88% bar extends to about 90 on the axis, while the 95.69% bar ends near 84 and the 86.49% bar near 20; these bar lengths contradict their printed percentages."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1987,
+    "completion_tokens": 163,
+    "total_tokens": 2150,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1731
+  },
+  "created": 1797772302
+}

@@ -1,0 +1,33 @@
+{
+  "key": "7682e80d3a909ae3384ce74802af52f81401644c5817d9e318ee32568e7770ac",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Three solid lines with circular markers connect the nine discrete game-title categories (Assassin's Creed through Origins), implying a continuous trend across nominal titles."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists the titles in release order (Assassin's Creed, II, Brotherhood, Revelations, III, IV, Unity, Syndicate, Origins); no ordered axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0, 20, 40, 60, 80, 100 are evenly spaced and their physical gaps are equal, matching the linear scale."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Marker heights match the 0–100 scale (e.g., yellow Unity near 33, black Unity near 70, red II near 90); no printed magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2579,
+    "completion_tokens": 183,
+    "total_tokens": 2762,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2323
+  },
+  "created": 1797771691
+}

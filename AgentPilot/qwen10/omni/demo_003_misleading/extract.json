@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "Nuclear",
+        45
+      ],
+      [
+        "Fossil Fuels",
+        30
+      ],
+      [
+        "Renewables",
+        15
+      ],
+      [
+        "Hydroelectric",
+        10
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "The pie chart slices do not visually correspond to their labeled percentages (e.g., Nuclear is labeled 45% but appears smaller than Fossil Fuels at 30%). The extraction relies strictly on the numerical text labels provided in the image."
+  },
+  "usage": {
+    "prompt_tokens": 2702,
+    "total_tokens": 2825,
+    "completion_tokens": 123,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2522,
+      "text_tokens": 180
+    },
+    "completion_tokens_details": {
+      "text_tokens": 123
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.",
+  "elapsed": 15.23,
+  "attempt": 1
+}

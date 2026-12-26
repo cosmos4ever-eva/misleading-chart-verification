@@ -1,0 +1,33 @@
+{
+  "key": "126fbab1f8193c7663197a7d0c3b2651791dfeb5a3d8d34c988ff5b33d86c750",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The four colored lines connect sequential daily dates from 15/mar to 11/mai; no unordered categories are connected and time runs horizontally."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The x-axis date labels progress chronologically left to right with regular daily spacing; no categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis ticks 1, 10, 100, 1000 and 10000 are evenly spaced, consistent with a logarithmic scale rather than a conflicting linear axis."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The endpoint labels CURITIBA 364, FOZ DO IGUAÇU 113 and CASCAVEL 73 sit at heights consistent with those values on the log axis; LONDRINA has no printed magnitude to compare."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1298,
+    "completion_tokens": 174,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1042
+  },
+  "created": 1797754002
+}

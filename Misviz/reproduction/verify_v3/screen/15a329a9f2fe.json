@@ -1,0 +1,26 @@
+{
+  "key": "624e613b90d663f03add189212efe2a2bcb58039a1132b77762c9e8ab65c73f0",
+  "data": {
+    "axes": "Three vertical bar charts with linear y-axes labeled 'Entries in top 100'; scales 0-50, 0-14, and 0-7.",
+    "suspects": [],
+    "evidence": "Bar heights encode counts against labeled y-axis ticks; no individual bar numbers printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 91,
+    "total_tokens": 1347,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1128
+  },
+  "created": 1797754367
+}

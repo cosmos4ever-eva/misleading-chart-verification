@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "B",
+    "evidence": "April sales (250K) are below the three-month average (350K), confirming low performance and requiring 'Low-sales review' per task criteria."
+  },
+  "usage": {
+    "prompt_tokens": 1570,
+    "total_tokens": 1614,
+    "completion_tokens": 44,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 308
+    },
+    "completion_tokens_details": {
+      "text_tokens": 44
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"April sales (~250K) are significantly below the three-month average line (350K), indicating low performance requiring review.\"}\nEvidence: {\"values\": [[\"April\", 250], [\"May\", 450], [\"June\", 350]], \"quality\": \"exact\", \"caveat\": \"Sales values are read from the bar heights against the Y-axis (in $K). The red dashed line indicates a calculated average of 350, which is ignored for individual data extraction.\"}\nComputed: {\"mean\": 350, \"maximum\": [\"May\", 450], \"first\": [\"April\", 250], \"last\": [\"June\", 350], \"last_minus_first\": 100}",
+  "elapsed": 5.39,
+  "attempt": 1
+}

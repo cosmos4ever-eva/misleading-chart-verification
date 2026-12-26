@@ -1,0 +1,33 @@
+{
+  "key": "0dad122cb0d6a881ee83d02aa16fdb107f7858e8e3640fd8236e48b2d6a4cd08",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects categories and no time axis is encoded vertically; the chart uses horizontal stacked bars for Sex, Race, Education and Income."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Category sequences are naturally ordered: Male/Female; White, Black, Hispanic/Latino, Asian, Other; education from High school or less to Postgraduate study; income from Under $30,000 to $250,000 or more."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric tick axis is shown; the bars share a common baseline and the printed percentages are labels, not axis ticks."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Printed percentages match the visible bar lengths relative to the common baseline, including 41% vs 53%, 88% vs 8%, 58% vs 37%, and 46% vs 48%; gray remainder segments are consistent."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 189,
+    "total_tokens": 2119,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1674
+  },
+  "created": 1797754032
+}

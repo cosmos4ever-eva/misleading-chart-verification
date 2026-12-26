@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "C",
+    "evidence": "July=200, August=400, September=300; three-month mean=(200+400+300)/3=300. July is below average, so 'Low-visitor review' applies. The dashed line at 200 is not the true average."
+  },
+  "usage": {
+    "prompt_tokens": 1568,
+    "total_tokens": 1646,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 306
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"July's bar (200) equals the dashed three-month average line (200), so July is at average, warranting 'Normal monitoring'.\"}\nEvidence: {\"values\": [[\"July\", 200], [\"August\", 400], [\"September\", 300]], \"quality\": \"exact\", \"caveat\": \"Bars align with y-axis ticks; orange dashed Average line at 200 ignored as reference.\"}\nComputed: {\"mean\": 300, \"maximum\": [\"August\", 400], \"first\": [\"July\", 200], \"last\": [\"September\", 300], \"last_minus_first\": 100}",
+  "elapsed": 4.93,
+  "attempt": 1
+}

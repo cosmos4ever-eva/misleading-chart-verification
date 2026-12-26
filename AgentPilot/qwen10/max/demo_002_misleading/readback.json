@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "B",
+    "evidence": "April=250, May=450, June=350; three-month average=(250+450+350)/3=350. April is below average, so 'Low-sales review' applies. Candidate misread the 250 line as the average."
+  },
+  "usage": {
+    "prompt_tokens": 1512,
+    "total_tokens": 1588,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 250
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"A\", \"evidence\": \"April sales (~250) equal the three-month average line (250), so April is at average, warranting 'Normal monitoring' status.\"}\nEvidence: {\"values\": [[\"April\", 250], [\"May\", 450], [\"June\", 350]], \"quality\": \"exact\", \"caveat\": \"Values read from y-axis ticks in $K; red dashed average line (350) ignored per instructions.\"}",
+  "elapsed": 4.45,
+  "attempt": 1
+}

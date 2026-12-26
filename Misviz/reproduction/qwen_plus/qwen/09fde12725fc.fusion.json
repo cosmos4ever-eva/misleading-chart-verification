@@ -1,0 +1,33 @@
+{
+  "key": "399934e686f7e6443519f17c96ca6ced55183b2b284e3a710c03cdea694aafff",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The connected series are population by age, an ordered numeric progression; no unordered categories are connected."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The horizontal category axis is age, labeled 0, 5, 10, ..., 90 in monotonic order; no scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical ticks 0K through 200K are evenly spaced in the image, with each 20K interval occupying the same physical gap; the apparent compression near 0K is not supported by the tick positions."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The plotted heights align with the linear vertical scale: the peak near age 30 is just below 180K, and the 100K level is halfway between 0K and 200K; no magnitude-label mismatch is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2045,
+    "completion_tokens": 177,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1789
+  },
+  "created": 1797771553
+}

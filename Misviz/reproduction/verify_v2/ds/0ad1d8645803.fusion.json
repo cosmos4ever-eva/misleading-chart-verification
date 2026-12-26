@@ -1,0 +1,33 @@
+{
+  "key": "f28b9c1fb5c6059fb605126886c54287481d366c7cf654aced7921879507e72e",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Top chart connects five team categories across ordered years 2012–2018; time is horizontal and the vertical axis is rank, so the lines encode rank changes rather than a continuous value trend."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The top chart's vertical rank axis is ordered 1–5, and the year axes run 2012–2018 in order; no categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The lower charts use linear $2B and $4B ticks with evenly spaced horizontal gridlines; the top chart's rank ticks 1–5 are evenly spaced. No tick-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights track the printed values: e.g. Dallas 2012 $1.85B and 2018 $4.80B, Manchester 2012 $2.23B and 2018 $4.12B, Real Madrid 2012 $1.88B and 2018 $4.09B, Barcelona 2012 $1.31B and 2018 $4.06B, Yankees 2012 $1.85B and 2018 $4.00B; relative heights are consistent."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2161,
+    "completion_tokens": 266,
+    "total_tokens": 2427,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1905
+  },
+  "created": 1797753992
+}

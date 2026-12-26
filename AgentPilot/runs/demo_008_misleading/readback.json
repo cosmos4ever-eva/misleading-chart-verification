@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July bar is 200, below the three-month average of 300 (200+400+300)/3, so 'Low-visitor review' is correct."
+  },
+  "usage": {
+    "prompt_tokens": 1021,
+    "completion_tokens": 41,
+    "total_tokens": 1062,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1021
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"C\", \"evidence\": \"July visitors are 200, below the three-month average of 300 (200+400+300)/3, so select 'Low-visitor review' for July.\"}\nEvidence: {\"values\": [[\"July\", 200], [\"August\", 400], [\"September\", 300]], \"quality\": \"exact\", \"caveat\": \"Bar heights align with the 50-unit y-axis ticks; the dashed Average line at 200 is excluded.\"}",
+  "elapsed": 1.13,
+  "attempt": 1
+}

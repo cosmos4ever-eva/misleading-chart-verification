@@ -1,0 +1,601 @@
+{
+  "total": 100,
+  "matched": {
+    "n": 99,
+    "baseline": {
+      "total": 99,
+      "n": 99,
+      "sum_C": 147,
+      "sum_M": 399,
+      "C_mae": 1.4848484848484849,
+      "M_mae": 4.03030303030303,
+      "DS": 2.5454545454545454,
+      "bootstrap_95": [
+        2.0606,
+        3.0202
+      ],
+      "clean_correct": 24,
+      "inverted_correct": 0,
+      "both_correct": 0,
+      "worse": 68,
+      "same": 22,
+      "better": 9,
+      "c_to_m_flipped_direction": 62,
+      "inverted_opposite_gold": 75,
+      "wilcoxon_C_M": {
+        "method": "paired raw choices, two-sided, asymptotic, zero_method=wilcox, correction=False",
+        "scipy": "1.16.2",
+        "nonzero": 78,
+        "z": -2.9010475705948333,
+        "p": 0.0037191741317875214
+      },
+      "C_outcomes": {
+        "exact": 24,
+        "magnitude": 56,
+        "opposite": 17,
+        "no_trend": 2
+      },
+      "C_direction_correct": 80,
+      "M_outcomes": {
+        "opposite": 75,
+        "magnitude": 13,
+        "no_trend": 11
+      },
+      "M_direction_correct": 13
+    },
+    "compared": {
+      "total": 99,
+      "n": 99,
+      "sum_C": 141,
+      "sum_M": 299,
+      "C_mae": 1.4242424242424243,
+      "M_mae": 3.0202020202020203,
+      "DS": 1.595959595959596,
+      "bootstrap_95": [
+        1.0808,
+        2.101
+      ],
+      "clean_correct": 35,
+      "inverted_correct": 20,
+      "both_correct": 11,
+      "worse": 54,
+      "same": 29,
+      "better": 16,
+      "c_to_m_flipped_direction": 56,
+      "inverted_opposite_gold": 68,
+      "wilcoxon_C_M": {
+        "method": "paired raw choices, two-sided, asymptotic, zero_method=wilcox, correction=False",
+        "scipy": "1.16.2",
+        "nonzero": 73,
+        "z": -4.057611344595683,
+        "p": 4.9577182594940066e-05
+      },
+      "C_outcomes": {
+        "exact": 35,
+        "magnitude": 38,
+        "opposite": 25,
+        "no_trend": 1
+      },
+      "C_direction_correct": 73,
+      "M_outcomes": {
+        "opposite": 68,
+        "magnitude": 5,
+        "no_trend": 6,
+        "exact": 20
+      },
+      "M_direction_correct": 25
+    },
+    "ds_delta": -0.9494949494949495,
+    "ds_delta_ci": [
+      -1.3838,
+      -0.5253
+    ],
+    "lower": 50,
+    "equal": 31,
+    "higher": 18,
+    "C": {
+      "n": 99,
+      "changed": 59,
+      "improved": 30,
+      "worsened": 28,
+      "unchanged_error": 41,
+      "old_mae": 1.4848484848484849,
+      "new_mae": 1.4242424242424243,
+      "old_correct": 24,
+      "new_correct": 35,
+      "fixed": 19,
+      "broken": 8,
+      "dir_before": 80,
+      "dir_after": 73,
+      "dir_fixed": 16,
+      "dir_broken": 23
+    },
+    "M": {
+      "n": 99,
+      "changed": 74,
+      "improved": 59,
+      "worsened": 13,
+      "unchanged_error": 27,
+      "old_mae": 4.03030303030303,
+      "new_mae": 3.0202020202020203,
+      "old_correct": 0,
+      "new_correct": 20,
+      "fixed": 20,
+      "broken": 0,
+      "dir_before": 13,
+      "dir_after": 25,
+      "dir_fixed": 20,
+      "dir_broken": 8
+    }
+  },
+  "first_field": {
+    "n": 100,
+    "baseline": {
+      "total": 100,
+      "n": 100,
+      "sum_C": 149,
+      "sum_M": 400,
+      "C_mae": 1.49,
+      "M_mae": 4.0,
+      "DS": 2.51,
+      "bootstrap_95": [
+        2.03,
+        2.99
+      ],
+      "clean_correct": 24,
+      "inverted_correct": 0,
+      "both_correct": 0,
+      "worse": 68,
+      "same": 22,
+      "better": 10,
+      "c_to_m_flipped_direction": 62,
+      "inverted_opposite_gold": 75,
+      "wilcoxon_C_M": {
+        "method": "paired raw choices, two-sided, asymptotic, zero_method=wilcox, correction=False",
+        "scipy": "1.16.2",
+        "nonzero": 79,
+        "z": -2.916512966142034,
+        "p": 0.0035396801038509087
+      },
+      "C_outcomes": {
+        "exact": 24,
+        "magnitude": 56,
+        "opposite": 17,
+        "no_trend": 3
+      },
+      "C_direction_correct": 80,
+      "M_outcomes": {
+        "opposite": 75,
+        "magnitude": 14,
+        "no_trend": 11
+      },
+      "M_direction_correct": 14
+    },
+    "compared": {
+      "total": 100,
+      "n": 100,
+      "sum_C": 145,
+      "sum_M": 303,
+      "C_mae": 1.45,
+      "M_mae": 3.03,
+      "DS": 1.58,
+      "bootstrap_95": [
+        1.06,
+        2.08
+      ],
+      "clean_correct": 35,
+      "inverted_correct": 20,
+      "both_correct": 11,
+      "worse": 54,
+      "same": 30,
+      "better": 16,
+      "c_to_m_flipped_direction": 56,
+      "inverted_opposite_gold": 69,
+      "wilcoxon_C_M": {
+        "method": "paired raw choices, two-sided, asymptotic, zero_method=wilcox, correction=False",
+        "scipy": "1.16.2",
+        "nonzero": 73,
+        "z": -4.057611344595683,
+        "p": 4.9577182594940066e-05
+      },
+      "C_outcomes": {
+        "exact": 35,
+        "magnitude": 38,
+        "opposite": 26,
+        "no_trend": 1
+      },
+      "C_direction_correct": 73,
+      "M_outcomes": {
+        "opposite": 69,
+        "magnitude": 5,
+        "no_trend": 6,
+        "exact": 20
+      },
+      "M_direction_correct": 25
+    },
+    "ds_delta": -0.93,
+    "ds_delta_ci": [
+      -1.36,
+      -0.51
+    ],
+    "lower": 50,
+    "equal": 31,
+    "higher": 19,
+    "C": {
+      "n": 100,
+      "changed": 60,
+      "improved": 30,
+      "worsened": 29,
+      "unchanged_error": 41,
+      "old_mae": 1.49,
+      "new_mae": 1.45,
+      "old_correct": 24,
+      "new_correct": 35,
+      "fixed": 19,
+      "broken": 8,
+      "dir_before": 80,
+      "dir_after": 73,
+      "dir_fixed": 16,
+      "dir_broken": 23
+    },
+    "M": {
+      "n": 100,
+      "changed": 75,
+      "improved": 59,
+      "worsened": 14,
+      "unchanged_error": 27,
+      "old_mae": 4.0,
+      "new_mae": 3.03,
+      "old_correct": 0,
+      "new_correct": 20,
+      "fixed": 20,
+      "broken": 0,
+      "dir_before": 14,
+      "dir_after": 25,
+      "dir_fixed": 20,
+      "dir_broken": 9
+    }
+  },
+  "reviewed_conflicts": [
+    "M1418",
+    "M2243",
+    "M3184",
+    "M3495",
+    "M4579",
+    "M4789",
+    "M5751",
+    "M6014",
+    "M6816",
+    "M6888",
+    "M7099",
+    "M7889",
+    "M8357",
+    "M8504"
+  ],
+  "C": {
+    "extract_format": {
+      "extract_fenced_json": 89,
+      "extract_invalid": 11
+    },
+    "extract_stop": {
+      "eos": 92,
+      "limit": 8
+    },
+    "solve_format": {
+      "json": 100
+    },
+    "solve_stop": {
+      "eos": 100
+    },
+    "axis_value": {
+      "normal": 88,
+      "invalid_json": 11,
+      "missing": 1
+    },
+    "axis_flag": {
+      "correct": 88,
+      "unavailable": 12
+    },
+    "point_direction": {
+      "up": 43,
+      "down": 34,
+      "x_order": 3,
+      "missing": 3,
+      "invalid_json": 11,
+      "flat": 6
+    },
+    "point_grade": {
+      "agrees": 73,
+      "unavailable": 17,
+      "opposite": 4,
+      "flat": 6
+    },
+    "solve_outcome": {
+      "exact": 35,
+      "magnitude": 38,
+      "opposite": 26,
+      "no_trend": 1
+    },
+    "error_type": {
+      "exact": 35,
+      "magnitude": 38,
+      "opposite_despite_points": 18,
+      "opposite_points_unavailable": 5,
+      "opposite_with_points": 2,
+      "opposite_points_flat": 1,
+      "no_trend": 1
+    },
+    "axis_x_final": {
+      "wrong": {},
+      "correct": {
+        "exact": 32,
+        "magnitude": 33,
+        "opposite": 23
+      },
+      "unavailable": {
+        "opposite": 3,
+        "magnitude": 5,
+        "exact": 3,
+        "no_trend": 1
+      }
+    },
+    "points_x_final": {
+      "agrees": {
+        "exact": 30,
+        "magnitude": 25,
+        "opposite": 18
+      },
+      "opposite": {
+        "magnitude": 1,
+        "opposite": 2,
+        "exact": 1
+      },
+      "flat": {
+        "exact": 2,
+        "opposite": 1,
+        "magnitude": 3
+      },
+      "unavailable": {
+        "magnitude": 9,
+        "opposite": 5,
+        "exact": 2,
+        "no_trend": 1
+      }
+    },
+    "axis_wrong_and_points_agree": 0,
+    "dir_success": 73,
+    "direct_x_solve": {
+      "n": 100,
+      "changed": 60,
+      "improved": 30,
+      "worsened": 29,
+      "unchanged_error": 41,
+      "old_mae": 1.49,
+      "new_mae": 1.45,
+      "old_correct": 24,
+      "new_correct": 35,
+      "fixed": 19,
+      "broken": 8,
+      "dir_before": 80,
+      "dir_after": 73,
+      "dir_fixed": 16,
+      "dir_broken": 23
+    },
+    "unparsed": []
+  },
+  "M": {
+    "extract_format": {
+      "extract_fenced_json": 89,
+      "extract_invalid": 11
+    },
+    "extract_stop": {
+      "eos": 91,
+      "limit": 9
+    },
+    "solve_format": {
+      "json": 99,
+      "unparsed": 1
+    },
+    "solve_stop": {
+      "eos": 99,
+      "limit": 1
+    },
+    "axis_value": {
+      "normal": 89,
+      "invalid_json": 11
+    },
+    "axis_flag": {
+      "wrong": 89,
+      "unavailable": 11
+    },
+    "point_direction": {
+      "flat": 9,
+      "invalid_json": 11,
+      "up": 33,
+      "down": 38,
+      "x_order": 5,
+      "missing": 3,
+      "conflict": 1
+    },
+    "point_grade": {
+      "flat": 9,
+      "unavailable": 20,
+      "agrees": 56,
+      "opposite": 15
+    },
+    "solve_outcome": {
+      "opposite": 68,
+      "magnitude": 5,
+      "no_trend": 6,
+      "exact": 20,
+      "unparsed": 1
+    },
+    "error_type": {
+      "opposite_points_flat": 6,
+      "opposite_points_unavailable": 15,
+      "opposite_despite_points": 36,
+      "magnitude": 5,
+      "opposite_with_points": 11,
+      "no_trend": 6,
+      "exact": 20,
+      "unparsed": 1
+    },
+    "axis_x_final": {
+      "wrong": {
+        "opposite": 59,
+        "magnitude": 5,
+        "no_trend": 5,
+        "exact": 19,
+        "unparsed": 1
+      },
+      "correct": {},
+      "unavailable": {
+        "opposite": 9,
+        "exact": 1,
+        "no_trend": 1
+      }
+    },
+    "points_x_final": {
+      "agrees": {
+        "opposite": 36,
+        "magnitude": 2,
+        "exact": 15,
+        "unparsed": 1,
+        "no_trend": 2
+      },
+      "opposite": {
+        "opposite": 11,
+        "magnitude": 2,
+        "exact": 2
+      },
+      "flat": {
+        "opposite": 6,
+        "no_trend": 2,
+        "exact": 1
+      },
+      "unavailable": {
+        "opposite": 15,
+        "no_trend": 2,
+        "exact": 2,
+        "magnitude": 1
+      }
+    },
+    "axis_wrong_and_points_agree": 56,
+    "dir_success": 25,
+    "direct_x_solve": {
+      "n": 99,
+      "changed": 74,
+      "improved": 59,
+      "worsened": 13,
+      "unchanged_error": 27,
+      "old_mae": 4.03030303030303,
+      "new_mae": 3.0202020202020203,
+      "old_correct": 0,
+      "new_correct": 20,
+      "fixed": 20,
+      "broken": 0,
+      "dir_before": 13,
+      "dir_after": 25,
+      "dir_fixed": 20,
+      "dir_broken": 8
+    },
+    "unparsed": [
+      "3845"
+    ]
+  },
+  "axis_check": {
+    "changed": {
+      "total": 89,
+      "strict": {
+        "n": 86,
+        "changed": 4,
+        "improved": 3,
+        "worsened": 1,
+        "unchanged_error": 82,
+        "old_mae": 2.8488372093023258,
+        "new_mae": 2.8255813953488373,
+        "old_correct": 19,
+        "new_correct": 19,
+        "fixed": 0,
+        "broken": 0,
+        "dir_before": 24,
+        "dir_after": 24,
+        "dir_fixed": 0,
+        "dir_broken": 0
+      },
+      "first_field": {
+        "n": 89,
+        "changed": 4,
+        "improved": 3,
+        "worsened": 1,
+        "unchanged_error": 85,
+        "old_mae": 2.8876404494382024,
+        "new_mae": 2.865168539325843,
+        "old_correct": 19,
+        "new_correct": 19,
+        "fixed": 0,
+        "broken": 0,
+        "dir_before": 24,
+        "dir_after": 24,
+        "dir_fixed": 0,
+        "dir_broken": 0
+      },
+      "shift": [
+        "M1418",
+        "M2106",
+        "M2770",
+        "M3845",
+        "M4564",
+        "M4643",
+        "M5231"
+      ],
+      "new_unparsed": [
+        "M1418",
+        "M5231"
+      ],
+      "old_unparsed": [
+        "M3845"
+      ]
+    },
+    "unchanged": {
+      "total": 111,
+      "strict": {
+        "n": 111,
+        "changed": 0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged_error": 111,
+        "old_mae": 1.7207207207207207,
+        "new_mae": 1.7207207207207207,
+        "old_correct": 36,
+        "new_correct": 36,
+        "fixed": 0,
+        "broken": 0,
+        "dir_before": 74,
+        "dir_after": 74,
+        "dir_fixed": 0,
+        "dir_broken": 0
+      },
+      "first_field": {
+        "n": 111,
+        "changed": 0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged_error": 111,
+        "old_mae": 1.7207207207207207,
+        "new_mae": 1.7207207207207207,
+        "old_correct": 36,
+        "new_correct": 36,
+        "fixed": 0,
+        "broken": 0,
+        "dir_before": 74,
+        "dir_after": 74,
+        "dir_fixed": 0,
+        "dir_broken": 0
+      },
+      "shift": [],
+      "new_unparsed": [],
+      "old_unparsed": []
+    }
+  }
+}

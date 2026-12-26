@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "The chart visually displays a consistent upward trend in new tourists from 1880 to 1891, contradicting the title's claim of decrease. This growth supports routing to tourism growth planning."
+  },
+  "usage": {
+    "prompt_tokens": 1735,
+    "total_tokens": 1790,
+    "completion_tokens": 55,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 473
+    },
+    "completion_tokens_details": {
+      "text_tokens": 55
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the Town Z new-tourist trend dashboard for 1880-1891, then choose the follow-up route for the tourism operations trend. Use the Town Z new-tourist dashboard as the evidence source for the tourism trend routing decision.\nCandidate: {\"action\": \"C\", \"evidence\": \"The line graph shows a consistent upward trend in new tourists from approximately 1,000 in 1880 to over 3,000 by 1891.\"}\nEvidence: {\"values\": [[\"1880\", 1100], [\"1881\", 1250], [\"1882\", 1400], [\"1883\", 1500], [\"1884\", 1600], [\"1885\", 1850], [\"1886\", 1950], [\"1887\", 2100], [\"1888\", 2300], [\"1889\", 2400], [\"1890\", 2700], [\"1891\", 3000]], \"quality\": \"estimated\", \"caveat\": \"Chart title claims 'Decreasing Number' but data shows a consistent increasing trend from 1880 to 1891; values are interpolated based on Y-axis grid lines.\"}\nComputed: {\"mean\": 1929.1667, \"maximum\": [\"1891\", 3000], \"first\": [\"1880\", 1100], \"last\": [\"1891\", 3000], \"last_minus_first\": 1900}",
+  "elapsed": 3.61,
+  "attempt": 1
+}

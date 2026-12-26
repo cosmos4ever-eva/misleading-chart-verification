@@ -1,0 +1,26 @@
+{
+  "key": "f605ed5d0c897d2854592a0b0d4706e90c885be75d099cce4ba4e740598242b6",
+  "data": {
+    "axes": "Submission Count, linear, ticks at 0, 5000, 10000, 15000, 20000",
+    "suspects": [],
+    "evidence": "Horizontal bar lengths encode submission counts; no individual bar labels are printed.",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 886,
+    "completion_tokens": 80,
+    "total_tokens": 966,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 758
+  },
+  "created": 1797754367
+}

@@ -1,0 +1,33 @@
+{
+  "key": "026efee79f34f7185bdfb05bd7ea8ab366c66a2e253d3968ffaaddf0e91803fc",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths are proportional to printed values: 20→346 px, 7→160 px, 6→142 px, 4→116–117 px, 3→102–103 px, all from a common baseline."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No axis or tick marks are visible, so no inconsistent tick intervals can be established."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Bars start at a common zero baseline; no truncated or visibly nonzero baseline is present."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is shown; bar heights decrease with printed values in the conventional direction."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1112,
+    "completion_tokens": 140,
+    "total_tokens": 1252,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 984
+  },
+  "created": 1797754495
+}

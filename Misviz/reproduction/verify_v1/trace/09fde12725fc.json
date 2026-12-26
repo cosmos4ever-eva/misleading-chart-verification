@@ -1,0 +1,77 @@
+{
+  "id": "09fde12725fc",
+  "key": "f02d1d5bf2281956e01dfd999bc4bd288feae825e43a18f8288d9b1094645cba",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "0",
+          "5",
+          "10",
+          "15",
+          "20",
+          "25",
+          "30",
+          "35",
+          "40",
+          "45",
+          "50",
+          "55",
+          "60",
+          "65",
+          "70",
+          "75",
+          "80",
+          "85",
+          "90"
+        ],
+        "positions": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          80,
+          85,
+          90
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Two colored lines connect population values across age, with the x-axis increasing monotonically from 0 to 90 in 5-year ticks. The lines rise to a peak near age 30 and then generally decline, with a sharp uptick at age 90.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1183,
+        "completion_tokens": 161,
+        "total_tokens": 1344,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1183
+      },
+      "model": "deepseek-flash",
+      "created": 1797753442
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

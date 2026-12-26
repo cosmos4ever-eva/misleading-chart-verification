@@ -1,0 +1,38 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "January",
+        450
+      ],
+      [
+        "February",
+        385
+      ],
+      [
+        "March",
+        260
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Values are estimated from bar heights against the y-axis scale; January is at or slightly above the dashed average line (~450), indicating it meets or exceeds the monthly benchmark."
+  },
+  "usage": {
+    "prompt_tokens": 1251,
+    "total_tokens": 1327,
+    "completion_tokens": 76,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1066,
+      "text_tokens": 185
+    },
+    "completion_tokens_details": {
+      "text_tokens": 76
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the river-discharge dashboard for the monthly monitoring cycle and assign January to the handling route that fits its discharge position relative to the monthly average level. Base the routing decision on the reported monthly discharge figures shown in the dashboard when determining January's position relative to the monthly average benchmark.",
+  "elapsed": 7.32,
+  "attempt": 1
+}

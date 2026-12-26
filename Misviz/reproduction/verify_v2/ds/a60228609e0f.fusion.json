@@ -1,0 +1,33 @@
+{
+  "key": "0fbfff4ab8f187e257364fc9c794835c0d02107e8d3890c6f09ef9a009ddd587",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Season 1–9 is an ordered horizontal axis; the stacked area boundaries connect adjacent seasons, with no vertical time encoding."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Season ticks run sequentially 1 through 9; the character legend is nominal and needs no ordering."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 0.00%–100.00% in 10% steps align with evenly spaced gridlines, and X-axis ticks 1–9 are evenly spaced."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Stacked bands reach 100% at each season, and no printed magnitude labels conflict with the band heights."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1724,
+    "completion_tokens": 144,
+    "total_tokens": 1868,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1468
+  },
+  "created": 1797754018
+}

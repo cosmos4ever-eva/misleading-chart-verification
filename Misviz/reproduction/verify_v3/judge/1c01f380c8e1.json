@@ -1,0 +1,33 @@
+{
+  "key": "05c90c1ca4802f4cdfbdf5a9d52dbd44cd2bac6b5442e64d90fb8cc924d2f3a0",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "No conflicting printed values; the 873 and 721 labels align with the inverted 0–1,000 scale."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Tick labels 0, 200, 400, 600, 800, 1,000 are evenly spaced at about 132–133 px per 200 units."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 0, so the baseline is not truncated."
+    },
+    "O": {
+      "status": "high",
+      "why": "The vertical numeric axis is inverted: 0 is at the top and 1,000 at the bottom, opposite the conventional upward-increasing layout."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 915,
+    "completion_tokens": 144,
+    "total_tokens": 1059,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 787
+  },
+  "created": 1797754482
+}

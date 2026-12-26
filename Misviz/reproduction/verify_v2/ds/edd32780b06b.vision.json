@@ -1,0 +1,21 @@
+{
+  "key": "02d3623146264259275fc5373794f229d3a1a9971fc7c622902d02d0c7e526d8",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Category axis lists Sex (Male, Female), Race (White, Black, Hispanic/Latino, Asian, Other), Education (High school or less through Postgraduate study), and Income (Under $30,000 through $250,000 or more) in natural order; no unordered category line or vertical time encoding. Bars share a common baseline with printed percentages; blue/red lengths are proportional to labels (e.g., 41% vs 53%, 88% vs 8%, 58% vs 37%), with gray remainder segments. No numeric tick axis is shown, so no tick-gap conflict.",
+    "directive": "No numerical confirmation needed; no suspect risks identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1085,
+    "completion_tokens": 158,
+    "total_tokens": 1243,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 957
+  },
+  "created": 1797754030
+}

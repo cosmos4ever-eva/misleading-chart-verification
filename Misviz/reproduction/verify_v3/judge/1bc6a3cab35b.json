@@ -1,0 +1,33 @@
+{
+  "key": "0479eb8beea71257fd04476632378bf8aae712f5471d1c2a1dfbdb7816e1d1d1",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bars align with the $680–$800 scale; no printed values conflict with physical lengths."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks are evenly spaced at $20 intervals, and x-axis labels are evenly spaced every two years."
+    },
+    "L": {
+      "status": "high",
+      "why": "Vertical axis starts at $680 rather than zero, exaggerating differences among bars that all lie near $680–$800."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Vertical scale increases upward from $680 to $800, and years increase left to right."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1046,
+    "completion_tokens": 125,
+    "total_tokens": 1171,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 918
+  },
+  "created": 1797754481
+}

@@ -1,0 +1,76 @@
+{
+  "key": "ffa0a0467617c6363912822310ead2670eca2dfbc2a37a485304e9957f192ec6",
+  "data": {
+    "axes": "Vertical linear scale 0-170, units sold in millions; ticks every 10",
+    "suspects": [],
+    "evidence": "Printed values above each bar encode units sold in millions",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        102.49,
+        125,
+        100,
+        125,
+        null
+      ],
+      [
+        155,
+        258,
+        100,
+        155,
+        null
+      ],
+      [
+        24,
+        391,
+        100,
+        24,
+        null
+      ],
+      [
+        83.8,
+        524,
+        100,
+        83.8,
+        null
+      ],
+      [
+        84,
+        657,
+        100,
+        84,
+        null
+      ],
+      [
+        53.4,
+        790,
+        100,
+        53.4,
+        null
+      ],
+      [
+        26,
+        923,
+        100,
+        26,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 797,
+    "completion_tokens": 141,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 669
+  },
+  "created": 1797754395
+}

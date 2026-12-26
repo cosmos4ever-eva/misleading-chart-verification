@@ -1,0 +1,62 @@
+{
+  "key": "4a6f5e7e87cc55490294c215af612cadca6055b3ac43819cb862f2b4f98735ee",
+  "data": {
+    "axes": "No numeric y-axis ticks; bars labeled in billions of dollars ($B) by year 2014-2018.",
+    "suspects": [],
+    "evidence": "Printed dollar values above each yellow bar encode sales in billions.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        204,
+        120,
+        800,
+        650,
+        null
+      ],
+      [
+        298,
+        290,
+        800,
+        500,
+        null
+      ],
+      [
+        415,
+        460,
+        800,
+        380,
+        null
+      ],
+      [
+        516,
+        630,
+        800,
+        300,
+        null
+      ],
+      [
+        626,
+        800,
+        800,
+        180,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 465,
+    "completion_tokens": 122,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 337
+  },
+  "created": 1797754380
+}

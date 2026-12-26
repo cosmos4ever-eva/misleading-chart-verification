@@ -1,0 +1,50 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "2010",
+        2000
+      ],
+      [
+        "2011",
+        2200
+      ],
+      [
+        "2012",
+        2400
+      ],
+      [
+        "2013",
+        2600
+      ],
+      [
+        "2014",
+        2800
+      ],
+      [
+        "2015",
+        3000
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Values are estimated from a line chart with no explicit data points; population increases linearly by approximately 200 per year based on visual interpolation of the y-axis scale."
+  },
+  "usage": {
+    "prompt_tokens": 1193,
+    "total_tokens": 1322,
+    "completion_tokens": 129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1017,
+      "text_tokens": 176
+    },
+    "completion_tokens_details": {
+      "text_tokens": 129
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the City A population dashboard for 2010-2015, then choose the follow-up route for the population planning workflow. Use the City A population dashboard as the evidence source for the population trend routing decision.",
+  "elapsed": 3.74,
+  "attempt": 1
+}

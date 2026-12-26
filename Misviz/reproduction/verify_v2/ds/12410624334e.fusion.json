@@ -1,0 +1,33 @@
+{
+  "key": "68a10c45682ad5318616d39da3b536a80036d56fdab18fb37630b22a446f3def",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No connecting line or vertical time encoding; the chart uses separate horizontal bars for countries."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Countries are ordered by descending printed values from France to Malaysia; this is a ranking, not a scrambled natural category order."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Bottom ticks run from 10,000,000 to 100,000,000 at equal 10,000,000 intervals and are evenly spaced along the linear axis."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths share a common baseline and align with printed values and the linear scale, e.g. France near 89M, Spain near 83M, and Malaysia near 26M."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2066,
+    "completion_tokens": 154,
+    "total_tokens": 2220,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1810
+  },
+  "created": 1797753993
+}

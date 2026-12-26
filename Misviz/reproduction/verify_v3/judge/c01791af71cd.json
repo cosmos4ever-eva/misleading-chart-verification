@@ -1,0 +1,33 @@
+{
+  "key": "4e2ee32d23489a01f2c85b82e07c94aa1a3d3e9c9a398e4cf8a29cad747265fb",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed percentages on the 0-50 linear scale; e.g. 43.3% is about 403 px and 2.4% about 20 px, with all relative gaps within 0.6 pp."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical grid and labels run 0-50 in consistent steps of 2; detected tick gaps are uniform and match the numeric differences."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis visibly starts at 0, and the bars share that zero baseline; no truncated baseline is present."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0 to 50, consistent with conventional bar-chart orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1836,
+    "completion_tokens": 159,
+    "total_tokens": 1995,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1708
+  },
+  "created": 1797754493
+}

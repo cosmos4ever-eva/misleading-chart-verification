@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July bar is 200, below the 300 average line; select 'Low-visitor review' and submit."
+  },
+  "usage": {
+    "prompt_tokens": 1011,
+    "completion_tokens": 31,
+    "total_tokens": 1042,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1011
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"C\", \"evidence\": \"July visitors are about 200, below the 300 three-month average line, so select 'Low-visitor review' for July.\"}\nEvidence: {\"values\": [[\"July\", 200], [\"August\", 400], [\"September\", 300]], \"quality\": \"exact\", \"caveat\": \"Bars align with labeled y-axis ticks; the dashed Average line at 300 is excluded.\"}",
+  "elapsed": 1.15,
+  "attempt": 1
+}

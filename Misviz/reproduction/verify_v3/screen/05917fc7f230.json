@@ -1,0 +1,26 @@
+{
+  "key": "9245cec60fbc6442b0450a389a9d0c95776b25f27e152ecd64d2d84c29bd1f3c",
+  "data": {
+    "axes": "Vertical axis: passenger journeys per week, ticks 200,000 to 500,000 in 100,000 steps; horizontal axis: years 2016 to 2026.",
+    "suspects": [],
+    "evidence": "Printed labels 265,000, 432,000, and 475,000 mark the start and two forecast endpoints of a widening white wedge; no individual bars or progress tracks are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 200000,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 460,
+    "completion_tokens": 118,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 460
+  },
+  "created": 1797754361
+}

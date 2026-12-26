@@ -1,0 +1,26 @@
+{
+  "key": "0072f6b46fe869c4abc244f29a411adee3dc87cbe7659c9347c08beab4743173",
+  "data": {
+    "axes": "Vertical color legend for average time in bed, labeled 6:15 to 7:45 in 15-minute steps; map labels are clock times.",
+    "suspects": [],
+    "evidence": "The legend is a stacked color scale with printed time ticks; countries are colored regions with printed clock-time labels, not bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 97,
+    "total_tokens": 1039,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 814
+  },
+  "created": 1797754394
+}

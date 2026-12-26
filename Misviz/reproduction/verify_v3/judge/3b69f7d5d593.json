@@ -1,0 +1,33 @@
+{
+  "key": "daf908d1d9ab655be7baef965504c00897446658122ef5d685c397d86869d9d2",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Red fills are not proportional to printed percentages on the common 0–100% track: 2018 is 44% but fills about 73% of the bar, 2019 is 53% but fills about 82%, and 2020 is 61% but fills about 90%; 2017 is 35% but fills about 65%."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Year labels 2010–2020 are evenly spaced and match the bar positions; no numeric value-axis ticks are shown."
+    },
+    "L": {
+      "status": "absent",
+      "why": "All bars share the same bottom baseline and the full-height tracks represent 0–100%; the nonzero baseline is not used to exaggerate changes."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Bars increase from 0.3% in 2010 to 61% in 2020, consistent with the printed values and conventional upward direction."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1913,
+    "completion_tokens": 202,
+    "total_tokens": 2115,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1785
+  },
+  "created": 1797754483
+}

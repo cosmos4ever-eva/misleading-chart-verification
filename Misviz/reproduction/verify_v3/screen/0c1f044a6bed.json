@@ -1,0 +1,26 @@
+{
+  "key": "76b872c2568a50b4f7c3aa00554de9b6cb5aa1bf77fa0f976673e3fb45a74511",
+  "data": {
+    "axes": "No axis or scale ticks; four 3D pyramid markers labeled with percentages.",
+    "suspects": [],
+    "evidence": "Printed percentage labels 12%, 16%, 29%, and 98% sit above the four pyramids; no numeric axis or ticks are shown.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 87,
+    "total_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 334
+  },
+  "created": 1797754363
+}

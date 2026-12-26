@@ -1,0 +1,33 @@
+{
+  "key": "0ba56ab2382c721151c2e47118099d8c5e2fd01e060286bacbe18b52acf6a38b",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Horizontal bars connect each nominal metric label to its value; no line connects unordered categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal metric names, not a naturally ordered sequence such as survey levels, ranks, or dates."
+    },
+    "T": {
+      "status": "high",
+      "why": "Top ticks 0%,25%,50%,75%,100% align vertically with bottom ticks 0,40,80,120,160, so equal physical gaps represent 25 percentage points above but 40 units below."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed values on the bottom scale: 155 reaches near 160, 84 near 80, and 58.75 near 60; no clear label-geometry mismatch."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1340,
+    "completion_tokens": 170,
+    "total_tokens": 1510,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1084
+  },
+  "created": 1797754002
+}

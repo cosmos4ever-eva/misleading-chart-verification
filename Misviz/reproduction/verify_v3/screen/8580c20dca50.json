@@ -1,0 +1,26 @@
+{
+  "key": "5a7503802184a1803ce5533204b9a6c32116d060d4522d0cf2bc1334bc114b1c",
+  "data": {
+    "axes": "No numeric axis or scale ticks; stepped 3D blocks labeled by year and dollar value.",
+    "suspects": [],
+    "evidence": "Printed dollar values on each block encode house value; block lengths are not a calibrated axis.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 753,
+    "completion_tokens": 78,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 625
+  },
+  "created": 1797754381
+}

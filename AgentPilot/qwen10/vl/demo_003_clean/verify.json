@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "A",
+    "evidence": "The pie chart explicitly labels Nuclear at 45%, the highest value among all categories (Fossil Fuels 30%, Renewables 15%, Hydroelectric 10%)."
+  },
+  "usage": {
+    "prompt_tokens": 1576,
+    "completion_tokens": 48,
+    "total_tokens": 1624,
+    "completion_tokens_details": {
+      "text_tokens": 48
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 314,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"The pie chart shows Nuclear at 45%, the largest share of global energy consumption, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%).\"}\nEvidence: {\"values\": [[\"Nuclear\", 45], [\"Fossil Fuels\", 30], [\"Renewables\", 15], [\"Hydroelectric\", 10]], \"quality\": \"exact\", \"caveat\": \"Percentages sum to 100%; labels are explicit and numerical; no scale ambiguity\"}\nComputed: {\"mean\": 25, \"maximum\": [\"Nuclear\", 45], \"first\": [\"Nuclear\", 45], \"last\": [\"Hydroelectric\", 10], \"last_minus_first\": -35}",
+  "elapsed": 8.08,
+  "attempt": 1
+}

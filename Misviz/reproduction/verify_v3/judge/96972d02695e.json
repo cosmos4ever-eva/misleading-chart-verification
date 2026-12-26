@@ -1,0 +1,33 @@
+{
+  "key": "a48eb383c8e1663a5125ec16039f35fa212af0c0e1bf715a622c03ece3cc191a",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match printed percentages on the 0–20% scale: 22% reaches above 20%, 18% is near 18%, and 9% bars are near 9%; small values are correspondingly tiny."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 0, 5, 10, 15, 20% are evenly spaced at about 126–127 px per 5 percentage points."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis visibly starts at 0%, so the baseline is not truncated."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0% to 20%, consistent with conventional bar-chart orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1568,
+    "completion_tokens": 158,
+    "total_tokens": 1726,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1440
+  },
+  "created": 1797754489
+}

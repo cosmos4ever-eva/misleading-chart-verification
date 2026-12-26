@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Revenue rises from ~1,080 (Q1) to ~1,620 (Q4), with plateau at Q2–Q3. Overall growth trend supports routing to growth-review queue."
+  },
+  "usage": {
+    "prompt_tokens": 1525,
+    "total_tokens": 1578,
+    "completion_tokens": 53,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 263
+    },
+    "completion_tokens_details": {
+      "text_tokens": 53
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue increases from Q1 to Q4 (approx. 1,080 \\u2192 1,620), indicating growth; thus, 'Send to growth-review queue' is appropriate.\"}\nEvidence: {\"values\": [[\"Q1\", 1080], [\"Q2\", 1350], [\"Q3\", 1350], [\"Q4\", 1620]], \"quality\": \"estimated\", \"caveat\": \"Y-axis scale is linear with labeled ticks at intervals of 200; values are interpolated from line positions relative to these ticks.\"}",
+  "elapsed": 3.39,
+  "attempt": 1
+}

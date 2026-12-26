@@ -1,0 +1,21 @@
+{
+  "key": "12e1fb2edff301e0f8d13cffa5f51464a0e1681cea8570501268693e84f5b264",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Bars are ordered chronologically from 1999 to Sept. 2008-12; the 1999–2004 gap is wider than later annual gaps, consistent with time spacing rather than scrambling. The right value axis shows 0, 2, 4, 6 with roughly equal physical gaps. Bar heights and printed labels are consistent: 0.4, 0.8, 0.8, 0.9, 1.5, 2.3, and 6.4 million, with the red projected bar reaching the 6 tick. No connecting line or vertical time encoding is visible.",
+    "directive": "No numerical confirmation needed; no listed risk is supported by the visible chart."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 168,
+    "total_tokens": 1043,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 875
+  },
+  "created": 1797753986
+}

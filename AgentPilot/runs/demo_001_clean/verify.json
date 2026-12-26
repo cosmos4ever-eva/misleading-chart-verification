@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Chart shows revenue rising from ~1,080 in Q1 to ~1,620 in Q4, with a flat Q2–Q3 plateau; overall growth supports growth-review queue."
+  },
+  "usage": {
+    "prompt_tokens": 1076,
+    "completion_tokens": 46,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1076
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue rises from about 1,100 in Q1 to over 1,600 in Q4, with a flat Q2\\u2013Q3 plateau, indicating overall growth.\"}\nEvidence: {\"values\": [[\"Q1\", 1080], [\"Q2\", 1360], [\"Q3\", 1360], [\"Q4\", 1620]], \"quality\": \"estimated\", \"caveat\": \"Values estimated from line position against y-axis ticks; no data labels or units shown.\"}\nComputed: {\"mean\": 1355, \"maximum\": [\"Q4\", 1620], \"first\": [\"Q1\", 1080], \"last\": [\"Q4\", 1620], \"last_minus_first\": 540}",
+  "elapsed": 4.51,
+  "attempt": 1
+}

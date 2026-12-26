@@ -1,0 +1,26 @@
+{
+  "key": "494d94733f5729c5ea18b596b52d797b89a63e3a2d37154b84fb574a16027ec4",
+  "data": {
+    "axes": "Vertical percentage scale 0% to 100% with ticks every 25%; horizontal years 1950 to 2010.",
+    "suspects": [],
+    "evidence": "Four colored line series encode percentages over time; no individual bar labels or horizontal/vertical bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 517,
+    "completion_tokens": 88,
+    "total_tokens": 605,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 389
+  },
+  "created": 1797754387
+}

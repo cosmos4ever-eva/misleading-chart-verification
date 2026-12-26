@@ -1,0 +1,26 @@
+{
+  "key": "e69b51d31aca4f7a513b64087a44fca552da48cd5132f78e3eefb51720f58a23",
+  "data": {
+    "axes": "Vertical linear scale in USD/kg with labeled ticks 0.26, 20, 40, 48.2; horizontal years 2007–2014.",
+    "suspects": [],
+    "evidence": "Three orange line series encode prices; no individual bar labels or horizontal/vertical bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 0.26,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 460,
+    "completion_tokens": 96,
+    "total_tokens": 556,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 332
+  },
+  "created": 1797754406
+}

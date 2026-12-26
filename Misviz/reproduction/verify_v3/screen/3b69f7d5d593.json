@@ -1,0 +1,104 @@
+{
+  "key": "b08ce3d1769848c7d9de30ee0b3d2c9bd017a8138085751273cc62e994841074",
+  "data": {
+    "axes": "No printed axis or scale ticks; bars show LED penetration percentages by year, 2010-2020.",
+    "suspects": [],
+    "evidence": "Printed percentage labels above red filled segments; dark navy remainder reaches a common top.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": true,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        0.3,
+        60,
+        850,
+        842,
+        250
+      ],
+      [
+        1,
+        150,
+        850,
+        820,
+        250
+      ],
+      [
+        2,
+        240,
+        850,
+        790,
+        250
+      ],
+      [
+        6,
+        330,
+        850,
+        730,
+        250
+      ],
+      [
+        11,
+        420,
+        850,
+        660,
+        250
+      ],
+      [
+        18,
+        510,
+        850,
+        580,
+        250
+      ],
+      [
+        26,
+        600,
+        850,
+        490,
+        250
+      ],
+      [
+        35,
+        690,
+        850,
+        390,
+        250
+      ],
+      [
+        44,
+        780,
+        850,
+        290,
+        250
+      ],
+      [
+        53,
+        870,
+        850,
+        190,
+        250
+      ],
+      [
+        61,
+        960,
+        850,
+        120,
+        250
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 191,
+    "total_tokens": 836,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 517
+  },
+  "created": 1797754374
+}

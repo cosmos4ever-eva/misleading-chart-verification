@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "B",
+    "evidence": "April bar (~250) sits below the red three-month average line (~350), so April is low-sales; select 'Low-sales review'."
+  },
+  "usage": {
+    "prompt_tokens": 1376,
+    "total_tokens": 1419,
+    "completion_tokens": 43,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 114
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 6.25,
+  "attempt": 1
+}

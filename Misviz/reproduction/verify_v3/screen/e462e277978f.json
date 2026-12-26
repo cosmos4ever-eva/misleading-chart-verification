@@ -1,0 +1,26 @@
+{
+  "key": "c7cb7b67dab6129f96711c13d133b8ded1d8e5755baca3f6ceb8edccccd62de6",
+  "data": {
+    "axes": "Vertical enrollment scale labeled 4,000,000 to 8,000,000 in 1,000,000 increments; values increase downward.",
+    "suspects": [],
+    "evidence": "A blue line connects four yellow circular markers; no individual numeric labels or bars are shown.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 89,
+    "total_tokens": 539,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 322
+  },
+  "created": 1797754402
+}

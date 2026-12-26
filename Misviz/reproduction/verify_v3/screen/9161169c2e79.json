@@ -1,0 +1,26 @@
+{
+  "key": "e1aa3e46da29aab56c7f4330404d062a27cc337b98dcc51ef9c3841bd544d816",
+  "data": {
+    "axes": "x: Word count, ticks 0-1000 step 200; y: Number of songs, ticks 0-1200 step 200",
+    "suspects": [],
+    "evidence": "Overlapping histograms encode counts by bar height; no individual bar labels",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1106,
+    "completion_tokens": 85,
+    "total_tokens": 1191,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 978
+  },
+  "created": 1797754384
+}

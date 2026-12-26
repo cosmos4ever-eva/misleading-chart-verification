@@ -1,0 +1,33 @@
+{
+  "key": "7d443d4db9c45672919381d761b24b0e5de3cdfe7393db08984c923ca4c50c76",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The chart uses discrete vertical bars with no line connecting categories; no time axis is encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal cartoonists/teams (Trey Parker and Matt Stone, Matt Groening, Hanna-Barbera, John Lasseter, Stephen Hillenburg, Tim Burton, Mike Judge, Seth MacFarlane, Terry Gilliam); no inherent ordered sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0,100,...,900 are evenly spaced and bar tops align with the linear scale (e.g., Trey Parker ~850, Matt Groening ~520, Hanna-Barbera ~320); no tick-gap conflict."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No printed magnitude labels appear on the bars; only the linear y-axis scale is shown, and bar heights are consistent with that scale (e.g., Trey Parker ~850 vs Matt Groening ~520, ratio ~1.63 matches geometry). No label-geometry mismatch is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 225,
+    "total_tokens": 1628,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1147
+  },
+  "created": 1797772297
+}

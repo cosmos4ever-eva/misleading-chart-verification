@@ -1,0 +1,62 @@
+{
+  "key": "797ae9d73918a6045e7272e4277c262e08cca8d11491bb1e40cbce5ad1fa6345",
+  "data": {
+    "axes": "vertical bars labeled in percent; no visible axis ticks or baseline",
+    "suspects": [],
+    "evidence": "printed percentages above each bar",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        8.6,
+        160,
+        700,
+        800,
+        null
+      ],
+      [
+        8.7,
+        230,
+        700,
+        780,
+        null
+      ],
+      [
+        9.0,
+        310,
+        700,
+        770,
+        null
+      ],
+      [
+        12.3,
+        400,
+        700,
+        620,
+        null
+      ],
+      [
+        12.4,
+        490,
+        700,
+        400,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 113,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 331
+  },
+  "created": 1797754383
+}

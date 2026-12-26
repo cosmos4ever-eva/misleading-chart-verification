@@ -1,0 +1,23 @@
+{
+  "key": "090ec1000fcbd193195972ed9b6ee5f202a6fb004a9449344834b8a17dbb1ec3",
+  "data": {
+    "axes": "category vs measure, actual labels: Everytime, Almost Everytime, Sometimes, Once or Twice, Never; 0.00%–45.00% in 5.00% steps",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "L: bars are separate vertical columns with no connecting line; time is not encoded vertically. O: the naturally ordered frequency categories are visibly arranged Everytime, Almost Everytime, Sometimes, Once or Twice, Never, placing the highest-frequency category before lower-frequency categories. T: horizontal gridlines are evenly spaced at 5.00% intervals from 0.00% to 45.00%, with no conflicting tick gaps. M: bar heights relative to the 0.00% baseline match printed labels: 11.20% just above 10%, 32.50% midway between 30% and 35%, 29.00% just below 30%, 20.70% just above 20%, and 6.50% just above 5%.",
+    "directive": "Confirm whether the category order is intentional or should be reversed to run from Everytime to Never; no numerical confirmation needed for axis spacing or bar-label consistency."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1238,
+    "completion_tokens": 249,
+    "total_tokens": 1487,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1110
+  },
+  "created": 1797754004
+}

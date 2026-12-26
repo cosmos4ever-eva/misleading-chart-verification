@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "B",
+    "evidence": "The line chart shows a clear upward trend from 2012 (≈850) to 2022 (≈3200), with sustained high levels and a peak in 2022, supporting increasing-activity follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1641,
+    "completion_tokens": 64,
+    "total_tokens": 1705,
+    "completion_tokens_details": {
+      "text_tokens": 64
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 379,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"The line chart shows a clear upward trend in respiratory infection cases from 2012 to 2022, peaking in 2022, indicating increasing activity requiring intensified follow-up.\"}\nEvidence: {\"values\": [[\"2012\", 850], [\"2013\", 900], [\"2014\", 1550], [\"2015\", 1100], [\"2016\", 1400], [\"2017\", 1550], [\"2018\", 2300], [\"2019\", 2250], [\"2020\", 2200], [\"2021\", 3000], [\"2022\", 3200], [\"2023\", 3100]], \"quality\": \"estimated\", \"caveat\": \"Y-axis tick marks at 0, 800, 1600, 2400, 3200; values interpolated between ticks; no exact data labels provided\"}",
+  "elapsed": 3.3,
+  "attempt": 1
+}

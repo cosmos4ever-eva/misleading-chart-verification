@@ -1,0 +1,50 @@
+{
+  "id": "b4a69b78b41a",
+  "key": "5c96184365273973b91e5d37e38d97fd61b311fa3f606754783b3dd7f03d2c91",
+  "before": [
+    "truncated axis",
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "area chart",
+        "ticks": [
+          "2012",
+          "2013",
+          "2017",
+          "2018"
+        ],
+        "positions": [
+          54121,
+          53969,
+          52492,
+          52041
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "A white boundary line connects four labeled year points from left to right: 2012 (54 121), 2013 (53 969), 2017 (52 492), and 2018 (52 041). The years increase and the values decrease monotonically; the 2013–2017 segment spans a four-year gap but remains ordered.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 810,
+        "completion_tokens": 130,
+        "total_tokens": 940,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 810
+      },
+      "model": "deepseek-flash",
+      "created": 1797753455
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": [
+    "truncated axis"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "A",
+    "evidence": "The case count trend shows a consistent, steep decline over time (from ~1500 to near 0), indicating declining-case stabilization, not rising activity."
+  },
+  "usage": {
+    "prompt_tokens": 1370,
+    "completion_tokens": 43,
+    "total_tokens": 1413,
+    "completion_tokens_details": {
+      "text_tokens": 43
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 108,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 3.45,
+  "attempt": 1
+}

@@ -1,0 +1,33 @@
+{
+  "key": "0a3bd45d81af0e37dc8bfdffa1718a8cfa3669d4ea77bae79d00d925e41a9198",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "The $94 'You' bar is visibly shorter than the $54 and $71 bars, while the $71 bar is longest; physical lengths conflict with the printed dollar values."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick intervals are shown; the bars are labeled directly with dollar amounts."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No numeric axis is present, and the bars share a common left baseline without a visibly truncated scale."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is present; the qualitative GREAT/GOOD/FAIR scale is not a reversed numeric axis."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 137,
+    "total_tokens": 1352,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1087
+  },
+  "created": 1797754496
+}

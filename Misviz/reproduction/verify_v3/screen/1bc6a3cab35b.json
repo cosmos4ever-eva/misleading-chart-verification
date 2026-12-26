@@ -1,0 +1,26 @@
+{
+  "key": "1f0318dac28a43123828e1dba27ae3847f433621d60e6c8310eed826151d4fed",
+  "data": {
+    "axes": "Vertical dollar scale labeled $680 to $800 in $20 ticks; baseline appears at $680, not zero.",
+    "suspects": [],
+    "evidence": "Bar heights align with labeled $20 ticks; no printed values on individual bars.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 680,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 80,
+    "total_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 441
+  },
+  "created": 1797754369
+}

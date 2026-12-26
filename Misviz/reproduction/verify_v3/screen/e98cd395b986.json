@@ -1,0 +1,26 @@
+{
+  "key": "de1e7c4205829ae592b87cb72e48cac7ef6038a6b9b27bd31bdfcc7acf162416",
+  "data": {
+    "axes": "No axis; infographic reports spending in billions/millions of dollars",
+    "suspects": [],
+    "evidence": "Printed dollar amounts beside icons; donut chart has no numeric labels or ticks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 460,
+    "completion_tokens": 70,
+    "total_tokens": 530,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 332
+  },
+  "created": 1797754403
+}

@@ -1,0 +1,97 @@
+{
+  "key": "a61ed9520d5a404eb0da2a71d5eea6ff5f25acbb406c3736e3e7b52613dfe283",
+  "data": {
+    "axes": "No axis or scale ticks; printed percentages beside horizontal bars",
+    "suspects": [],
+    "evidence": "Printed numbers 61,55,53,52,48,47,46,46,38,36 encode obesity percentages",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        61,
+        280,
+        195,
+        900,
+        null
+      ],
+      [
+        55,
+        350,
+        195,
+        710,
+        null
+      ],
+      [
+        53,
+        420,
+        195,
+        680,
+        null
+      ],
+      [
+        52,
+        490,
+        195,
+        660,
+        null
+      ],
+      [
+        48,
+        560,
+        195,
+        570,
+        null
+      ],
+      [
+        47,
+        630,
+        195,
+        560,
+        null
+      ],
+      [
+        46,
+        700,
+        195,
+        550,
+        null
+      ],
+      [
+        46,
+        770,
+        195,
+        545,
+        null
+      ],
+      [
+        38,
+        840,
+        195,
+        370,
+        null
+      ],
+      [
+        36,
+        910,
+        195,
+        350,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1080,
+    "completion_tokens": 167,
+    "total_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 952
+  },
+  "created": 1797754361
+}

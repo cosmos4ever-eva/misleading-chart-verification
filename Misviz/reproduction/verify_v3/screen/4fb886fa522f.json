@@ -1,0 +1,26 @@
+{
+  "key": "65d98d2aa3fe53216b89acc5a0daf072f088127b99681e8972e54e5c2fb9e839",
+  "data": {
+    "axes": "No numeric axis or scale ticks; three calendar-like boxes with purple horizontal rules and printed values 11M, 12M, 16M.",
+    "suspects": [],
+    "evidence": "Printed values 11M, 12M, and 16M label the three periods; purple rules are at the same height and do not encode the values.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1230,
+    "completion_tokens": 104,
+    "total_tokens": 1334,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1102
+  },
+  "created": 1797754377
+}

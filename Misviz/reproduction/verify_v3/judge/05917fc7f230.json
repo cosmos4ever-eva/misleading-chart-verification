@@ -1,0 +1,33 @@
+{
+  "key": "a7cdf28dc0c441c872ac956416a6d6863236df3acad69d70a1e3538fb675bffc",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "The 265,000, 432,000 and 475,000 labels align with the plotted start and end levels on the 200,000–500,000 scale; no clear length/value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical ticks 200,000, 300,000, 400,000 and 500,000 are evenly spaced; yearly horizontal ticks are also evenly spaced."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 200,000, but the chart is a forecast fan with labeled values and no evidence that the nonzero baseline is being used to exaggerate a change."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Values increase upward and years increase left to right, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1066,
+    "completion_tokens": 165,
+    "total_tokens": 1231,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1066
+  },
+  "created": 1797754476
+}

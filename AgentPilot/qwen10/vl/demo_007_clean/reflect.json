@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "B",
+    "evidence": "The line chart shows a sustained upward trend from 2012 to 2022, peaking in 2022, with only a slight dip in 2023—still above prior years—indicating increasing activity."
+  },
+  "usage": {
+    "prompt_tokens": 1431,
+    "completion_tokens": 62,
+    "total_tokens": 1493,
+    "completion_tokens_details": {
+      "text_tokens": 62
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 169,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"The line chart shows a clear increasing trend in respiratory infection cases from 2012 to 2022 (peaking in 2022), indicating rising activity, so 'increasing-activity follow-up' is most appropriate.\"}",
+  "elapsed": 3.34,
+  "attempt": 1
+}

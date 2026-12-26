@@ -1,0 +1,27 @@
+{
+  "key": "b7ed55d7c36ee45002ea792c3441323ded6dc4f1afe714a332881f791108cb77",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O",
+      "T"
+    ],
+    "evidence": "O: Net Worth axis labels ($10K, $100K, $1M, $10M, $100M, $1B+) are ordered numerically but spaced unevenly on the horizontal axis—$10K to $100K is ~1.5x visual width of $100K to $1M, violating linear spacing for ordered numeric categories; T: Y-axis ticks at 0%, 20%, 40%, 60%, 80%, 100% show equal physical spacing (linear), but in View 2 the bar segment for Liquid at $10K ends near 10% visually yet should be ~5% per legend proportion—gap between tick marks and actual segment top conflicts with linear scale expectation; L not triggered: no unordered category lines or vertical time; M not triggered: stacked bar heights match % totals (e.g., $10K column sums to 100% visually), no magnitude-label mismatch observed.",
+    "directive": "Confirm exact pixel distances between Net Worth axis tick centers and verify y-axis segment heights against printed % values for Liquid, Certificates of Deposit, and Mutual Funds at $10K and $100K."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 295,
+    "total_tokens": 1043,
+    "completion_tokens_details": {
+      "text_tokens": 295
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 454,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771698
+}

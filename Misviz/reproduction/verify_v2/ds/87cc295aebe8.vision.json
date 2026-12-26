@@ -1,0 +1,21 @@
+{
+  "key": "7d537ead5c58812f4dbf1d4a4cd750b81edced1be9cb370dba3b3308eec85d48",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "The chart is a descending area/bar profile with a linear vertical scale labeled 0–10 at unit intervals; horizontal gridlines align with the ticks. The horizontal axis shows ordered regime categories (Full democracies, Flawed democracies, Hybrid regimes, Authoritarian) in a natural progression, with no visible category scrambling. The gray area boundaries and red vertical marks are consistent with the plotted profile; no conflicting tick spacing or magnitude-label mismatch is visible.",
+    "directive": "No numerical confirmation needed; the visible chart shows no L, O, T, or M risk."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1173,
+    "completion_tokens": 133,
+    "total_tokens": 1306,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1045
+  },
+  "created": 1797754010
+}

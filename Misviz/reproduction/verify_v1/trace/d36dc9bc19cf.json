@@ -1,0 +1,62 @@
+{
+  "id": "d36dc9bc19cf",
+  "key": "2fa7b4ecd33b7dc51a07f326928d04bdde055d9d9e27125e80e10a599db4f92c",
+  "before": [
+    "misrepresentation",
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "horizontal bar chart",
+        "ticks": [
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60",
+          "70",
+          "80",
+          "90"
+        ],
+        "positions": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Seven horizontal bars are arranged in nominal response categories, with percentage labels at left and a monotone 0–90 horizontal axis. The printed percentages do not match the bar lengths: the top bar is longest despite 0.88%, while the 86.49% bar is short and the 17.56% bar is tiny.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1248,
+        "completion_tokens": 141,
+        "total_tokens": 1389,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1248
+      },
+      "model": "deepseek-flash",
+      "created": 1797753458
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": [
+    "misrepresentation"
+  ]
+}

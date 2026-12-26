@@ -1,0 +1,33 @@
+{
+  "key": "bcd4e330bf6ec972de5331142ce6888f24d0b289e706d2afc8f8dd5a4b9ea6c1",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The three connected series (Male, Female, Non-Gender) link nominal genre categories (Role-Playing Games, Action, Shooter), not time or an ordered numeric progression; the vertical axis is the value scale, not a time encoding."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists Role-Playing Games, Action, Shooter; these are nominal genres with no inherent natural order, so no ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks are 0%, 10%, 20%, 30%, 40%, 50%, 60% and are evenly spaced linearly, matching the physical gaps; no tick-to-gap conflict."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Marker heights match printed values: Male ~50%, ~56%, ~58%; Female ~44%, ~31%, ~25%; Non-Gender ~7%, ~12%, ~17%, consistent with the 0–60% linear axis within visual tolerance."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1077,
+    "completion_tokens": 217,
+    "total_tokens": 1294,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 821
+  },
+  "created": 1797772225
+}

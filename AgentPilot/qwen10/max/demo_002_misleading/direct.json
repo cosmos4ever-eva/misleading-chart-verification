@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "A",
+    "evidence": "April sales (~250) equal the three-month average line (250), so April is at average, warranting 'Normal monitoring' status."
+  },
+  "usage": {
+    "prompt_tokens": 1376,
+    "total_tokens": 1418,
+    "completion_tokens": 42,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 114
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 3.84,
+  "attempt": 1
+}

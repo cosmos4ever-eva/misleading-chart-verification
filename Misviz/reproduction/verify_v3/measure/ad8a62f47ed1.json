@@ -1,0 +1,100 @@
+{
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        100.0,
+        80.0,
+        60.0,
+        40.0,
+        20.0,
+        0.0
+      ],
+      "locations": [
+        193,
+        311,
+        429,
+        547,
+        664,
+        781
+      ],
+      "unit": "",
+      "nonzero": false,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "x",
+      "values": [
+        2015.0,
+        2016.0,
+        2017.0,
+        2018.0,
+        2019.0
+      ],
+      "locations": [
+        127,
+        290,
+        452,
+        614,
+        775
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        100.0,
+        80.0,
+        60.0,
+        40.0,
+        20.0
+      ],
+      "locations": [
+        193,
+        311,
+        429,
+        547,
+        664
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        80.0,
+        60.0,
+        40.0,
+        20.0,
+        0.0
+      ],
+      "locations": [
+        311,
+        429,
+        547,
+        664,
+        781
+      ],
+      "unit": "",
+      "nonzero": false,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1134,
+    983
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

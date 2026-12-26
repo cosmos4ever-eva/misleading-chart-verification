@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "Pie chart labels Nuclear at 45%, the largest share, above Fossil Fuels 30%, Renewables 15%, and Hydroelectric 10%."
+  },
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 40,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 948
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"The pie chart shows Nuclear at 45%, the largest category, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%).\"}",
+  "elapsed": 1.73,
+  "attempt": 1
+}

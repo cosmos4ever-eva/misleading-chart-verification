@@ -1,0 +1,33 @@
+{
+  "key": "87faabe181ffaffd8d2121118ddaaeee4afb6d93b391fbb9cb7dc32c2f0225b5",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths are proportional to printed percentages: 55% is 506 px, 22% is 199 px, 9% is 83 px, and 7% is about 61–62 px, all from a common baseline."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No visible axis or tick marks; bars are directly labeled with percentages, so there are no tick intervals to compare."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Bars start at a common zero baseline and the smallest labeled value, 1%, is shown as a short bar; no truncated nonzero baseline is visible."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Bar heights increase with the printed percentages from 1% to 55%, consistent with conventional upward scaling."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1156,
+    "completion_tokens": 165,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1028
+  },
+  "created": 1797754491
+}

@@ -1,0 +1,74 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "values": [
+      [
+        "2012",
+        850
+      ],
+      [
+        "2013",
+        880
+      ],
+      [
+        "2014",
+        1550
+      ],
+      [
+        "2015",
+        1050
+      ],
+      [
+        "2016",
+        1400
+      ],
+      [
+        "2017",
+        1550
+      ],
+      [
+        "2018",
+        2250
+      ],
+      [
+        "2019",
+        2150
+      ],
+      [
+        "2020",
+        2100
+      ],
+      [
+        "2021",
+        2900
+      ],
+      [
+        "2022",
+        3200
+      ],
+      [
+        "2023",
+        3050
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Values read from y-axis gridlines (0, 800, 1600, 2400, 3200); tick marks at 800 intervals; estimates rounded to nearest 50; no exact data labels provided."
+  },
+  "usage": {
+    "prompt_tokens": 1146,
+    "completion_tokens": 234,
+    "total_tokens": 1380,
+    "completion_tokens_details": {
+      "text_tokens": 234
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 982,
+      "text_tokens": 164,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.",
+  "elapsed": 5.22,
+  "attempt": 1
+}

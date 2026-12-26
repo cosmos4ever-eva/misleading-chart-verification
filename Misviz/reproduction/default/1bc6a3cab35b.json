@@ -1,0 +1,1 @@
+{"id": "1bc6a3cab35b", "predicted_misleader": "truncated axis, 3d", "finish": "stop", "model": "deepseek-flash", "usage": {"prompt_tokens": 785, "completion_tokens": 8, "total_tokens": 793, "prompt_tokens_details": {"cached_tokens": 256}, "prompt_cache_hit_tokens": 256, "prompt_cache_miss_tokens": 529}, "sha": "ec1204fc9f600ec34c6b524868b4917e95d4f70ebac30ad42695909ff61e6b84"}

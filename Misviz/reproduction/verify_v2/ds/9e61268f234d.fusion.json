@@ -1,0 +1,33 @@
+{
+  "key": "a33e9f595c49b061af13fe268c348d261bacb50d00d49aecc4bb86e07b931c42",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The four colored lines connect sequential years along a horizontal time axis; no unordered categories are connected and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The horizontal axis is time with ordered year ticks 1950, 1960, 1970, 1980, 1990, 2000, 2010; no categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual percentage ticks 0%, 25%, 50%, 75%, 100% are evenly spaced vertically on a linear axis, matching their value differences."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No magnitude labels are attached to the plotted marks; line heights align with the percentage axis and legend colors, so there is no label-versus-geometry inconsistency."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1100,
+    "completion_tokens": 172,
+    "total_tokens": 1272,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 844
+  },
+  "created": 1797754015
+}

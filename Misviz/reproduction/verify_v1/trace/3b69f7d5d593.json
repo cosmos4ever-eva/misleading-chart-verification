@@ -1,0 +1,61 @@
+{
+  "id": "3b69f7d5d593",
+  "key": "0ed165ddc7048cc04a7e405e3158a080fa646caa08a20700dea578c6427e32b9",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "stacked bar chart",
+        "ticks": [
+          "2010",
+          "2011",
+          "2012",
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "positions": [
+          0.3,
+          1,
+          2,
+          6,
+          11,
+          18,
+          26,
+          35,
+          44,
+          53,
+          61
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Eleven vertical bars are arranged left to right by year from 2010 to 2020; red segments rise monotonically from 0.3% to 61% against dark blue full-height bars, with each year labeled beneath its bar.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 633,
+        "completion_tokens": 141,
+        "total_tokens": 774,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 633
+      },
+      "model": "deepseek-flash",
+      "created": 1797753447
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

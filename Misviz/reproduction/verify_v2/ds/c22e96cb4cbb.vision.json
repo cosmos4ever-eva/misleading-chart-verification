@@ -1,0 +1,21 @@
+{
+  "key": "bc5f570c7483b94294faa4c98566e90e3c51121f14bdc3685d469d886df8be6b",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Category axis shows ordered years 2006–2011; blue line connects ordered time points, so no L. Left value axis ticks 14,000–18,000 are evenly spaced by 800; right ticks 30%–90% are evenly spaced by 15%, so no T. Green bars share a 14,000 baseline and decrease consistently with the blue line; no printed magnitude labels conflict with geometry, so no M.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1030,
+    "completion_tokens": 122,
+    "total_tokens": 1152,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 902
+  },
+  "created": 1797754021
+}

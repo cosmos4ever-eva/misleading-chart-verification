@@ -1,0 +1,26 @@
+{
+  "key": "0e149f8af8ea76c3646b1b4d2d6d6adfafb4fe00a5e792aa71beaa30cc789def",
+  "data": {
+    "axes": "No numeric axis; pie chart with percentage labels for four cities.",
+    "suspects": [],
+    "evidence": "Percentages 13%, 23%, 34%, and 38% label pie slices; no bars or scale ticks.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 79,
+    "total_tokens": 709,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 502
+  },
+  "created": 1797754393
+}

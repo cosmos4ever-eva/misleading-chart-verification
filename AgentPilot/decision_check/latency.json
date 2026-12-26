@@ -1,0 +1,34 @@
+{
+  "when": "2026-12-24T11:17:30.951258+08:00",
+  "import_s": 0.635,
+  "engine_s": 1.718,
+  "init_through_first_s": 3.378,
+  "first_img_ms": 1020.545,
+  "batch_s": 57.753,
+  "opencv": "4.10.0",
+  "python": "3.11.9",
+  "all": {
+    "n": 200,
+    "mean_ms": 288.45,
+    "median_ms": 313.5,
+    "p95_ms": 384.71,
+    "total_s": 57.69,
+    "cpu_s": 111.734
+  },
+  "accepted": {
+    "n": 174,
+    "mean_ms": 314.2,
+    "median_ms": 315.38,
+    "p95_ms": 385.09,
+    "total_s": 54.671,
+    "cpu_s": 105.797
+  },
+  "rejected": {
+    "n": 26,
+    "mean_ms": 116.11,
+    "median_ms": 31.93,
+    "p95_ms": 342.0,
+    "total_s": 3.019,
+    "cpu_s": 5.938
+  }
+}

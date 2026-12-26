@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July bar is 200, while the chart's average line is also 200; the candidate's claimed 300 average is wrong, but July is still below the true 300 average."
+  },
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 46,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 942
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"C\", \"evidence\": \"July visitors are 200, below the three-month average of 300 (200+400+300)/3, so select 'Low-visitor review' for July.\"}",
+  "elapsed": 1.73,
+  "attempt": 1
+}

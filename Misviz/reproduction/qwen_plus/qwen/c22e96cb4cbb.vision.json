@@ -1,0 +1,27 @@
+{
+  "key": "fc4e4f967594817e2bb8fe0724d8aa4edbd3ee9f058a5fbd1290e3d33000bc1e",
+  "data": {
+    "axes": "category vs measure, actual labels: years 2006–2011 (x), left y: 14,000–18,000 (count), right y: 30%–90% (percent)",
+    "suspects": [
+      "T",
+      "M"
+    ],
+    "evidence": "T: Left y-axis ticks at 14,000, 14,800, 15,600, 16,400, 17,200, 18,000 are evenly spaced (800-unit intervals), but the bar for 2006 ends visibly above 17,200 yet below 18,000; bar for 2007 ends just below 17,200 — geometric gap between bars ≈ same as 800-unit tick spacing, yet value drop from 2006 to 2007 is only ~200 (17,400→17,200 inferred), inconsistent with physical spacing. M: Bar for 2006 height ≈ 1.0× full scale (18,000−14,000=4,000 units), bar for 2011 height ≈ 0.2× full scale; ratio ≈ 5:1, but printed values 17,400 vs 14,800 → ratio ≈ 1.175:1; geometric size implies ~5× larger value than 2011, contradicting printed numbers. L/O not present: time axis ordered correctly; line connects ordered years; no scrambling.",
+    "directive": "Confirm exact bar top y-values (e.g., 2006 bar = ?) and line point coordinates against left y-axis tick positions; verify if 14,800/15,600 etc. are exact tick labels or rounded approximations."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1240,
+    "completion_tokens": 447,
+    "total_tokens": 1687,
+    "completion_tokens_details": {
+      "text_tokens": 447
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 946,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772265
+}

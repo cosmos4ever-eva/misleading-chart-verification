@@ -1,0 +1,1 @@
+{"id": "95074cd9eb24", "predicted_misleader": "misrepresentation", "finish": "stop", "model": "deepseek-flash", "usage": {"prompt_tokens": 919, "completion_tokens": 2, "total_tokens": 921, "prompt_tokens_details": {"cached_tokens": 0}, "prompt_cache_hit_tokens": 0, "prompt_cache_miss_tokens": 919}, "sha": "ac1a6c3925c6eb093e343ce2072190dc9d31490ccc0b495f11d0d1967189e282"}

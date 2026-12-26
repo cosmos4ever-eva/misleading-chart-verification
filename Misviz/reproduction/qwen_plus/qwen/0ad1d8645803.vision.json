@@ -1,0 +1,26 @@
+{
+  "key": "ced39013b933c2e23efc09ed9e5628712d96db539a4c1e272d268fa8a3ed78da",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Dallas Cowboys bar for 2012 labeled '$1.85 Billion' but height is ~38% of 2018 bar ($4.80B); 1.85/4.80 = 0.385, matches geometry — no M here. Manchester United 2012: '$2.23 B' bar height ~46% of 2018 ($4.12B); 2.23/4.12 ≈ 0.541, but visual height is ~46% → discrepancy. Real Madrid 2012: '$1.88 B' vs 2018 '$4.09 B'; 1.88/4.09 ≈ 0.459, bar height ~46% — consistent. FC Barcelona 2012: '$1.31 B' vs 2018 '$4.06 B'; 1.31/4.06 ≈ 0.323, bar height ~32% — consistent. NY Yankees 2012: '$1.85 B' vs 2018 '$4.00 B'; 1.85/4.00 = 0.4625, bar height ~46% — consistent. Only Manchester United shows visible mismatch: label ratio 0.541 vs observed ~0.46.",
+    "directive": "Confirm exact pixel heights of Manchester United 2012 and 2018 bars relative to common baseline; verify printed values are not OCR errors."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1900,
+    "completion_tokens": 384,
+    "total_tokens": 2284,
+    "completion_tokens_details": {
+      "text_tokens": 384
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1606,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771556
+}

@@ -1,0 +1,33 @@
+{
+  "key": "dd544485790ef8a152f28a3e1ab6e2ac502dec1b0e1d2316c060d87fbbd8eb72",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "No bar-length scale is claimed; the stepped 3D blocks are labeled with years and dollar values, and the printed values are consistent with the stated 8.52% annual growth."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick intervals are shown; the year labels are category labels on a stepped infographic."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No truncated numeric axis is present; the graphic uses labeled 3D blocks rather than a baseline chart."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No inverted numeric axis is present; the years progress chronologically down the stepped blocks."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1826,
+    "completion_tokens": 137,
+    "total_tokens": 1963,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1698
+  },
+  "created": 1797754487
+}

@@ -1,0 +1,26 @@
+{
+  "key": "6dfc947e8a3c568c73d715bae21b4d7630bf09d80934fa3d9ea509f1102900e4",
+  "data": {
+    "axes": "Vertical axis: # of Post Offices, 0 to 80k in 10k ticks; horizontal axis: years 1789–2017.",
+    "suspects": [],
+    "evidence": "A continuous filled area chart with a blue outline; no individual bars or printed bar values.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 90,
+    "total_tokens": 1158,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 940
+  },
+  "created": 1797754387
+}

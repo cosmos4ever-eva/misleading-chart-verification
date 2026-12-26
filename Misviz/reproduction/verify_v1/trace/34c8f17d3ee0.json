@@ -1,0 +1,52 @@
+{
+  "id": "34c8f17d3ee0",
+  "key": "6630e45daf464b3c80744cc4371317afaa2db57477047daa28002187e4410b54",
+  "before": [
+    "inappropriate axis range",
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "1",
+          "10",
+          "100",
+          "1000",
+          "10000"
+        ],
+        "positions": [
+          1,
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Four colored lines connect daily points from left to right across a chronological date axis; the vertical axis is logarithmic with evenly spaced labels 1, 10, 100, 1000, 10000.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 802,
+        "completion_tokens": 98,
+        "total_tokens": 900,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 802
+      },
+      "model": "deepseek-flash",
+      "created": 1797753446
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": [
+    "inappropriate axis range"
+  ]
+}

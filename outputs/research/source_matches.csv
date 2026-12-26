@@ -1,0 +1,11 @@
+﻿demo,local,git_blob,MC_file,VD_plot_match
+demo_001,AgentPilot\upstream\dataset\datasets\samples\demo_001\misleading.jpeg,c9a0c10ce5b03c955e5ee26f4f8e3f80029ee909,dataset/figures/misleading_annotations/line_chart/misleading_annotations_line_chart_46.jpeg,
+demo_002,AgentPilot\upstream\dataset\datasets\samples\demo_002\misleading.jpeg,a42b6767187d1f9702194397bdd79915c631f282,dataset/figures/misleading_annotations/bar_chart/misleading_annotations_bar_chart_2.jpeg,
+demo_003,AgentPilot\upstream\dataset\datasets\samples\demo_003\misleading.jpeg,b64cf144905989c0e28158e56a4ce74c1f5d72cc,dataset/figures/MS_inappropriate_scale_functions/pie_chart/MS_inappropriate_scale_functions_pie_chart_23.jpeg,
+demo_004,AgentPilot\upstream\dataset\datasets\samples\demo_004\misleading.jpeg,239fc1eb72243f8e38cbc28b77fe4e2b81cbae59,,
+demo_005,AgentPilot\upstream\dataset\datasets\samples\demo_005\misleading.jpeg,a5748e9220c14249337aef05bbd872bf4546c772,,
+demo_006,AgentPilot\upstream\dataset\datasets\samples\demo_006\misleading.png,c83f51d21812be4d394eed40dd158ec41233f268,,"C4127 RGB difference bounds (87, 544, 910, 600). M4127 RGB difference bounds (87, 544, 910, 600). "
+demo_007,AgentPilot\upstream\dataset\datasets\samples\demo_007\misleading.png,fc263b23abac61ff1a93811318c28a4a264a36d9,,
+demo_008,AgentPilot\upstream\dataset\datasets\samples\demo_008\misleading.jpeg,0733075908e361341defb288b3415098ace8508e,dataset/figures/misleading_annotations/bar_chart/misleading_annotations_bar_chart_3.jpeg,
+demo_009,AgentPilot\upstream\dataset\datasets\samples\demo_009\misleading.jpeg,004ef5d0a35282235739d83a9ebd25f6d2d53a03,dataset/figures/misleading_annotations/line_chart/misleading_annotations_line_chart_1.jpeg,
+demo_010,AgentPilot\upstream\dataset\datasets\samples\demo_010\misleading.jpeg,f66e0e2cd7b9ded43e7b5d8dc01fc1cfeff74a7f,dataset/figures/misleading_annotations/line_chart/misleading_annotations_line_chart_4.jpeg,

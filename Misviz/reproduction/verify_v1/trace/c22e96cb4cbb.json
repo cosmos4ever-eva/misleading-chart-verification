@@ -1,0 +1,56 @@
+{
+  "id": "c22e96cb4cbb",
+  "key": "08a768596b60da5255770847e7f63bb5a8621fabccc7469efe0b9d6ea3edb62b",
+  "before": [
+    "dual axis",
+    "inappropriate use of line chart",
+    "truncated axis"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "dual-axis bar and line chart",
+        "ticks": [
+          "2006",
+          "2007",
+          "2008",
+          "2009",
+          "2010",
+          "2011"
+        ],
+        "positions": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Six consecutive years run left to right on the x-axis. Green bars and a blue line with circular markers both decrease steadily across the years; the line connects the markers in chronological order. Left axis shows 14,000–18,000 and right axis 30%–90%.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 594,
+        "completion_tokens": 129,
+        "total_tokens": 723,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 594
+      },
+      "model": "deepseek-flash",
+      "created": 1797753456
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": [
+    "dual axis",
+    "truncated axis"
+  ]
+}

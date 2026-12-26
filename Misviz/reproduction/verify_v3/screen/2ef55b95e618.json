@@ -1,0 +1,26 @@
+{
+  "key": "2e4d8e9c6f5e971783ec76bb492a424a6d9dada46d664293841a490c20fdc439",
+  "data": {
+    "axes": "No numeric axis; map color legend bins stadium capacity in thousands (K): >70K, 50-70K, 30-50K, 10-30K, <10K.",
+    "suspects": [],
+    "evidence": "Individual stadium labels print capacities in K, but these are map annotations rather than bars or ticks.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 776,
+    "completion_tokens": 101,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 648
+  },
+  "created": 1797754372
+}

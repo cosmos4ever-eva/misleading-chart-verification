@@ -1,0 +1,33 @@
+{
+  "key": "78ea3d0c3a50b52fb10fc652a6b99b8d5c11138f74167db6c8367ca3b7d2b745",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Both series are plotted on a 0–100% vertical scale; printed values match marker heights (e.g., 89% near 90%, 11% near 10%), and the two series sum to 100% at each year."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical ticks are evenly spaced at 10% intervals from 0% to 100%; horizontal positions are category years, so unequal year gaps are expected and not a tick-interval inconsistency."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis visibly starts at 0%, with a labeled 0% baseline and no truncation."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical percentage scale increases upward from 0% to 100%, and years progress left to right, so neither axis is inverted."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2102,
+    "completion_tokens": 176,
+    "total_tokens": 2278,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1974
+  },
+  "created": 1797754485
+}

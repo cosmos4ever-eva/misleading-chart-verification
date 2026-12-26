@@ -1,0 +1,23 @@
+{
+  "key": "bbb218a557ec9fc4b8db21a3585f0a4d79a0a58f9354e76230407abed5cd90bd",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "T"
+    ],
+    "evidence": "The top axis is labeled 0%, 25%, 50%, 75%, 100%, while the bottom axis is labeled 0, 20, 40, 60, 80, 100, 120, 140, 160. The top and bottom ticks are vertically aligned, so the same physical gap represents 25 percentage points above and 20 units below; the two linear scales conflict. The category labels are nominal metric names, so no ordering risk is evident. Bar lengths appear consistent with the printed values on the bottom scale, including 155, 84, and 58.75; no clear magnitude-label mismatch is visible.",
+    "directive": "Confirm which horizontal scale is intended and whether the top percentage axis and bottom numeric axis should share the same tick positions."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 886,
+    "completion_tokens": 182,
+    "total_tokens": 1068,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 758
+  },
+  "created": 1797754000
+}

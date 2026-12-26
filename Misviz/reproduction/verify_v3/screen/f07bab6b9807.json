@@ -1,0 +1,69 @@
+{
+  "key": "828ad96c2c942417360b7a58b51364a0bd6a5f92ed2dfb6632c83883ee8e6cfa",
+  "data": {
+    "axes": "Three paired categories with dollar values printed above bars; no visible axis ticks or baseline",
+    "suspects": [],
+    "evidence": "Printed dollar labels above each bar encode the values; bar heights are not used to infer numbers",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        21.19,
+        90,
+        300,
+        120,
+        null
+      ],
+      [
+        17.19,
+        190,
+        300,
+        180,
+        null
+      ],
+      [
+        2295,
+        450,
+        300,
+        70,
+        null
+      ],
+      [
+        1620,
+        560,
+        300,
+        180,
+        null
+      ],
+      [
+        379000,
+        750,
+        300,
+        30,
+        null
+      ],
+      [
+        218000,
+        900,
+        300,
+        180,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 137,
+    "total_tokens": 605,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 340
+  },
+  "created": 1797754405
+}

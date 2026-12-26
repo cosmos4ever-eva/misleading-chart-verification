@@ -1,0 +1,26 @@
+{
+  "key": "5caea5b7a291c9e3c73740d5267883510ae689d62a3dec7535d814f3d57fa74d",
+  "data": {
+    "axes": "Color scale for species count, 0 to 600+; no bar axis",
+    "suspects": [],
+    "evidence": "Map colors encode species counts; legend is a continuous color ramp with ticks 0,100,200,300,400,500,600",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 85,
+    "total_tokens": 1335,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1122
+  },
+  "created": 1797754376
+}

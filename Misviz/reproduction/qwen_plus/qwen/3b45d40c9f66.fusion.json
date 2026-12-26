@@ -1,0 +1,33 @@
+{
+  "key": "95dbfbce3b909028889c74cee6ff09601f10d6dca836a5837bf6a62af23cfd5f",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects unordered categories; the chart uses horizontal bars, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists readability metrics in a fixed order; no naturally ordered categorical sequence is visibly scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The bottom linear axis has actual ticks 0,20,40,60,80,100,120,140,160 at evenly spaced positions; no tick spacing conflicts with the values."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed values relative to the 0–160 scale: 155 reaches near 155, 84 near 84, 58.75 near 59, and the smaller values align with their labels; the apparent 60-unit reading for 58.75 is within normal rounding."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1415,
+    "completion_tokens": 177,
+    "total_tokens": 1592,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1159
+  },
+  "created": 1797771598
+}

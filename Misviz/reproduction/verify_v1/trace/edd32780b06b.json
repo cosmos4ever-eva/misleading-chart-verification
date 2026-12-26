@@ -1,0 +1,55 @@
+{
+  "id": "edd32780b06b",
+  "key": "b164c862d94b15d408c6296e6c2e875f976126388cb6b930e7c8ff2eb9c21796",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "grouped horizontal bar chart",
+        "ticks": [
+          "Male",
+          "Female",
+          "White",
+          "Black",
+          "Hispanic/Latino",
+          "Asian",
+          "Other",
+          "High school or less",
+          "Some college/associate degree",
+          "College graduate",
+          "Postgraduate study",
+          "Under $30,000",
+          "$30,000 - $49,999",
+          "$50,000 - $99,999",
+          "$100,000 - $199,999",
+          "$200,000 - $249,999",
+          "$250,000 or more"
+        ],
+        "positions": [],
+        "line": "categorical_x",
+        "order": "grouped_valid",
+        "evidence": "Rows are arranged in four labeled demographic groups (Sex, Race, Education, Income), with paired blue Clinton and red Trump bars extending horizontally from a shared left baseline. Within each group the categories follow a consistent listed sequence; the bars are not connected by lines.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 648,
+        "completion_tokens": 180,
+        "total_tokens": 828,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 648
+      },
+      "model": "deepseek-flash",
+      "created": 1797753461
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

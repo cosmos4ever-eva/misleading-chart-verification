@@ -1,0 +1,26 @@
+{
+  "key": "91d26f398462c7352bc3313191181ab4aa04a0fdbb9bd288b984c9a461d9887d",
+  "data": {
+    "axes": "No numeric axes; choropleth map with case-count legend bins",
+    "suspects": [],
+    "evidence": "County colors encode case-count ranges; no bars or progress bars present",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 983,
+    "completion_tokens": 67,
+    "total_tokens": 1050,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 855
+  },
+  "created": 1797754378
+}

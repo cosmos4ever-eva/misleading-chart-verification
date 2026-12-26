@@ -1,0 +1,21 @@
+{
+  "key": "42026f603c30f6c15995a084b259e7218611f8bdc8dbda1271802f64cd15f4d1",
+  "data": {
+    "axes": "year (1789–2017, 6-year ticks) vs # of Post Offices (0–80k, 10k ticks)",
+    "suspects": [],
+    "evidence": "L: blue area boundary connects ordered years, not unordered categories; no vertical time encoding. O: year ticks ascend left-to-right in 6-year steps; no categorical scrambling. T: y-axis ticks 0–80k are evenly spaced and match the horizontal gridlines; x-axis ticks are evenly spaced. M: no printed magnitude labels on the area; the blue boundary and orange peak are not compared against printed values, so no label-size conflict is visible.",
+    "directive": "No numerical confirmation needed; the chart shows no visible L, O, T, or M risk."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2016,
+    "completion_tokens": 160,
+    "total_tokens": 2176,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1888
+  },
+  "created": 1797754012
+}

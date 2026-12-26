@@ -1,0 +1,33 @@
+{
+  "key": "83d3e182003be79be531d19ea3f52a5bb1bdfd6e2e393a30e4205ac89e40866a",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths decrease consistently with printed values (45,22,13,9,5); no scale conflict is evident."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No visible axis ticks or numeric scale to compare against bar positions."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No visible axis or baseline; bars share a common left edge and no truncated scale is shown."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is visible, so no reversed scale can be established."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 110,
+    "total_tokens": 889,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 651
+  },
+  "created": 1797754491
+}

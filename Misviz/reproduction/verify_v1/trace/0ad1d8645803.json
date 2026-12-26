@@ -1,0 +1,58 @@
+{
+  "id": "0ad1d8645803",
+  "key": "1c812c60c08d8a44b743d6ffcec8e8c96f1bedce51758c544ed5d2c6f844d6b5",
+  "before": [
+    "inappropriate use of line chart",
+    "inappropriate axis range",
+    "truncated axis"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "multi-panel line and bar chart",
+        "ticks": [
+          "2012",
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018"
+        ],
+        "positions": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "The top panel is a rank-by-year line chart with years 2012–2018 in chronological order; the five colored team lines connect annual ranks and cross as ranks change. The lower panel repeats the same chronological years as seven bars per team, with values generally increasing.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 798,
+        "completion_tokens": 134,
+        "total_tokens": 932,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 798
+      },
+      "model": "deepseek-flash",
+      "created": 1797753442
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": [
+    "inappropriate axis range",
+    "truncated axis"
+  ]
+}

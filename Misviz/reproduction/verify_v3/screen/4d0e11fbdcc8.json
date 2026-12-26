@@ -1,0 +1,26 @@
+{
+  "key": "078e91b78835637e557e22cee0e62ba638fbecf07c5ef36a3a808bacc8e99e20",
+  "data": {
+    "axes": "Vertical axis: Mean Distance (meters), labeled ticks 8000, 10000, 12000, 14000; horizontal axis: Year of construction, labeled ticks 1960, 1980, 2000, 2020.",
+    "suspects": [],
+    "evidence": "Scatter points and a smooth curve encode distance by year; no bars or progress bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 112,
+    "total_tokens": 667,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 427
+  },
+  "created": 1797754376
+}

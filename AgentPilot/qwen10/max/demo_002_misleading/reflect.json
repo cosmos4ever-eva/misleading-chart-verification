@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "B",
+    "evidence": "April bar ~250 sits below the true three-month average (~333 from 250+450+350)/3; the dashed line at 250 is misleading, so April is below average, requiring low-sales review."
+  },
+  "usage": {
+    "prompt_tokens": 1428,
+    "total_tokens": 1493,
+    "completion_tokens": 65,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 166
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"A\", \"evidence\": \"April sales (~250) equal the three-month average line (250), so April is at average, warranting 'Normal monitoring' status.\"}",
+  "elapsed": 5.56,
+  "attempt": 1
+}

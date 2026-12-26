@@ -1,0 +1,10 @@
+# Keep the source and hashed experiment inputs byte-for-byte on every checkout.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.html linguist-generated=true
+AgentPilot/vis_repro/run/** linguist-generated=true

@@ -1,0 +1,26 @@
+{
+  "key": "bf850e69d1c0a4dfcbe3623434253a4c2fe6d4d1a16929c48ee072745d8fc066",
+  "data": {
+    "axes": "No axis or scale ticks; three age categories labeled with percentages",
+    "suspects": [],
+    "evidence": "Percentages 20%, 43%, and 37% are printed beneath three differently sized female silhouettes; no bar geometry or scale is shown",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 459,
+    "completion_tokens": 82,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 331
+  },
+  "created": 1797754375
+}

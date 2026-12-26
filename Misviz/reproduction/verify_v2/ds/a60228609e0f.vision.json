@@ -1,0 +1,21 @@
+{
+  "key": "084b898166f1ea611f39f415034d5d81a81805284fcb9511eb198b4b29e21331",
+  "data": {
+    "axes": "Season (1–9) vs Percent Of Total Words Spoken (0.00%–100.00%)",
+    "suspects": [],
+    "evidence": "L: Season is ordered left-to-right and connected by straight segments; no vertical time encoding. O: Season ticks 1–9 are sequential; character legend is nominal. T: Y ticks 0.00%–100.00% in 10% steps align with evenly spaced gridlines; X ticks 1–9 are evenly spaced. M: Stacked bands reach 100% at each season; no printed magnitude labels conflict with band heights.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1526,
+    "completion_tokens": 142,
+    "total_tokens": 1668,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1398
+  },
+  "created": 1797754016
+}

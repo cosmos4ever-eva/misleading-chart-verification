@@ -1,0 +1,33 @@
+{
+  "key": "0845bddf0388db8bca746fb1327e6b86b631b3d547594dbdab4e4319c01ffe29",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Three colored lines connect discrete game-title categories (Assassin's Creed through Origins), implying a continuous trend across unordered categories."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists game titles in release order; no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 0, 20, 40, 60, 80, 100 are evenly spaced and linear, matching their physical gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No printed magnitude labels accompany the markers; geometry alone is not used to infer values."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1843,
+    "completion_tokens": 130,
+    "total_tokens": 1973,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1587
+  },
+  "created": 1797754008
+}

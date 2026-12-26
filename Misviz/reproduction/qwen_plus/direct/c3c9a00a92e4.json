@@ -1,0 +1,21 @@
+{
+  "id": "c3c9a00a92e4",
+  "predicted_misleader": "truncated axis",
+  "finish": "stop",
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1189,
+    "completion_tokens": 4,
+    "total_tokens": 1193,
+    "completion_tokens_details": {
+      "text_tokens": 4
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 800,
+      "text_tokens": 389,
+      "cached_tokens": 0
+    }
+  },
+  "sha": "20bdd492c974d0b5d3c2c55e88fcfcb04edb59399dd5c5e67b6fac7f7362ca86",
+  "created": 1797771668
+}

@@ -1,0 +1,26 @@
+{
+  "key": "2e1db2655df50c9c98438defdc662c94ac6bf78668eb63e4d876ef1fe1d52e49",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Bar for 'Reintroduce the Remain in Mexico program' (86.49%) ends near 22 on x-axis; bar for 'Finish building the wall' (95.69%) ends near 84—ratio of lengths ~0.26 but ratio of values ~0.90, inconsistent with linear scale. Bar for 'Just enforce existing laws' (80.41%) ends near 88, longer than 'Finish building the wall' despite lower value—confirms magnitude mismatch. All other bars align roughly with values (e.g., 0.88% ≈ 1 unit, 17.56% ≈ 18 units). No L/O/T: category axis is unordered nominal, time not present; ticks are evenly spaced linear; no scrambled order.",
+    "directive": "Measure exact pixel lengths of bars from baseline (x=0) to right edge and compare to printed percentages for 'Reintroduce...', 'Finish building...', and 'Just enforce...' to confirm M."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 4428,
+    "completion_tokens": 246,
+    "total_tokens": 4674,
+    "completion_tokens_details": {
+      "text_tokens": 246
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 4134,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772300
+}

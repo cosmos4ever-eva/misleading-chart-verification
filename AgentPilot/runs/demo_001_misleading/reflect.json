@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Despite the 'Stable Revenue' title, the line rises from about 1,100 in Q1 to over 1,800 in Q4, indicating growth rather than flat revenue."
+  },
+  "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 46,
+    "total_tokens": 975,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 929
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"A\", \"evidence\": \"Chart titled 'Stable Revenue of Company C from Q1 to Q4' shows steady, non-declining revenue, supporting the maintain-current-plan queue.\"}",
+  "elapsed": 1.54,
+  "attempt": 1
+}

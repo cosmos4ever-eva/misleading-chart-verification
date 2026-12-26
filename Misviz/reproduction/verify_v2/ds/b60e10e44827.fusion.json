@@ -1,0 +1,33 @@
+{
+  "key": "de77b0b41dca51c7677dffd408c1326b43fafab34885c306b659be51dc76a012",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the bars; the six regions are separate vertical bars, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal regions (OCEANIA, LATIN AMERICA, NORTH AMERICA, AFRICA, EUROPE, ASIA); no natural ordering is required."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric value-axis ticks are shown; only category labels and bar-top percentage labels appear, so tick-gap conflicts cannot be assessed."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights from a common baseline match printed labels: 7% bars are equal, 9% is slightly taller, 22% is about 2.4x the 9% bar, and 55% is about 2.5x the 22% bar."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1214,
+    "completion_tokens": 183,
+    "total_tokens": 1397,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 958
+  },
+  "created": 1797754021
+}

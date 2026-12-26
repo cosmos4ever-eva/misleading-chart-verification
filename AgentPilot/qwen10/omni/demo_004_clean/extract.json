@@ -1,0 +1,30 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "Surface water",
+        41.2
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Largest contribution source identified from bar chart percentages"
+  },
+  "usage": {
+    "prompt_tokens": 1160,
+    "total_tokens": 1201,
+    "completion_tokens": 41,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 982,
+      "text_tokens": 178
+    },
+    "completion_tokens_details": {
+      "text_tokens": 41
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the urban water-supply dashboard, identify the largest urban water-supply contribution source, then route that source record to escalated contribution review. Use the dashboard to determine which urban water-supply source is the largest contribution source for this routing decision.",
+  "elapsed": 8.18,
+  "attempt": 1
+}

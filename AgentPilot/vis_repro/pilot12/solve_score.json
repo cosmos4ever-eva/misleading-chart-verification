@@ -1,0 +1,40 @@
+{
+  "total": 12,
+  "n": 11,
+  "sum_C": 11,
+  "sum_M": 33,
+  "C_mae": 1.0,
+  "M_mae": 3.0,
+  "DS": 2.0,
+  "bootstrap_95": [
+    0.9068,
+    3.1818
+  ],
+  "clean_correct": 5,
+  "inverted_correct": 1,
+  "both_correct": 1,
+  "worse": 8,
+  "same": 2,
+  "better": 1,
+  "c_to_m_flipped_direction": 7,
+  "inverted_opposite_gold": 8,
+  "wilcoxon_C_M": {
+    "method": "paired raw choices, two-sided, asymptotic, zero_method=wilcox, correction=False",
+    "scipy": "1.16.2",
+    "nonzero": 9,
+    "z": -2.1437688030314894,
+    "p": 0.032051416182142294
+  },
+  "format_counts": {
+    "extract_fenced_json": 24,
+    "extract_C_y_normal": 11,
+    "extract_limit": 0,
+    "json": 23,
+    "eos": 23,
+    "extract_M_y_normal": 12,
+    "unparsed": 1,
+    "limit": 1,
+    "extract_C_y_missing": 1
+  },
+  "stage": "solve"
+}

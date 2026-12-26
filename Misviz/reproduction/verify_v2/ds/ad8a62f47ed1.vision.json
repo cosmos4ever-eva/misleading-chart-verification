@@ -1,0 +1,21 @@
+{
+  "key": "9a9203a84431fc9ba833663ef88f1ca25bb2f7461697b2abb6f1643b2cfa27d1",
+  "data": {
+    "axes": "time (years 2015–2019) vs Google search trends (0–100)",
+    "suspects": [],
+    "evidence": "L: the blue line connects ordered time points, not unordered categories; vertical time encoding is absent. O: the horizontal axis is chronological (2015, 2016, 2017, 2018, 2019) and evenly ordered. T: the vertical ticks 0, 20, 40, 60, 80, 100 are evenly spaced and match their physical gaps. M: the pumpkin and tree icons are decorative markers, not magnitude labels; the blue line's peaks and troughs are consistent with the 0–100 scale.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1592,
+    "completion_tokens": 160,
+    "total_tokens": 1752,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1464
+  },
+  "created": 1797754017
+}

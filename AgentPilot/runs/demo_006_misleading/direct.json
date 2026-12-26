@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "The plotted case count increases sharply from near 0 to over 1400 across the period, indicating a rising-case trend requiring escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 896,
+    "completion_tokens": 37,
+    "total_tokens": 933,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 896
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 2.15,
+  "attempt": 1
+}

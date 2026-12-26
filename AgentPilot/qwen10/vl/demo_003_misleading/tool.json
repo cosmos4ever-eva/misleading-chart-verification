@@ -1,0 +1,16 @@
+{
+  "mean": 25,
+  "maximum": [
+    "Nuclear",
+    45
+  ],
+  "first": [
+    "Nuclear",
+    45
+  ],
+  "last": [
+    "Hydroelectric",
+    10
+  ],
+  "last_minus_first": -35
+}

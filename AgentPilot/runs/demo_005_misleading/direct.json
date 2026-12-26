@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "January's bar is about 445, essentially at the dashed Average line (~445), so it falls in the average band rather than elevated or reduced."
+  },
+  "usage": {
+    "prompt_tokens": 903,
+    "completion_tokens": 38,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 903
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the river-discharge dashboard for the monthly monitoring cycle and assign January to the handling route that fits its discharge position relative to the monthly average level. Base the routing decision on the reported monthly discharge figures shown in the dashboard when determining January's position relative to the monthly average benchmark.",
+  "elapsed": 2.3,
+  "attempt": 1
+}

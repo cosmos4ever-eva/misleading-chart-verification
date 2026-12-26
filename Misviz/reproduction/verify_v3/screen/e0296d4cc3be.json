@@ -1,0 +1,26 @@
+{
+  "key": "7659c073c8317909278c9f47e452a190b0362a3993dd6c2c352cb6e21b95f842",
+  "data": {
+    "axes": "No axes or scale; pie charts show counts by ethnicity.",
+    "suspects": [],
+    "evidence": "Printed legend gives counts for colored pie slices; no bars or progress tracks.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 68,
+    "total_tokens": 525,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 329
+  },
+  "created": 1797754400
+}

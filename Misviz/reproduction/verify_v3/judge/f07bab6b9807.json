@@ -1,0 +1,33 @@
+{
+  "key": "967c34ffa2329a7e8aff3e93eec5b53f6b88cccc0f48c376bf08d2f50b6ad2d0",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar heights are visually consistent with printed values within each pair: $21.19 vs $17.19, $2,295 vs $1,620, and $379k vs $218k; no clear length-value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick marks are shown; the three paired categories are separate metrics, so tick-interval consistency is not applicable."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No visible axis or baseline is shown, and the bars are not presented as a truncated continuous scale."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is shown; the bars rise upward from a common lower edge, with no evidence of reversed scale direction."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 895,
+    "completion_tokens": 157,
+    "total_tokens": 1052,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 767
+  },
+  "created": 1797754504
+}

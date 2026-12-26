@@ -1,0 +1,283 @@
+{
+  "models": {
+    "ecnu-plus": {
+      "n": 128,
+      "backend": {
+        "qwen4": 128
+      },
+      "binary": {
+        "tp": 62,
+        "fp": 16,
+        "fn": 21,
+        "precision": 0.7949,
+        "recall": 0.747,
+        "f1": 0.7702,
+        "tn": 29,
+        "acc": 0.7109
+      },
+      "micro": {
+        "tp": 52,
+        "fp": 64,
+        "fn": 54,
+        "precision": 0.4483,
+        "recall": 0.4906,
+        "f1": 0.4685
+      },
+      "exact": 44,
+      "disjoint": 18,
+      "high": 123,
+      "high_wrong": 36,
+      "verify": 20,
+      "verify_wrong": 4,
+      "conflicts": 0,
+      "brier": 0.2474,
+      "by_label": {
+        "misrepresentation": {
+          "tp": 20,
+          "fp": 10,
+          "fn": 23,
+          "precision": 0.6667,
+          "recall": 0.4651,
+          "f1": 0.5479
+        },
+        "3d": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9333,
+          "recall": 0.7778,
+          "f1": 0.8485
+        },
+        "truncated axis": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.7143,
+          "recall": 0.4167,
+          "f1": 0.5263
+        },
+        "inappropriate use of pie chart": {
+          "tp": 5,
+          "fp": 9,
+          "fn": 3,
+          "precision": 0.3571,
+          "recall": 0.625,
+          "f1": 0.4545
+        },
+        "inconsistent tick intervals": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.5,
+          "recall": 0.1429,
+          "f1": 0.2222
+        },
+        "dual axis": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889
+        },
+        "inconsistent binning size": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "discretized continuous variable": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "inappropriate use of line chart": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "inappropriate item order": {
+          "tp": 1,
+          "fp": 21,
+          "fn": 1,
+          "precision": 0.0455,
+          "recall": 0.5,
+          "f1": 0.0833
+        },
+        "inverted axis": {
+          "tp": 2,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1": 0.4444
+        },
+        "inappropriate axis range": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "ecnu-max": {
+      "n": 128,
+      "backend": {
+        "deepseek-flash": 128
+      },
+      "binary": {
+        "tp": 78,
+        "fp": 37,
+        "fn": 5,
+        "precision": 0.6783,
+        "recall": 0.9398,
+        "f1": 0.7879,
+        "tn": 8,
+        "acc": 0.6719
+      },
+      "micro": {
+        "tp": 65,
+        "fp": 140,
+        "fn": 41,
+        "precision": 0.3171,
+        "recall": 0.6132,
+        "f1": 0.418
+      },
+      "exact": 22,
+      "disjoint": 26,
+      "high": 46,
+      "high_wrong": 5,
+      "verify": 106,
+      "verify_wrong": 33,
+      "conflicts": 0,
+      "brier": 0.1982,
+      "by_label": {
+        "misrepresentation": {
+          "tp": 21,
+          "fp": 28,
+          "fn": 22,
+          "precision": 0.4286,
+          "recall": 0.4884,
+          "f1": 0.4565
+        },
+        "3d": {
+          "tp": 15,
+          "fp": 5,
+          "fn": 3,
+          "precision": 0.75,
+          "recall": 0.8333,
+          "f1": 0.7895
+        },
+        "truncated axis": {
+          "tp": 8,
+          "fp": 11,
+          "fn": 4,
+          "precision": 0.4211,
+          "recall": 0.6667,
+          "f1": 0.5161
+        },
+        "inappropriate use of pie chart": {
+          "tp": 7,
+          "fp": 28,
+          "fn": 1,
+          "precision": 0.2,
+          "recall": 0.875,
+          "f1": 0.3256
+        },
+        "inconsistent tick intervals": {
+          "tp": 3,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.3333,
+          "recall": 0.4286,
+          "f1": 0.375
+        },
+        "dual axis": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6667
+        },
+        "inconsistent binning size": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "f1": 0.2857
+        },
+        "discretized continuous variable": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.4,
+          "recall": 0.6667,
+          "f1": 0.5
+        },
+        "inappropriate use of line chart": {
+          "tp": 1,
+          "fp": 20,
+          "fn": 1,
+          "precision": 0.0476,
+          "recall": 0.5,
+          "f1": 0.087
+        },
+        "inappropriate item order": {
+          "tp": 2,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.0833,
+          "recall": 1.0,
+          "f1": 0.1538
+        },
+        "inverted axis": {
+          "tp": 2,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "inappropriate axis range": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  },
+  "both_wrong": [
+    "0ad1d8645803",
+    "12410624334e",
+    "15a329a9f2fe",
+    "42b3ffe9ad9a",
+    "480e84148c40",
+    "788bc7f8539b",
+    "925c8a664dda",
+    "ab24b8f06884",
+    "ab60be61b243",
+    "c411c8cf12bd",
+    "d4558f1cb290",
+    "e18e8b59a64d",
+    "ed2505134433",
+    "edd32780b06b",
+    "ee4505133ad9",
+    "efd31a3efd45",
+    "ff3ff1645dab"
+  ]
+}

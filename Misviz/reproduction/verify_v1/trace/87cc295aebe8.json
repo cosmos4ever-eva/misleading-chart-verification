@@ -1,0 +1,50 @@
+{
+  "id": "87cc295aebe8",
+  "key": "d9327d76aff245760812346b8251d855d1227cffaa55268a1c34adf02dd1787a",
+  "before": [
+    "inappropriate use of line chart",
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "sorted bar chart",
+        "ticks": [
+          "Full democracies",
+          "Flawed democracies",
+          "Hybrid regimes",
+          "Authoritarian"
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Bars are arranged left to right in descending height, with four labeled regime groups in order; red bars mark countries with 'Democratic' in their names. The x-axis is categorical and the y-axis runs from 0 to 10.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 717,
+        "completion_tokens": 105,
+        "total_tokens": 822,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 717
+      },
+      "model": "deepseek-flash",
+      "created": 1797753451
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": [
+    "inappropriate use of line chart"
+  ]
+}

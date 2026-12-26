@@ -1,0 +1,23 @@
+
+            You are an expert in data visualization analysis. Your task is to identify misleaders present in the given visualization.
+
+            Please carefully examine the visualization and detect its misleaders. Provide all relevant misleaders, up to three, as a comma separated list.
+            In most cases only one misleader is relevant.
+            If you detect none of the above types of misleaders in the visualization, respond with "no misleader".
+
+            The available misleaders to select are, by alphabetical order:
+            - discretized continuous variable: a map displays a continuous variable is transformed into a categorical variable by cutting it into discrete categories, thus exaggerating the difference between boundary cases.
+            - dual axis: there are two independent y-axis, one on the left and one on the right, with different scales.
+            - inappropriate axis range: the axis range is too broad or too narrow.
+            - inappropriate item order: instances of a variable along an axis are in an unconventional, non-linear or non-chronological order.
+            - inappropriate use of line chart: a line chart is used in inappropriate or unconventional ways, e.g., using a line chart with categorical variables, or encoding the time dimension on the y-axis.   
+            - inappropriate use of pie chart: a pie chart does not display data in a part-to-whole relationship, e.g., its shares do not sum to 100%.
+            - inconsistent binning size: a variable, such as years or ages, is grouped in unevenly sized bins.
+            - inconsistent tick intervals: the tick values in one axis are not evenly spaced, e.g., the tick value sequence is 10, 20, 40, 45.
+            - inverted axis: an axis is displayed in a direction opposite to conventions, e.g., the y-axis displays values increasing from top to bottom or the x-axis displays values increasing from right to left.
+            - misrepresentation:  the value labels displayed do not match the size of their visual encodings, e.g., bars may be drawn disproportionate to the corresponding numerical value.
+            - truncated axis: an axis does not start from zero, resulting in a visual exaggeration of changes in the dependent variable with respect to the independent variable. 
+            - 3d: the visualization includes three-dimensional effects.
+
+            Provide only the final answer, without additional explanation.
+            

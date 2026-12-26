@@ -1,0 +1,68 @@
+{
+  "id": "8580c20dca50",
+  "key": "de8dfc7053730ef18dd073a1912966db4c39429007dfa2fc5954783cecf35499",
+  "before": [
+    "misrepresentation",
+    "inappropriate use of line chart",
+    "3d"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "stepped 3D bar infographic",
+        "ticks": [
+          "1954",
+          "1964",
+          "1974",
+          "1984",
+          "1994",
+          "2004",
+          "2014",
+          "2024",
+          "2034",
+          "2044",
+          "2054",
+          "2064"
+        ],
+        "positions": [
+          1954,
+          1964,
+          1974,
+          1984,
+          1994,
+          2004,
+          2014,
+          2024,
+          2034,
+          2044,
+          2054,
+          2064
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Twelve stacked, color-coded steps descend from top left to bottom right, each labeled with a year and dollar value. Years increase monotonically by 10 from 1954 to 2064, and values rise from $6,000 to $48,498,318; no connecting line is drawn.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 741,
+        "completion_tokens": 173,
+        "total_tokens": 914,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 741
+      },
+      "model": "deepseek-flash",
+      "created": 1797753450
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": [
+    "misrepresentation",
+    "3d"
+  ]
+}

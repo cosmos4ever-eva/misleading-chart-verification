@@ -1,0 +1,1517 @@
+{
+ "013d2368ff6f": {
+  "misleader": [
+   "inappropriate use of pie chart"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "05917fc7f230": {
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 11,
+    "y": 309,
+    "width": 50,
+    "height": 24
+   }
+  ]
+ },
+ "05a3f2bfa3df": {
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 978,
+    "y": 315,
+    "width": 70,
+    "height": 67
+   },
+   {
+    "name": "rect",
+    "x": 749,
+    "y": 412,
+    "width": 97,
+    "height": 54
+   },
+   {
+    "name": "rect",
+    "x": 733,
+    "y": 501,
+    "width": 75,
+    "height": 40
+   },
+   {
+    "name": "rect",
+    "x": 716,
+    "y": 606,
+    "width": 67,
+    "height": 43
+   },
+   {
+    "name": "rect",
+    "x": 617,
+    "y": 687,
+    "width": 67,
+    "height": 43
+   },
+   {
+    "name": "rect",
+    "x": 617,
+    "y": 773,
+    "width": 59,
+    "height": 59
+   },
+   {
+    "name": "rect",
+    "x": 598,
+    "y": 870,
+    "width": 73,
+    "height": 48
+   },
+   {
+    "name": "rect",
+    "x": 598,
+    "y": 959,
+    "width": 67,
+    "height": 38
+   },
+   {
+    "name": "rect",
+    "x": 399,
+    "y": 1048,
+    "width": 59,
+    "height": 51
+   },
+   {
+    "name": "rect",
+    "x": 388,
+    "y": 1128,
+    "width": 65,
+    "height": 65
+   }
+  ]
+ },
+ "080dae59eb4b": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "09618e96fcef": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "09c579c225ff": {
+  "misleader": [
+   "inconsistent binning size"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 12,
+    "y": 291,
+    "width": 373,
+    "height": 19
+   }
+  ]
+ },
+ "09fde12725fc": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "0ad1d8645803": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart",
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "0c1f044a6bed": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "0c61d7393ea5": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "0df37a39e102": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "0ed91b5c4e7a": {
+  "misleader": [
+   "inappropriate use of pie chart",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "12410624334e": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "12f0923ec0e2": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "13b5352e0b99": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "14f635c5704f": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "159aff2d7618": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "15a329a9f2fe": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "16094536b8d8": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "1767f4973ec1": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "17b9cde196fc": {
+  "misleader": [
+   "inconsistent tick intervals"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 132,
+    "y": 435,
+    "width": 203,
+    "height": 29
+   }
+  ]
+ },
+ "1905344a2a45": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "1af9d874f8f3": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "1bc6a3cab35b": {
+  "misleader": [
+   "3d",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 53,
+    "y": 164,
+    "width": 72,
+    "height": 317
+   }
+  ]
+ },
+ "1be5555d2776": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "1c01f380c8e1": {
+  "misleader": [
+   "inverted axis"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 2,
+    "y": 131,
+    "width": 61,
+    "height": 443
+   }
+  ]
+ },
+ "1d3efe36f476": {
+  "misleader": [
+   "inappropriate axis range"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 88,
+    "y": 28,
+    "width": 74,
+    "height": 397
+   }
+  ]
+ },
+ "214ff70e6601": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "267acf8eb331": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "27e5adb4fbc9": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "2a407aeed05a": {
+  "misleader": [
+   "inappropriate use of pie chart",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "2e47e262ee9a": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "2ea9db34d4ce": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "2ef55b95e618": {
+  "misleader": [
+   "discretized continuous variable",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 5,
+    "y": 259,
+    "width": 106,
+    "height": 307
+   }
+  ]
+ },
+ "2fc4493d9133": {
+  "misleader": [
+   "inappropriate item order"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 337,
+    "y": 76,
+    "width": 230,
+    "height": 251
+   }
+  ]
+ },
+ "34c8f17d3ee0": {
+  "misleader": [
+   "inconsistent tick intervals"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 49,
+    "y": 337,
+    "width": 102,
+    "height": 261
+   }
+  ]
+ },
+ "35c1d4079fa9": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "3b45d40c9f66": {
+  "misleader": [
+   "dual axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 175,
+    "y": 382,
+    "width": 510,
+    "height": 26
+   },
+   {
+    "name": "rect",
+    "x": 168,
+    "y": 68,
+    "width": 519,
+    "height": 42
+   }
+  ]
+ },
+ "3b69f7d5d593": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "3e68409b05d7": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "3f25daab52af": {
+  "misleader": [
+   "inconsistent binning size",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 28,
+    "y": 463,
+    "width": 74,
+    "height": 96
+   }
+  ]
+ },
+ "412cfdbc1022": {
+  "misleader": [
+   "inconsistent binning size"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 90,
+    "y": 84,
+    "width": 66,
+    "height": 35
+   },
+   {
+    "name": "rect",
+    "x": 277,
+    "y": 65,
+    "width": 68,
+    "height": 30
+   },
+   {
+    "name": "rect",
+    "x": 472,
+    "y": 43,
+    "width": 63,
+    "height": 33
+   }
+  ]
+ },
+ "42b3ffe9ad9a": {
+  "misleader": [],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": []
+ },
+ "47b07aa554bc": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "480e84148c40": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "4d0e11fbdcc8": {
+  "misleader": [],
+  "chart_type": [
+   "line chart",
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "4f15b82f3ca6": {
+  "misleader": [
+   "dual axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 145,
+    "y": 249,
+    "width": 108,
+    "height": 597
+   },
+   {
+    "name": "rect",
+    "x": 1126,
+    "y": 264,
+    "width": 196,
+    "height": 560
+   }
+  ]
+ },
+ "4fb886fa522f": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "5d635481834c": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "658d3aa45c2d": {
+  "misleader": [
+   "discretized continuous variable",
+   "inconsistent binning size"
+  ],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 666,
+    "y": 385,
+    "width": 147,
+    "height": 160
+   }
+  ]
+ },
+ "67c35806263e": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "6dd2aa3b23b8": {
+  "misleader": [
+   "inconsistent tick intervals"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 174,
+    "y": 880,
+    "width": 1678,
+    "height": 94
+   }
+  ]
+ },
+ "6eadcb8ce190": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "70c13d1c6e3e": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "767a95f601f4": {
+  "misleader": [
+   "inconsistent tick intervals",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 10,
+    "y": 383,
+    "width": 28,
+    "height": 26
+   }
+  ]
+ },
+ "788bc7f8539b": {
+  "misleader": [],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "7e873f7dce80": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "8580c20dca50": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart",
+   "other"
+  ],
+  "bbox": []
+ },
+ "8589ffa7e0f9": {
+  "misleader": [],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "872f5ee2e652": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "87cc295aebe8": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "8b165f3f58f5": {
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 43,
+    "y": 71,
+    "width": 31,
+    "height": 255
+   }
+  ]
+ },
+ "8cb7a19984bd": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "8cc86fd69283": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "9161169c2e79": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "922e783924f6": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "925c8a664dda": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "94625548f199": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "94c175d5f76b": {
+  "misleader": [
+   "inappropriate use of pie chart",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "95074cd9eb24": {
+  "misleader": [],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": []
+ },
+ "96972d02695e": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "97e0a09bdcd1": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart",
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "9ba80eb4834c": {
+  "misleader": [],
+  "chart_type": [
+   "line chart",
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "9e61268f234d": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "9fd1a30b1933": {
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 204,
+    "y": 111,
+    "width": 138,
+    "height": 55
+   },
+   {
+    "name": "rect",
+    "x": 374,
+    "y": 224,
+    "width": 144,
+    "height": 56
+   }
+  ]
+ },
+ "a0f4dba555a6": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "a30c6718fcb3": {
+  "misleader": [
+   "inappropriate use of line chart"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "a60228609e0f": {
+  "misleader": [],
+  "chart_type": [
+   "line chart",
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "a805ec8a2508": {
+  "misleader": [
+   "inappropriate use of pie chart"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "a9cab3f9d441": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "a9e308dff298": {
+  "misleader": [
+   "inappropriate use of pie chart",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "ab24b8f06884": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart",
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "ab60be61b243": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "ad8a62f47ed1": {
+  "misleader": [],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "b0595f1f978d": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "b335b903ff41": {
+  "misleader": [
+   "3d",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 5078,
+    "y": 3056,
+    "width": 764,
+    "height": 464
+   },
+   {
+    "name": "rect",
+    "x": 7399,
+    "y": 1973,
+    "width": 629,
+    "height": 280
+   },
+   {
+    "name": "rect",
+    "x": 4817,
+    "y": 4304,
+    "width": 764,
+    "height": 455
+   },
+   {
+    "name": "rect",
+    "x": 4314,
+    "y": 5571,
+    "width": 677,
+    "height": 348
+   },
+   {
+    "name": "rect",
+    "x": 2205,
+    "y": 6799,
+    "width": 696,
+    "height": 339
+   }
+  ]
+ },
+ "b4a69b78b41a": {
+  "misleader": [
+   "inconsistent tick intervals"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 7,
+    "y": 344,
+    "width": 637,
+    "height": 402
+   }
+  ]
+ },
+ "b60e10e44827": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "ba0e5f427094": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "bdf12e58cb6a": {
+  "misleader": [
+   "inappropriate use of pie chart"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "bf5efee662a2": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "bf8b14c3be7d": {
+  "misleader": [
+   "discretized continuous variable"
+  ],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 7,
+    "y": 242,
+    "width": 178,
+    "height": 511
+   }
+  ]
+ },
+ "c01791af71cd": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "c1519b576730": {
+  "misleader": [
+   "dual axis",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "c22e96cb4cbb": {
+  "misleader": [
+   "dual axis",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 59,
+    "y": 78,
+    "width": 104,
+    "height": 428
+   },
+   {
+    "name": "rect",
+    "x": 626,
+    "y": 79,
+    "width": 71,
+    "height": 437
+   }
+  ]
+ },
+ "c3c9a00a92e4": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "c411c8cf12bd": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "cbaf79576f4d": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "ce7e950775dc": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "d19d1272843d": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "d36dc9bc19cf": {
+  "misleader": [
+   "inappropriate item order",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 26,
+    "y": 254,
+    "width": 468,
+    "height": 2308
+   }
+  ]
+ },
+ "d4558f1cb290": {
+  "misleader": [
+   "inappropriate use of line chart"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 62,
+    "y": 553,
+    "width": 669,
+    "height": 82
+   }
+  ]
+ },
+ "d6e60a9d4116": {
+  "misleader": [],
+  "chart_type": [
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "d98a83aec36c": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart",
+   "line chart"
+  ],
+  "bbox": []
+ },
+ "db9e9d0aa4a0": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "de8c8b1f27e5": {
+  "misleader": [],
+  "chart_type": [
+   "scatter plot"
+  ],
+  "bbox": []
+ },
+ "e0296d4cc3be": {
+  "misleader": [
+   "3d"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "e120e1d5c6c1": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "e167f3cf02ca": {
+  "misleader": [
+   "inappropriate use of pie chart"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "e17b6930d262": {
+  "misleader": [
+   "misrepresentation",
+   "truncated axis"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 4,
+    "y": 734,
+    "width": 101,
+    "height": 67
+   },
+   {
+    "name": "rect",
+    "x": 119,
+    "y": 666,
+    "width": 135,
+    "height": 82
+   },
+   {
+    "name": "rect",
+    "x": 219,
+    "y": 1019,
+    "width": 86,
+    "height": 73
+   },
+   {
+    "name": "rect",
+    "x": 323,
+    "y": 925,
+    "width": 131,
+    "height": 73
+   },
+   {
+    "name": "rect",
+    "x": 433,
+    "y": 881,
+    "width": 122,
+    "height": 67
+   },
+   {
+    "name": "rect",
+    "x": 469,
+    "y": 706,
+    "width": 123,
+    "height": 67
+   },
+   {
+    "name": "rect",
+    "x": 526,
+    "y": 617,
+    "width": 120,
+    "height": 71
+   },
+   {
+    "name": "rect",
+    "x": 491,
+    "y": 15,
+    "width": 279,
+    "height": 83
+   }
+  ]
+ },
+ "e18e8b59a64d": {
+  "misleader": [],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "e29b18f8f6e5": {
+  "misleader": [
+   "3d",
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "e33fb0daf377": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "e462e277978f": {
+  "misleader": [
+   "inconsistent tick intervals",
+   "inverted axis"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 41,
+    "y": 118,
+    "width": 70,
+    "height": 115
+   }
+  ]
+ },
+ "e8831fe234d7": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "e98cd395b986": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "ec1c5edddb6d": {
+  "misleader": [],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "ed2505134433": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "edd32780b06b": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "ee4505133ad9": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart",
+   "pie chart"
+  ],
+  "bbox": []
+ },
+ "efd31a3efd45": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "f07bab6b9807": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "f77185412d8f": {
+  "misleader": [],
+  "chart_type": [
+   "map"
+  ],
+  "bbox": []
+ },
+ "f775e111251a": {
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "other"
+  ],
+  "bbox": []
+ },
+ "f8d2e66ca5f2": {
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 135,
+    "y": 709,
+    "width": 147,
+    "height": 49
+   },
+   {
+    "name": "rect",
+    "x": 353,
+    "y": 632,
+    "width": 143,
+    "height": 44
+   }
+  ]
+ },
+ "f9bb854a17a1": {
+  "misleader": [],
+  "chart_type": [
+   "bar chart"
+  ],
+  "bbox": []
+ },
+ "fdd48f54dba5": {
+  "misleader": [
+   "inconsistent tick intervals"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 37,
+    "y": 92,
+    "width": 50,
+    "height": 216
+   }
+  ]
+ },
+ "ff3ff1645dab": {
+  "misleader": [],
+  "chart_type": [
+   "pie chart"
+  ],
+  "bbox": []
+ }
+}

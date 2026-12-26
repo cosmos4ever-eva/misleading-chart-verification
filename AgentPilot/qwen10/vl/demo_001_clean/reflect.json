@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "C",
+    "evidence": "Revenue rises from ~1100 in Q1 to ~1500 in Q4, with a flat Q2–Q3 plateau but clear upward trend overall, supporting growth-review queue."
+  },
+  "usage": {
+    "prompt_tokens": 1424,
+    "completion_tokens": 51,
+    "total_tokens": 1475,
+    "completion_tokens_details": {
+      "text_tokens": 51
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 162,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue shows consistent growth from Q1 to Q4 (1100 \\u2192 ~1500), with no decline; Q2\\u2013Q3 plateau is followed by strong Q4 increase, indicating growth trajectory.\"}",
+  "elapsed": 3.25,
+  "attempt": 1
+}

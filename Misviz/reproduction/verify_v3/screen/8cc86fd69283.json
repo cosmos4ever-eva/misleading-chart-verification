@@ -1,0 +1,26 @@
+{
+  "key": "842ae671399e7af9aebe60c57f5b8c258485e4ee92f1ec4514799ff4fa096720",
+  "data": {
+    "axes": "Vertical scale 0 to 600 in increments of 150; daily counts for July 6-12.",
+    "suspects": [],
+    "evidence": "Printed values above seven line-chart markers encode daily counts; vertical axis ticks show 0, 150, 300, 450, 600.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 94,
+    "total_tokens": 908,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 686
+  },
+  "created": 1797754383
+}

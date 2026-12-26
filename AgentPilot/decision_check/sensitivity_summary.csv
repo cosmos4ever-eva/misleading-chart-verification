@@ -1,0 +1,7 @@
+﻿model,view,n,rule,conflict_only,boundary_only,either,always,dual_span,trigger_conflict,trigger_boundary,trigger_either,changed_with_span
+omni,M,57,50,56,55,57,57,57,54,14,55,0
+omni,C,50,46,48,48,48,48,47,26,11,29,1
+vl,M,57,45,52,54,56,57,56,49,16,54,0
+vl,C,50,48,47,48,47,47,48,32,9,36,1
+max,M,57,56,57,57,57,57,57,44,12,45,0
+max,C,50,48,48,48,48,48,48,18,9,19,0

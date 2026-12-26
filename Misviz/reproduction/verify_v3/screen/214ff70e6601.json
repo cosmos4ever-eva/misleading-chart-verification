@@ -1,0 +1,69 @@
+{
+  "key": "22994fed0084ffabef4ab7a5a5b5a04835701b251b764f2650acae8fe1102e7c",
+  "data": {
+    "axes": "Vertical bars; no numeric y-axis ticks or units shown; values printed under categories in millions (m).",
+    "suspects": [],
+    "evidence": "Printed values beneath each bar: 20.8 m, 19 m, 9.2 m, 8.5 m, 5.2 m, 4.4 m.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        20.8,
+        190,
+        800,
+        190,
+        null
+      ],
+      [
+        19,
+        310,
+        800,
+        310,
+        null
+      ],
+      [
+        9.2,
+        440,
+        800,
+        440,
+        null
+      ],
+      [
+        8.5,
+        570,
+        800,
+        570,
+        null
+      ],
+      [
+        5.2,
+        690,
+        800,
+        690,
+        null
+      ],
+      [
+        4.4,
+        810,
+        800,
+        810,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 465,
+    "completion_tokens": 166,
+    "total_tokens": 631,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 337
+  },
+  "created": 1797754370
+}

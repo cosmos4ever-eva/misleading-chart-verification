@@ -1,0 +1,49 @@
+{
+  "id": "480e84148c40",
+  "key": "f5ea3bfa5e71c101481b7222b9e6d3c5a51adfb4eb47793399c8ea8b7238d40e",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart",
+        "ticks": [
+          "Everytime",
+          "Almost Everytime",
+          "Sometimes",
+          "Once or Twice",
+          "Never"
+        ],
+        "positions": [
+          11.2,
+          32.5,
+          29.0,
+          20.7,
+          6.5
+        ],
+        "line": "categorical_x",
+        "order": "nominal",
+        "evidence": "Five blue bars are arranged left to right by response category, with percentage labels on the bars and a 0.00%–45.00% vertical axis. The categories are nominal frequency responses rather than a continuous sequence; no line connects the bars.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 751,
+        "completion_tokens": 119,
+        "total_tokens": 870,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 751
+      },
+      "model": "deepseek-flash",
+      "created": 1797753448
+    }
+  ],
+  "sequence": "irregular",
+  "removed": [],
+  "after": [
+    "inappropriate item order"
+  ]
+}

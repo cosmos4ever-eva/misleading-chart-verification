@@ -1,0 +1,33 @@
+{
+  "key": "0b8c6133f1f523c61b3b33323f79b8ec451746d7ffd33695794882a195f120a9",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bars and line markers align with the dual axes: 2006 bar is about 17,500 on the 14,000–18,000 scale and the line is about 74% on the 30%–90% scale; 2011 bar is about 14,900 and line about 39%. No clear length/value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Left-axis ticks are evenly spaced at 800-unit intervals (18,000 to 14,000) and right-axis ticks at 15-point intervals (90% to 30%); screen gaps are consistent."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The left axis starts at 14,000, but the bars are drawn from that visible baseline and the chart does not present a zero-based bar comparison; the nonzero baseline is explicit rather than a hidden truncation."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Both vertical scales increase upward (14,000 to 18,000 and 30% to 90%), and years run left to right in chronological order."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1073,
+    "completion_tokens": 229,
+    "total_tokens": 1302,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 945
+  },
+  "created": 1797754493
+}

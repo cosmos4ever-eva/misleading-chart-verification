@@ -1,0 +1,26 @@
+{
+  "key": "4e01d2a577096b2e2ec00b05f33eb871500144de6209c7fdfcb92bbf33ec464e",
+  "data": {
+    "axes": "No numeric axis ticks; season labels run diagonally along the bottom, and printed values label the three series.",
+    "suspects": [],
+    "evidence": "Printed numbers mark wins, draws, and defeats for each season; the chart uses connected points and filled areas rather than bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 470,
+    "completion_tokens": 88,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 342
+  },
+  "created": 1797754366
+}

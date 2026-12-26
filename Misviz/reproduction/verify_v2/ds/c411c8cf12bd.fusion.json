@@ -1,0 +1,33 @@
+{
+  "key": "5d8f1b253ede49465d5475bdae488d383eac2b21bee35a6943ba052ac2ebc6b7",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Gray horizontal connectors join Women and Men dots within each occupation row; they do not connect unordered categories or encode time vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Occupation labels are nominal and sorted by gender share; no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Visible 0%–100% ticks at 10% intervals are evenly spaced and align with the vertical gridlines on a linear axis."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Dot positions follow the linear percentage scale; no printed magnitude labels conflict with the plotted geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2525,
+    "completion_tokens": 128,
+    "total_tokens": 2653,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2269
+  },
+  "created": 1797754026
+}

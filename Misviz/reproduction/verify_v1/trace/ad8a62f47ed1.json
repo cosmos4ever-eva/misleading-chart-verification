@@ -1,0 +1,49 @@
+{
+  "id": "ad8a62f47ed1",
+  "key": "c029af7ed3dc8713f69daca415164df2e9fb2d1e81dc921750255903c961b4e3",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019"
+        ],
+        "positions": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "A single blue line connects Google search-trend values over time. The horizontal axis shows years 2015 through 2019 in increasing order, and the line progresses left to right with recurring Halloween and Christmas peaks; the vertical axis runs from 0 to 100.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 930,
+        "completion_tokens": 116,
+        "total_tokens": 1046,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 930
+      },
+      "model": "deepseek-flash",
+      "created": 1797753454
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate use of line chart"
+  ],
+  "after": []
+}

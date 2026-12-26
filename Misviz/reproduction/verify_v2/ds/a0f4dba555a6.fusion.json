@@ -1,0 +1,33 @@
+{
+  "key": "d6b2019d34e5c5a8e79cb8c46642b7f07c34be4143d918e5e5e2fd79e581ef4d",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the six net-worth categories; the bars are separate stacked columns and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis runs $10k, $100K, $1M, $10M, $100M, $1B+ in increasing order; no ordered category is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual ticks 0%, 20%, 40%, 60%, 80%, 100% are evenly spaced along the linear value axis, matching their equal 20-point gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No printed segment magnitudes are present; stacked bars share the 0% baseline and reach 100%, with no numeric label conflicting with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1205,
+    "completion_tokens": 165,
+    "total_tokens": 1370,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 949
+  },
+  "created": 1797754016
+}

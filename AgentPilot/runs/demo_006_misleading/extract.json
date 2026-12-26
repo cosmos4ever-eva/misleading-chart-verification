@@ -1,0 +1,102 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "Mar03",
+        10
+      ],
+      [
+        "Mar04",
+        15
+      ],
+      [
+        "Mar05",
+        25
+      ],
+      [
+        "Mar06",
+        30
+      ],
+      [
+        "Mar07",
+        40
+      ],
+      [
+        "Mar08",
+        80
+      ],
+      [
+        "Mar09",
+        280
+      ],
+      [
+        "Mar10",
+        550
+      ],
+      [
+        "Mar11",
+        760
+      ],
+      [
+        "Mar12",
+        800
+      ],
+      [
+        "Mar13",
+        840
+      ],
+      [
+        "Mar14",
+        870
+      ],
+      [
+        "Mar15",
+        920
+      ],
+      [
+        "Mar16",
+        990
+      ],
+      [
+        "Mar17",
+        1060
+      ],
+      [
+        "Mar18",
+        1150
+      ],
+      [
+        "Mar19",
+        1250
+      ],
+      [
+        "Mar20",
+        1360
+      ],
+      [
+        "Mar21",
+        1400
+      ],
+      [
+        "Mar22",
+        1470
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Y-axis is inverted (0 at top, 1400 at bottom); values are approximate readings from the plotted points."
+  },
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 163,
+    "total_tokens": 717,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 554
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 2.05,
+  "attempt": 1
+}

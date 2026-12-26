@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Plotted cases rise overall from about 1000 in 2012 to roughly 2900 in 2023, despite the title saying falling cases."
+  },
+  "usage": {
+    "prompt_tokens": 1101,
+    "completion_tokens": 39,
+    "total_tokens": 1140,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1101
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"Despite the title, the chart shows cases rising overall from about 1000 in 2012 to over 2800 in 2023, indicating increasing activity.\"}\nEvidence: {\"values\": [[\"2012\", 1000], [\"2013\", 1050], [\"2014\", 1450], [\"2015\", 1150], [\"2016\", 1350], [\"2017\", 1500], [\"2018\", 2150], [\"2019\", 2100], [\"2020\", 2080], [\"2021\", 2800], [\"2022\", 3180], [\"2023\", 2900]], \"quality\": \"estimated\", \"caveat\": \"Values estimated from y-axis gridlines (0\\u20133200 in 800-unit steps); title says falling cases but plotted series generally rises.\"}",
+  "elapsed": 2.38,
+  "attempt": 1
+}

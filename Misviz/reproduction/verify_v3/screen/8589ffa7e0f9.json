@@ -1,0 +1,26 @@
+{
+  "key": "29fc6d8ca5e01290e22ed5a4754d1f446527d293359fa2ac817d05914a5fd101",
+  "data": {
+    "axes": "pie chart percentages; no bar axes",
+    "suspects": [],
+    "evidence": "three labeled pie slices with printed percentages 3.0%, 30.0%, and 67.0%",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 71,
+    "total_tokens": 539,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 340
+  },
+  "created": 1797754381
+}

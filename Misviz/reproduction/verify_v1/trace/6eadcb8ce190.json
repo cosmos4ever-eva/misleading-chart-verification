@@ -1,0 +1,57 @@
+{
+  "id": "6eadcb8ce190",
+  "key": "061f43b5b506dcf95db364c808347d4a5496cf92b3c17caecda59aa9c49a56bd",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "Assassin's Creed",
+          "Assassin's Creed II",
+          "Assassin's Creed II: Brotherhood",
+          "Assassin's Creed II: Revelations",
+          "Assassin's Creed III",
+          "Assassin's Creed IV",
+          "Assassin's Creed Unity",
+          "Assassin's Creed Syndicate",
+          "Assassin's Creed: Origins"
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Three colored lines connect circular markers across nine game-title categories in release order; the x-axis is categorical and the y-axis is mean score from 0 to 100.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1215,
+        "completion_tokens": 145,
+        "total_tokens": 1360,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1215
+      },
+      "model": "deepseek-flash",
+      "created": 1797753449
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [],
+  "after": [
+    "inappropriate use of line chart"
+  ]
+}

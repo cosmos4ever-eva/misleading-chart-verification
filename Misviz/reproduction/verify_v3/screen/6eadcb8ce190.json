@@ -1,0 +1,26 @@
+{
+  "key": "09bdf198316f69d620bd036ea628bb9cc126b24a1ef3102277be107be0d6849e",
+  "data": {
+    "axes": "Vertical mean score, 0 to 100 in 20-point ticks",
+    "suspects": [],
+    "evidence": "Line chart with colored point markers; no bars or printed per-point values",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1227,
+    "completion_tokens": 69,
+    "total_tokens": 1296,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1099
+  },
+  "created": 1797754379
+}

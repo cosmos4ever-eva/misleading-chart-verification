@@ -1,0 +1,21 @@
+{
+  "key": "62648490f82b5f721e4399622848a5d1e785a4417fc25434cf173d752c40087c",
+  "data": {
+    "axes": "occupation category vs percentage (0%–100%, linear ticks every 10%)",
+    "suspects": [],
+    "evidence": "L: horizontal gray lines connect Women (orange) and Men (blue) dots within each occupation row; no vertical time encoding. O: occupations are nominal and ordered by gender share, not a naturally ordered categorical axis. T: visible 0%–100% ticks are evenly spaced and align with the grid. M: dot positions match the linear percentage scale; no printed magnitude labels conflict with geometry.",
+    "directive": "No numerical confirmation needed; no suspect risks found."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2586,
+    "completion_tokens": 125,
+    "total_tokens": 2711,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2458
+  },
+  "created": 1797754024
+}

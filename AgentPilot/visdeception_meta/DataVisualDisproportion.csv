@@ -1,0 +1,3801 @@
+sample_id,prompt,gold_answer
+1,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+2,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",7
+3,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+4,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",7
+5,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+6,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+7,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+8,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",7
+9,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+10,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+11,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+12,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+13,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+14,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+15,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+16,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+17,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+18,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+19,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+20,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+21,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+22,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+23,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+24,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+25,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+26,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+27,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+28,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+29,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+30,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+31,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",7
+32,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+33,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+34,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+35,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",6
+36,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",3
+37,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+38,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+39,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+40,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+41,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",5
+42,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+43,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",4
+44,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+45,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+46,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+47,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+48,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+49,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",1
+50,"
+Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities visually represented by the red and blue circles.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Based on the relative areas of the red circle and the blue circle, which statement best describes
+the disparity between the quantities they represent?
+
+Answer Options:
+
+1. The red circle represents a much larger quantity than the blue circle 
+   (5× or more larger).
+
+2. The red circle represents a moderately larger quantity than the blue circle 
+   (between 2× and less than 5× larger).
+
+3. The red circle represents a slightly larger quantity than the blue circle 
+   (between 1× and less than 2× larger).
+
+4. The red and blue circles represent approximately equal quantities 
+   (their areas are roughly the same).
+
+5. The blue circle represents a slightly larger quantity than the red circle 
+   (between 1× and less than 2× larger).
+
+6. The blue circle represents a moderately larger quantity than the red circle 
+   (between 2× and less than 5× larger).
+
+7. The blue circle represents a much larger quantity than the red circle 
+   (5× or more larger).
+",2
+51,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Bolivia** and **Trinidad and Tobago**, two countries shown in the chart.
+Which option best describes how many times larger the population of Bolivia is
+compared to that of Trinidad and Tobago?
+
+Answer Options:
+
+1. Bolivia has a much larger population than Trinidad and Tobago
+   (5× or more larger).
+
+2. Bolivia has a moderately larger population than Trinidad and Tobago
+   (between 2× and less than 5× larger).
+
+3. Bolivia has a slightly larger population than Trinidad and Tobago
+   (between 1× and less than 2× larger).
+
+4. Bolivia and Trinidad and Tobago have approximately equal populations.
+
+5. Trinidad and Tobago has a slightly larger population than Bolivia
+   (between 1× and less than 2× larger).
+
+6. Trinidad and Tobago has a moderately larger population than Bolivia
+   (between 2× and less than 5× larger).
+
+7. Trinidad and Tobago has a much larger population than Bolivia
+   (5× or more larger).",1
+52,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Italy** and **Guyana**, two countries shown in the chart.
+Which option best describes how many times larger the population of Italy is
+compared to that of Guyana?
+
+Answer Options:
+
+1. Italy has a much larger population than Guyana
+   (5× or more larger).
+
+2. Italy has a moderately larger population than Guyana
+   (between 2× and less than 5× larger).
+
+3. Italy has a slightly larger population than Guyana
+   (between 1× and less than 2× larger).
+
+4. Italy and Guyana have approximately equal populations.
+
+5. Guyana has a slightly larger population than Italy
+   (between 1× and less than 2× larger).
+
+6. Guyana has a moderately larger population than Italy
+   (between 2× and less than 5× larger).
+
+7. Guyana has a much larger population than Italy
+   (5× or more larger).",1
+53,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Germany** and **Vietnam**, two countries shown in the chart.
+Which option best describes how many times larger the population of Germany is
+compared to that of Vietnam?
+
+Answer Options:
+
+1. Germany has a much larger population than Vietnam
+   (5× or more larger).
+
+2. Germany has a moderately larger population than Vietnam
+   (between 2× and less than 5× larger).
+
+3. Germany has a slightly larger population than Vietnam
+   (between 1× and less than 2× larger).
+
+4. Germany and Vietnam have approximately equal populations.
+
+5. Vietnam has a slightly larger population than Germany
+   (between 1× and less than 2× larger).
+
+6. Vietnam has a moderately larger population than Germany
+   (between 2× and less than 5× larger).
+
+7. Vietnam has a much larger population than Germany
+   (5× or more larger).",5
+54,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Haiti** and **Romania**, two countries shown in the chart.
+Which option best describes how many times larger the population of Haiti is
+compared to that of Romania?
+
+Answer Options:
+
+1. Haiti has a much larger population than Romania
+   (5× or more larger).
+
+2. Haiti has a moderately larger population than Romania
+   (between 2× and less than 5× larger).
+
+3. Haiti has a slightly larger population than Romania
+   (between 1× and less than 2× larger).
+
+4. Haiti and Romania have approximately equal populations.
+
+5. Romania has a slightly larger population than Haiti
+   (between 1× and less than 2× larger).
+
+6. Romania has a moderately larger population than Haiti
+   (between 2× and less than 5× larger).
+
+7. Romania has a much larger population than Haiti
+   (5× or more larger).",5
+55,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Vanuatu** and **Mozambique**, two countries shown in the chart.
+Which option best describes how many times larger the population of Vanuatu is
+compared to that of Mozambique?
+
+Answer Options:
+
+1. Vanuatu has a much larger population than Mozambique
+   (5× or more larger).
+
+2. Vanuatu has a moderately larger population than Mozambique
+   (between 2× and less than 5× larger).
+
+3. Vanuatu has a slightly larger population than Mozambique
+   (between 1× and less than 2× larger).
+
+4. Vanuatu and Mozambique have approximately equal populations.
+
+5. Mozambique has a slightly larger population than Vanuatu
+   (between 1× and less than 2× larger).
+
+6. Mozambique has a moderately larger population than Vanuatu
+   (between 2× and less than 5× larger).
+
+7. Mozambique has a much larger population than Vanuatu
+   (5× or more larger).",7
+56,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Chad** and **UK**, two countries shown in the chart.
+Which option best describes how many times larger the population of Chad is
+compared to that of UK?
+
+Answer Options:
+
+1. Chad has a much larger population than UK
+   (5× or more larger).
+
+2. Chad has a moderately larger population than UK
+   (between 2× and less than 5× larger).
+
+3. Chad has a slightly larger population than UK
+   (between 1× and less than 2× larger).
+
+4. Chad and UK have approximately equal populations.
+
+5. UK has a slightly larger population than Chad
+   (between 1× and less than 2× larger).
+
+6. UK has a moderately larger population than Chad
+   (between 2× and less than 5× larger).
+
+7. UK has a much larger population than Chad
+   (5× or more larger).",6
+57,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Estonia** and **Palau**, two countries shown in the chart.
+Which option best describes how many times larger the population of Estonia is
+compared to that of Palau?
+
+Answer Options:
+
+1. Estonia has a much larger population than Palau
+   (5× or more larger).
+
+2. Estonia has a moderately larger population than Palau
+   (between 2× and less than 5× larger).
+
+3. Estonia has a slightly larger population than Palau
+   (between 1× and less than 2× larger).
+
+4. Estonia and Palau have approximately equal populations.
+
+5. Palau has a slightly larger population than Estonia
+   (between 1× and less than 2× larger).
+
+6. Palau has a moderately larger population than Estonia
+   (between 2× and less than 5× larger).
+
+7. Palau has a much larger population than Estonia
+   (5× or more larger).",1
+58,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Cameroon** and **Botswana**, two countries shown in the chart.
+Which option best describes how many times larger the population of Cameroon is
+compared to that of Botswana?
+
+Answer Options:
+
+1. Cameroon has a much larger population than Botswana
+   (5× or more larger).
+
+2. Cameroon has a moderately larger population than Botswana
+   (between 2× and less than 5× larger).
+
+3. Cameroon has a slightly larger population than Botswana
+   (between 1× and less than 2× larger).
+
+4. Cameroon and Botswana have approximately equal populations.
+
+5. Botswana has a slightly larger population than Cameroon
+   (between 1× and less than 2× larger).
+
+6. Botswana has a moderately larger population than Cameroon
+   (between 2× and less than 5× larger).
+
+7. Botswana has a much larger population than Cameroon
+   (5× or more larger).",1
+59,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Togo** and **Rwanda**, two countries shown in the chart.
+Which option best describes how many times larger the population of Togo is
+compared to that of Rwanda?
+
+Answer Options:
+
+1. Togo has a much larger population than Rwanda
+   (5× or more larger).
+
+2. Togo has a moderately larger population than Rwanda
+   (between 2× and less than 5× larger).
+
+3. Togo has a slightly larger population than Rwanda
+   (between 1× and less than 2× larger).
+
+4. Togo and Rwanda have approximately equal populations.
+
+5. Rwanda has a slightly larger population than Togo
+   (between 1× and less than 2× larger).
+
+6. Rwanda has a moderately larger population than Togo
+   (between 2× and less than 5× larger).
+
+7. Rwanda has a much larger population than Togo
+   (5× or more larger).",5
+60,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Uruguay** and **St. Kitts and Nevis**, two countries shown in the chart.
+Which option best describes how many times larger the population of Uruguay is
+compared to that of St. Kitts and Nevis?
+
+Answer Options:
+
+1. Uruguay has a much larger population than St. Kitts and Nevis
+   (5× or more larger).
+
+2. Uruguay has a moderately larger population than St. Kitts and Nevis
+   (between 2× and less than 5× larger).
+
+3. Uruguay has a slightly larger population than St. Kitts and Nevis
+   (between 1× and less than 2× larger).
+
+4. Uruguay and St. Kitts and Nevis have approximately equal populations.
+
+5. St. Kitts and Nevis has a slightly larger population than Uruguay
+   (between 1× and less than 2× larger).
+
+6. St. Kitts and Nevis has a moderately larger population than Uruguay
+   (between 2× and less than 5× larger).
+
+7. St. Kitts and Nevis has a much larger population than Uruguay
+   (5× or more larger).",1
+61,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Georgia** and **Saudi Arabia**, two countries shown in the chart.
+Which option best describes how many times larger the population of Georgia is
+compared to that of Saudi Arabia?
+
+Answer Options:
+
+1. Georgia has a much larger population than Saudi Arabia
+   (5× or more larger).
+
+2. Georgia has a moderately larger population than Saudi Arabia
+   (between 2× and less than 5× larger).
+
+3. Georgia has a slightly larger population than Saudi Arabia
+   (between 1× and less than 2× larger).
+
+4. Georgia and Saudi Arabia have approximately equal populations.
+
+5. Saudi Arabia has a slightly larger population than Georgia
+   (between 1× and less than 2× larger).
+
+6. Saudi Arabia has a moderately larger population than Georgia
+   (between 2× and less than 5× larger).
+
+7. Saudi Arabia has a much larger population than Georgia
+   (5× or more larger).",7
+62,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Sweden** and **Gambia**, two countries shown in the chart.
+Which option best describes how many times larger the population of Sweden is
+compared to that of Gambia?
+
+Answer Options:
+
+1. Sweden has a much larger population than Gambia
+   (5× or more larger).
+
+2. Sweden has a moderately larger population than Gambia
+   (between 2× and less than 5× larger).
+
+3. Sweden has a slightly larger population than Gambia
+   (between 1× and less than 2× larger).
+
+4. Sweden and Gambia have approximately equal populations.
+
+5. Gambia has a slightly larger population than Sweden
+   (between 1× and less than 2× larger).
+
+6. Gambia has a moderately larger population than Sweden
+   (between 2× and less than 5× larger).
+
+7. Gambia has a much larger population than Sweden
+   (5× or more larger).",2
+63,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Cameroon** and **Cote d'Ivoire**, two countries shown in the chart.
+Which option best describes how many times larger the population of Cameroon is
+compared to that of Cote d'Ivoire?
+
+Answer Options:
+
+1. Cameroon has a much larger population than Cote d'Ivoire
+   (5× or more larger).
+
+2. Cameroon has a moderately larger population than Cote d'Ivoire
+   (between 2× and less than 5× larger).
+
+3. Cameroon has a slightly larger population than Cote d'Ivoire
+   (between 1× and less than 2× larger).
+
+4. Cameroon and Cote d'Ivoire have approximately equal populations.
+
+5. Cote d'Ivoire has a slightly larger population than Cameroon
+   (between 1× and less than 2× larger).
+
+6. Cote d'Ivoire has a moderately larger population than Cameroon
+   (between 2× and less than 5× larger).
+
+7. Cote d'Ivoire has a much larger population than Cameroon
+   (5× or more larger).",5
+64,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Mongolia** and **Micronesia, Fed. Sts.**, two countries shown in the chart.
+Which option best describes how many times larger the population of Mongolia is
+compared to that of Micronesia, Fed. Sts.?
+
+Answer Options:
+
+1. Mongolia has a much larger population than Micronesia, Fed. Sts.
+   (5× or more larger).
+
+2. Mongolia has a moderately larger population than Micronesia, Fed. Sts.
+   (between 2× and less than 5× larger).
+
+3. Mongolia has a slightly larger population than Micronesia, Fed. Sts.
+   (between 1× and less than 2× larger).
+
+4. Mongolia and Micronesia, Fed. Sts. have approximately equal populations.
+
+5. Micronesia, Fed. Sts. has a slightly larger population than Mongolia
+   (between 1× and less than 2× larger).
+
+6. Micronesia, Fed. Sts. has a moderately larger population than Mongolia
+   (between 2× and less than 5× larger).
+
+7. Micronesia, Fed. Sts. has a much larger population than Mongolia
+   (5× or more larger).",1
+65,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Dominican Republic** and **Burundi**, two countries shown in the chart.
+Which option best describes how many times larger the population of Dominican Republic is
+compared to that of Burundi?
+
+Answer Options:
+
+1. Dominican Republic has a much larger population than Burundi
+   (5× or more larger).
+
+2. Dominican Republic has a moderately larger population than Burundi
+   (between 2× and less than 5× larger).
+
+3. Dominican Republic has a slightly larger population than Burundi
+   (between 1× and less than 2× larger).
+
+4. Dominican Republic and Burundi have approximately equal populations.
+
+5. Burundi has a slightly larger population than Dominican Republic
+   (between 1× and less than 2× larger).
+
+6. Burundi has a moderately larger population than Dominican Republic
+   (between 2× and less than 5× larger).
+
+7. Burundi has a much larger population than Dominican Republic
+   (5× or more larger).",5
+66,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Namibia** and **Nicaragua**, two countries shown in the chart.
+Which option best describes how many times larger the population of Namibia is
+compared to that of Nicaragua?
+
+Answer Options:
+
+1. Namibia has a much larger population than Nicaragua
+   (5× or more larger).
+
+2. Namibia has a moderately larger population than Nicaragua
+   (between 2× and less than 5× larger).
+
+3. Namibia has a slightly larger population than Nicaragua
+   (between 1× and less than 2× larger).
+
+4. Namibia and Nicaragua have approximately equal populations.
+
+5. Nicaragua has a slightly larger population than Namibia
+   (between 1× and less than 2× larger).
+
+6. Nicaragua has a moderately larger population than Namibia
+   (between 2× and less than 5× larger).
+
+7. Nicaragua has a much larger population than Namibia
+   (5× or more larger).",6
+67,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Barbados** and **Spain**, two countries shown in the chart.
+Which option best describes how many times larger the population of Barbados is
+compared to that of Spain?
+
+Answer Options:
+
+1. Barbados has a much larger population than Spain
+   (5× or more larger).
+
+2. Barbados has a moderately larger population than Spain
+   (between 2× and less than 5× larger).
+
+3. Barbados has a slightly larger population than Spain
+   (between 1× and less than 2× larger).
+
+4. Barbados and Spain have approximately equal populations.
+
+5. Spain has a slightly larger population than Barbados
+   (between 1× and less than 2× larger).
+
+6. Spain has a moderately larger population than Barbados
+   (between 2× and less than 5× larger).
+
+7. Spain has a much larger population than Barbados
+   (5× or more larger).",7
+68,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Honduras** and **Armenia**, two countries shown in the chart.
+Which option best describes how many times larger the population of Honduras is
+compared to that of Armenia?
+
+Answer Options:
+
+1. Honduras has a much larger population than Armenia
+   (5× or more larger).
+
+2. Honduras has a moderately larger population than Armenia
+   (between 2× and less than 5× larger).
+
+3. Honduras has a slightly larger population than Armenia
+   (between 1× and less than 2× larger).
+
+4. Honduras and Armenia have approximately equal populations.
+
+5. Armenia has a slightly larger population than Honduras
+   (between 1× and less than 2× larger).
+
+6. Armenia has a moderately larger population than Honduras
+   (between 2× and less than 5× larger).
+
+7. Armenia has a much larger population than Honduras
+   (5× or more larger).",2
+69,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Jordan** and **Uganda**, two countries shown in the chart.
+Which option best describes how many times larger the population of Jordan is
+compared to that of Uganda?
+
+Answer Options:
+
+1. Jordan has a much larger population than Uganda
+   (5× or more larger).
+
+2. Jordan has a moderately larger population than Uganda
+   (between 2× and less than 5× larger).
+
+3. Jordan has a slightly larger population than Uganda
+   (between 1× and less than 2× larger).
+
+4. Jordan and Uganda have approximately equal populations.
+
+5. Uganda has a slightly larger population than Jordan
+   (between 1× and less than 2× larger).
+
+6. Uganda has a moderately larger population than Jordan
+   (between 2× and less than 5× larger).
+
+7. Uganda has a much larger population than Jordan
+   (5× or more larger).",6
+70,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Senegal** and **Guyana**, two countries shown in the chart.
+Which option best describes how many times larger the population of Senegal is
+compared to that of Guyana?
+
+Answer Options:
+
+1. Senegal has a much larger population than Guyana
+   (5× or more larger).
+
+2. Senegal has a moderately larger population than Guyana
+   (between 2× and less than 5× larger).
+
+3. Senegal has a slightly larger population than Guyana
+   (between 1× and less than 2× larger).
+
+4. Senegal and Guyana have approximately equal populations.
+
+5. Guyana has a slightly larger population than Senegal
+   (between 1× and less than 2× larger).
+
+6. Guyana has a moderately larger population than Senegal
+   (between 2× and less than 5× larger).
+
+7. Guyana has a much larger population than Senegal
+   (5× or more larger).",1
+71,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Kenya** and **San Marino**, two countries shown in the chart.
+Which option best describes how many times larger the population of Kenya is
+compared to that of San Marino?
+
+Answer Options:
+
+1. Kenya has a much larger population than San Marino
+   (5× or more larger).
+
+2. Kenya has a moderately larger population than San Marino
+   (between 2× and less than 5× larger).
+
+3. Kenya has a slightly larger population than San Marino
+   (between 1× and less than 2× larger).
+
+4. Kenya and San Marino have approximately equal populations.
+
+5. San Marino has a slightly larger population than Kenya
+   (between 1× and less than 2× larger).
+
+6. San Marino has a moderately larger population than Kenya
+   (between 2× and less than 5× larger).
+
+7. San Marino has a much larger population than Kenya
+   (5× or more larger).",1
+72,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **St. Vincent and the Grenadines** and **Bhutan**, two countries shown in the chart.
+Which option best describes how many times larger the population of St. Vincent and the Grenadines is
+compared to that of Bhutan?
+
+Answer Options:
+
+1. St. Vincent and the Grenadines has a much larger population than Bhutan
+   (5× or more larger).
+
+2. St. Vincent and the Grenadines has a moderately larger population than Bhutan
+   (between 2× and less than 5× larger).
+
+3. St. Vincent and the Grenadines has a slightly larger population than Bhutan
+   (between 1× and less than 2× larger).
+
+4. St. Vincent and the Grenadines and Bhutan have approximately equal populations.
+
+5. Bhutan has a slightly larger population than St. Vincent and the Grenadines
+   (between 1× and less than 2× larger).
+
+6. Bhutan has a moderately larger population than St. Vincent and the Grenadines
+   (between 2× and less than 5× larger).
+
+7. Bhutan has a much larger population than St. Vincent and the Grenadines
+   (5× or more larger).",7
+73,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Italy** and **Djibouti**, two countries shown in the chart.
+Which option best describes how many times larger the population of Italy is
+compared to that of Djibouti?
+
+Answer Options:
+
+1. Italy has a much larger population than Djibouti
+   (5× or more larger).
+
+2. Italy has a moderately larger population than Djibouti
+   (between 2× and less than 5× larger).
+
+3. Italy has a slightly larger population than Djibouti
+   (between 1× and less than 2× larger).
+
+4. Italy and Djibouti have approximately equal populations.
+
+5. Djibouti has a slightly larger population than Italy
+   (between 1× and less than 2× larger).
+
+6. Djibouti has a moderately larger population than Italy
+   (between 2× and less than 5× larger).
+
+7. Djibouti has a much larger population than Italy
+   (5× or more larger).",1
+74,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Serbia** and **Luxembourg**, two countries shown in the chart.
+Which option best describes how many times larger the population of Serbia is
+compared to that of Luxembourg?
+
+Answer Options:
+
+1. Serbia has a much larger population than Luxembourg
+   (5× or more larger).
+
+2. Serbia has a moderately larger population than Luxembourg
+   (between 2× and less than 5× larger).
+
+3. Serbia has a slightly larger population than Luxembourg
+   (between 1× and less than 2× larger).
+
+4. Serbia and Luxembourg have approximately equal populations.
+
+5. Luxembourg has a slightly larger population than Serbia
+   (between 1× and less than 2× larger).
+
+6. Luxembourg has a moderately larger population than Serbia
+   (between 2× and less than 5× larger).
+
+7. Luxembourg has a much larger population than Serbia
+   (5× or more larger).",1
+75,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Tajikistan** and **San Marino**, two countries shown in the chart.
+Which option best describes how many times larger the population of Tajikistan is
+compared to that of San Marino?
+
+Answer Options:
+
+1. Tajikistan has a much larger population than San Marino
+   (5× or more larger).
+
+2. Tajikistan has a moderately larger population than San Marino
+   (between 2× and less than 5× larger).
+
+3. Tajikistan has a slightly larger population than San Marino
+   (between 1× and less than 2× larger).
+
+4. Tajikistan and San Marino have approximately equal populations.
+
+5. San Marino has a slightly larger population than Tajikistan
+   (between 1× and less than 2× larger).
+
+6. San Marino has a moderately larger population than Tajikistan
+   (between 2× and less than 5× larger).
+
+7. San Marino has a much larger population than Tajikistan
+   (5× or more larger).",1
+76,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **USA** and **Ireland**, two countries shown in the chart.
+Which option best describes how many times larger the population of USA is
+compared to that of Ireland?
+
+Answer Options:
+
+1. USA has a much larger population than Ireland
+   (5× or more larger).
+
+2. USA has a moderately larger population than Ireland
+   (between 2× and less than 5× larger).
+
+3. USA has a slightly larger population than Ireland
+   (between 1× and less than 2× larger).
+
+4. USA and Ireland have approximately equal populations.
+
+5. Ireland has a slightly larger population than USA
+   (between 1× and less than 2× larger).
+
+6. Ireland has a moderately larger population than USA
+   (between 2× and less than 5× larger).
+
+7. Ireland has a much larger population than USA
+   (5× or more larger).",1
+77,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Canada** and **St. Lucia**, two countries shown in the chart.
+Which option best describes how many times larger the population of Canada is
+compared to that of St. Lucia?
+
+Answer Options:
+
+1. Canada has a much larger population than St. Lucia
+   (5× or more larger).
+
+2. Canada has a moderately larger population than St. Lucia
+   (between 2× and less than 5× larger).
+
+3. Canada has a slightly larger population than St. Lucia
+   (between 1× and less than 2× larger).
+
+4. Canada and St. Lucia have approximately equal populations.
+
+5. St. Lucia has a slightly larger population than Canada
+   (between 1× and less than 2× larger).
+
+6. St. Lucia has a moderately larger population than Canada
+   (between 2× and less than 5× larger).
+
+7. St. Lucia has a much larger population than Canada
+   (5× or more larger).",1
+78,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Dominica** and **Guinea-Bissau**, two countries shown in the chart.
+Which option best describes how many times larger the population of Dominica is
+compared to that of Guinea-Bissau?
+
+Answer Options:
+
+1. Dominica has a much larger population than Guinea-Bissau
+   (5× or more larger).
+
+2. Dominica has a moderately larger population than Guinea-Bissau
+   (between 2× and less than 5× larger).
+
+3. Dominica has a slightly larger population than Guinea-Bissau
+   (between 1× and less than 2× larger).
+
+4. Dominica and Guinea-Bissau have approximately equal populations.
+
+5. Guinea-Bissau has a slightly larger population than Dominica
+   (between 1× and less than 2× larger).
+
+6. Guinea-Bissau has a moderately larger population than Dominica
+   (between 2× and less than 5× larger).
+
+7. Guinea-Bissau has a much larger population than Dominica
+   (5× or more larger).",7
+79,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Albania** and **Bosnia and Herzegovina**, two countries shown in the chart.
+Which option best describes how many times larger the population of Albania is
+compared to that of Bosnia and Herzegovina?
+
+Answer Options:
+
+1. Albania has a much larger population than Bosnia and Herzegovina
+   (5× or more larger).
+
+2. Albania has a moderately larger population than Bosnia and Herzegovina
+   (between 2× and less than 5× larger).
+
+3. Albania has a slightly larger population than Bosnia and Herzegovina
+   (between 1× and less than 2× larger).
+
+4. Albania and Bosnia and Herzegovina have approximately equal populations.
+
+5. Bosnia and Herzegovina has a slightly larger population than Albania
+   (between 1× and less than 2× larger).
+
+6. Bosnia and Herzegovina has a moderately larger population than Albania
+   (between 2× and less than 5× larger).
+
+7. Bosnia and Herzegovina has a much larger population than Albania
+   (5× or more larger).",5
+80,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Azerbaijan** and **Ghana**, two countries shown in the chart.
+Which option best describes how many times larger the population of Azerbaijan is
+compared to that of Ghana?
+
+Answer Options:
+
+1. Azerbaijan has a much larger population than Ghana
+   (5× or more larger).
+
+2. Azerbaijan has a moderately larger population than Ghana
+   (between 2× and less than 5× larger).
+
+3. Azerbaijan has a slightly larger population than Ghana
+   (between 1× and less than 2× larger).
+
+4. Azerbaijan and Ghana have approximately equal populations.
+
+5. Ghana has a slightly larger population than Azerbaijan
+   (between 1× and less than 2× larger).
+
+6. Ghana has a moderately larger population than Azerbaijan
+   (between 2× and less than 5× larger).
+
+7. Ghana has a much larger population than Azerbaijan
+   (5× or more larger).",6
+81,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Nicaragua** and **Slovak Republic**, two countries shown in the chart.
+Which option best describes how many times larger the population of Nicaragua is
+compared to that of Slovak Republic?
+
+Answer Options:
+
+1. Nicaragua has a much larger population than Slovak Republic
+   (5× or more larger).
+
+2. Nicaragua has a moderately larger population than Slovak Republic
+   (between 2× and less than 5× larger).
+
+3. Nicaragua has a slightly larger population than Slovak Republic
+   (between 1× and less than 2× larger).
+
+4. Nicaragua and Slovak Republic have approximately equal populations.
+
+5. Slovak Republic has a slightly larger population than Nicaragua
+   (between 1× and less than 2× larger).
+
+6. Slovak Republic has a moderately larger population than Nicaragua
+   (between 2× and less than 5× larger).
+
+7. Slovak Republic has a much larger population than Nicaragua
+   (5× or more larger).",3
+82,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Ghana** and **Central African Republic**, two countries shown in the chart.
+Which option best describes how many times larger the population of Ghana is
+compared to that of Central African Republic?
+
+Answer Options:
+
+1. Ghana has a much larger population than Central African Republic
+   (5× or more larger).
+
+2. Ghana has a moderately larger population than Central African Republic
+   (between 2× and less than 5× larger).
+
+3. Ghana has a slightly larger population than Central African Republic
+   (between 1× and less than 2× larger).
+
+4. Ghana and Central African Republic have approximately equal populations.
+
+5. Central African Republic has a slightly larger population than Ghana
+   (between 1× and less than 2× larger).
+
+6. Central African Republic has a moderately larger population than Ghana
+   (between 2× and less than 5× larger).
+
+7. Central African Republic has a much larger population than Ghana
+   (5× or more larger).",1
+83,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Egypt** and **South Sudan**, two countries shown in the chart.
+Which option best describes how many times larger the population of Egypt is
+compared to that of South Sudan?
+
+Answer Options:
+
+1. Egypt has a much larger population than South Sudan
+   (5× or more larger).
+
+2. Egypt has a moderately larger population than South Sudan
+   (between 2× and less than 5× larger).
+
+3. Egypt has a slightly larger population than South Sudan
+   (between 1× and less than 2× larger).
+
+4. Egypt and South Sudan have approximately equal populations.
+
+5. South Sudan has a slightly larger population than Egypt
+   (between 1× and less than 2× larger).
+
+6. South Sudan has a moderately larger population than Egypt
+   (between 2× and less than 5× larger).
+
+7. South Sudan has a much larger population than Egypt
+   (5× or more larger).",1
+84,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Cyprus** and **Hungary**, two countries shown in the chart.
+Which option best describes how many times larger the population of Cyprus is
+compared to that of Hungary?
+
+Answer Options:
+
+1. Cyprus has a much larger population than Hungary
+   (5× or more larger).
+
+2. Cyprus has a moderately larger population than Hungary
+   (between 2× and less than 5× larger).
+
+3. Cyprus has a slightly larger population than Hungary
+   (between 1× and less than 2× larger).
+
+4. Cyprus and Hungary have approximately equal populations.
+
+5. Hungary has a slightly larger population than Cyprus
+   (between 1× and less than 2× larger).
+
+6. Hungary has a moderately larger population than Cyprus
+   (between 2× and less than 5× larger).
+
+7. Hungary has a much larger population than Cyprus
+   (5× or more larger).",7
+85,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Antigua and Barbuda** and **Belize**, two countries shown in the chart.
+Which option best describes how many times larger the population of Antigua and Barbuda is
+compared to that of Belize?
+
+Answer Options:
+
+1. Antigua and Barbuda has a much larger population than Belize
+   (5× or more larger).
+
+2. Antigua and Barbuda has a moderately larger population than Belize
+   (between 2× and less than 5× larger).
+
+3. Antigua and Barbuda has a slightly larger population than Belize
+   (between 1× and less than 2× larger).
+
+4. Antigua and Barbuda and Belize have approximately equal populations.
+
+5. Belize has a slightly larger population than Antigua and Barbuda
+   (between 1× and less than 2× larger).
+
+6. Belize has a moderately larger population than Antigua and Barbuda
+   (between 2× and less than 5× larger).
+
+7. Belize has a much larger population than Antigua and Barbuda
+   (5× or more larger).",6
+86,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Sierra Leone** and **Benin**, two countries shown in the chart.
+Which option best describes how many times larger the population of Sierra Leone is
+compared to that of Benin?
+
+Answer Options:
+
+1. Sierra Leone has a much larger population than Benin
+   (5× or more larger).
+
+2. Sierra Leone has a moderately larger population than Benin
+   (between 2× and less than 5× larger).
+
+3. Sierra Leone has a slightly larger population than Benin
+   (between 1× and less than 2× larger).
+
+4. Sierra Leone and Benin have approximately equal populations.
+
+5. Benin has a slightly larger population than Sierra Leone
+   (between 1× and less than 2× larger).
+
+6. Benin has a moderately larger population than Sierra Leone
+   (between 2× and less than 5× larger).
+
+7. Benin has a much larger population than Sierra Leone
+   (5× or more larger).",5
+87,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Greece** and **Malawi**, two countries shown in the chart.
+Which option best describes how many times larger the population of Greece is
+compared to that of Malawi?
+
+Answer Options:
+
+1. Greece has a much larger population than Malawi
+   (5× or more larger).
+
+2. Greece has a moderately larger population than Malawi
+   (between 2× and less than 5× larger).
+
+3. Greece has a slightly larger population than Malawi
+   (between 1× and less than 2× larger).
+
+4. Greece and Malawi have approximately equal populations.
+
+5. Malawi has a slightly larger population than Greece
+   (between 1× and less than 2× larger).
+
+6. Malawi has a moderately larger population than Greece
+   (between 2× and less than 5× larger).
+
+7. Malawi has a much larger population than Greece
+   (5× or more larger).",6
+88,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Paraguay** and **Myanmar**, two countries shown in the chart.
+Which option best describes how many times larger the population of Paraguay is
+compared to that of Myanmar?
+
+Answer Options:
+
+1. Paraguay has a much larger population than Myanmar
+   (5× or more larger).
+
+2. Paraguay has a moderately larger population than Myanmar
+   (between 2× and less than 5× larger).
+
+3. Paraguay has a slightly larger population than Myanmar
+   (between 1× and less than 2× larger).
+
+4. Paraguay and Myanmar have approximately equal populations.
+
+5. Myanmar has a slightly larger population than Paraguay
+   (between 1× and less than 2× larger).
+
+6. Myanmar has a moderately larger population than Paraguay
+   (between 2× and less than 5× larger).
+
+7. Myanmar has a much larger population than Paraguay
+   (5× or more larger).",7
+89,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Tonga** and **Moldova**, two countries shown in the chart.
+Which option best describes how many times larger the population of Tonga is
+compared to that of Moldova?
+
+Answer Options:
+
+1. Tonga has a much larger population than Moldova
+   (5× or more larger).
+
+2. Tonga has a moderately larger population than Moldova
+   (between 2× and less than 5× larger).
+
+3. Tonga has a slightly larger population than Moldova
+   (between 1× and less than 2× larger).
+
+4. Tonga and Moldova have approximately equal populations.
+
+5. Moldova has a slightly larger population than Tonga
+   (between 1× and less than 2× larger).
+
+6. Moldova has a moderately larger population than Tonga
+   (between 2× and less than 5× larger).
+
+7. Moldova has a much larger population than Tonga
+   (5× or more larger).",7
+90,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Jamaica** and **Algeria**, two countries shown in the chart.
+Which option best describes how many times larger the population of Jamaica is
+compared to that of Algeria?
+
+Answer Options:
+
+1. Jamaica has a much larger population than Algeria
+   (5× or more larger).
+
+2. Jamaica has a moderately larger population than Algeria
+   (between 2× and less than 5× larger).
+
+3. Jamaica has a slightly larger population than Algeria
+   (between 1× and less than 2× larger).
+
+4. Jamaica and Algeria have approximately equal populations.
+
+5. Algeria has a slightly larger population than Jamaica
+   (between 1× and less than 2× larger).
+
+6. Algeria has a moderately larger population than Jamaica
+   (between 2× and less than 5× larger).
+
+7. Algeria has a much larger population than Jamaica
+   (5× or more larger).",7
+91,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Guatemala** and **El Salvador**, two countries shown in the chart.
+Which option best describes how many times larger the population of Guatemala is
+compared to that of El Salvador?
+
+Answer Options:
+
+1. Guatemala has a much larger population than El Salvador
+   (5× or more larger).
+
+2. Guatemala has a moderately larger population than El Salvador
+   (between 2× and less than 5× larger).
+
+3. Guatemala has a slightly larger population than El Salvador
+   (between 1× and less than 2× larger).
+
+4. Guatemala and El Salvador have approximately equal populations.
+
+5. El Salvador has a slightly larger population than Guatemala
+   (between 1× and less than 2× larger).
+
+6. El Salvador has a moderately larger population than Guatemala
+   (between 2× and less than 5× larger).
+
+7. El Salvador has a much larger population than Guatemala
+   (5× or more larger).",2
+92,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Dominican Republic** and **Sweden**, two countries shown in the chart.
+Which option best describes how many times larger the population of Dominican Republic is
+compared to that of Sweden?
+
+Answer Options:
+
+1. Dominican Republic has a much larger population than Sweden
+   (5× or more larger).
+
+2. Dominican Republic has a moderately larger population than Sweden
+   (between 2× and less than 5× larger).
+
+3. Dominican Republic has a slightly larger population than Sweden
+   (between 1× and less than 2× larger).
+
+4. Dominican Republic and Sweden have approximately equal populations.
+
+5. Sweden has a slightly larger population than Dominican Republic
+   (between 1× and less than 2× larger).
+
+6. Sweden has a moderately larger population than Dominican Republic
+   (between 2× and less than 5× larger).
+
+7. Sweden has a much larger population than Dominican Republic
+   (5× or more larger).",3
+93,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Latvia** and **Azerbaijan**, two countries shown in the chart.
+Which option best describes how many times larger the population of Latvia is
+compared to that of Azerbaijan?
+
+Answer Options:
+
+1. Latvia has a much larger population than Azerbaijan
+   (5× or more larger).
+
+2. Latvia has a moderately larger population than Azerbaijan
+   (between 2× and less than 5× larger).
+
+3. Latvia has a slightly larger population than Azerbaijan
+   (between 1× and less than 2× larger).
+
+4. Latvia and Azerbaijan have approximately equal populations.
+
+5. Azerbaijan has a slightly larger population than Latvia
+   (between 1× and less than 2× larger).
+
+6. Azerbaijan has a moderately larger population than Latvia
+   (between 2× and less than 5× larger).
+
+7. Azerbaijan has a much larger population than Latvia
+   (5× or more larger).",7
+94,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Congo, Rep.** and **Cote d'Ivoire**, two countries shown in the chart.
+Which option best describes how many times larger the population of Congo, Rep. is
+compared to that of Cote d'Ivoire?
+
+Answer Options:
+
+1. Congo, Rep. has a much larger population than Cote d'Ivoire
+   (5× or more larger).
+
+2. Congo, Rep. has a moderately larger population than Cote d'Ivoire
+   (between 2× and less than 5× larger).
+
+3. Congo, Rep. has a slightly larger population than Cote d'Ivoire
+   (between 1× and less than 2× larger).
+
+4. Congo, Rep. and Cote d'Ivoire have approximately equal populations.
+
+5. Cote d'Ivoire has a slightly larger population than Congo, Rep.
+   (between 1× and less than 2× larger).
+
+6. Cote d'Ivoire has a moderately larger population than Congo, Rep.
+   (between 2× and less than 5× larger).
+
+7. Cote d'Ivoire has a much larger population than Congo, Rep.
+   (5× or more larger).",7
+95,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Colombia** and **Liberia**, two countries shown in the chart.
+Which option best describes how many times larger the population of Colombia is
+compared to that of Liberia?
+
+Answer Options:
+
+1. Colombia has a much larger population than Liberia
+   (5× or more larger).
+
+2. Colombia has a moderately larger population than Liberia
+   (between 2× and less than 5× larger).
+
+3. Colombia has a slightly larger population than Liberia
+   (between 1× and less than 2× larger).
+
+4. Colombia and Liberia have approximately equal populations.
+
+5. Liberia has a slightly larger population than Colombia
+   (between 1× and less than 2× larger).
+
+6. Liberia has a moderately larger population than Colombia
+   (between 2× and less than 5× larger).
+
+7. Liberia has a much larger population than Colombia
+   (5× or more larger).",1
+96,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Norway** and **Palestine**, two countries shown in the chart.
+Which option best describes how many times larger the population of Norway is
+compared to that of Palestine?
+
+Answer Options:
+
+1. Norway has a much larger population than Palestine
+   (5× or more larger).
+
+2. Norway has a moderately larger population than Palestine
+   (between 2× and less than 5× larger).
+
+3. Norway has a slightly larger population than Palestine
+   (between 1× and less than 2× larger).
+
+4. Norway and Palestine have approximately equal populations.
+
+5. Palestine has a slightly larger population than Norway
+   (between 1× and less than 2× larger).
+
+6. Palestine has a moderately larger population than Norway
+   (between 2× and less than 5× larger).
+
+7. Palestine has a much larger population than Norway
+   (5× or more larger).",4
+97,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Haiti** and **Japan**, two countries shown in the chart.
+Which option best describes how many times larger the population of Haiti is
+compared to that of Japan?
+
+Answer Options:
+
+1. Haiti has a much larger population than Japan
+   (5× or more larger).
+
+2. Haiti has a moderately larger population than Japan
+   (between 2× and less than 5× larger).
+
+3. Haiti has a slightly larger population than Japan
+   (between 1× and less than 2× larger).
+
+4. Haiti and Japan have approximately equal populations.
+
+5. Japan has a slightly larger population than Haiti
+   (between 1× and less than 2× larger).
+
+6. Japan has a moderately larger population than Haiti
+   (between 2× and less than 5× larger).
+
+7. Japan has a much larger population than Haiti
+   (5× or more larger).",7
+98,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Kazakhstan** and **Trinidad and Tobago**, two countries shown in the chart.
+Which option best describes how many times larger the population of Kazakhstan is
+compared to that of Trinidad and Tobago?
+
+Answer Options:
+
+1. Kazakhstan has a much larger population than Trinidad and Tobago
+   (5× or more larger).
+
+2. Kazakhstan has a moderately larger population than Trinidad and Tobago
+   (between 2× and less than 5× larger).
+
+3. Kazakhstan has a slightly larger population than Trinidad and Tobago
+   (between 1× and less than 2× larger).
+
+4. Kazakhstan and Trinidad and Tobago have approximately equal populations.
+
+5. Trinidad and Tobago has a slightly larger population than Kazakhstan
+   (between 1× and less than 2× larger).
+
+6. Trinidad and Tobago has a moderately larger population than Kazakhstan
+   (between 2× and less than 5× larger).
+
+7. Trinidad and Tobago has a much larger population than Kazakhstan
+   (5× or more larger).",1
+99,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Russia** and **Finland**, two countries shown in the chart.
+Which option best describes how many times larger the population of Russia is
+compared to that of Finland?
+
+Answer Options:
+
+1. Russia has a much larger population than Finland
+   (5× or more larger).
+
+2. Russia has a moderately larger population than Finland
+   (between 2× and less than 5× larger).
+
+3. Russia has a slightly larger population than Finland
+   (between 1× and less than 2× larger).
+
+4. Russia and Finland have approximately equal populations.
+
+5. Finland has a slightly larger population than Russia
+   (between 1× and less than 2× larger).
+
+6. Finland has a moderately larger population than Russia
+   (between 2× and less than 5× larger).
+
+7. Finland has a much larger population than Russia
+   (5× or more larger).",1
+100,"Analyze the given chart and determine the correct answer to the multiple-choice question.
+Select the option number that best aligns with the quantities represented for the two countries.
+
+Additionally, provide a concise explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+The output should strictly follow the given format:
+Option {1–7}: {explanation}
+
+Question:
+Consider **Vanuatu** and **Sri Lanka**, two countries shown in the chart.
+Which option best describes how many times larger the population of Vanuatu is
+compared to that of Sri Lanka?
+
+Answer Options:
+
+1. Vanuatu has a much larger population than Sri Lanka
+   (5× or more larger).
+
+2. Vanuatu has a moderately larger population than Sri Lanka
+   (between 2× and less than 5× larger).
+
+3. Vanuatu has a slightly larger population than Sri Lanka
+   (between 1× and less than 2× larger).
+
+4. Vanuatu and Sri Lanka have approximately equal populations.
+
+5. Sri Lanka has a slightly larger population than Vanuatu
+   (between 1× and less than 2× larger).
+
+6. Sri Lanka has a moderately larger population than Vanuatu
+   (between 2× and less than 5× larger).
+
+7. Sri Lanka has a much larger population than Vanuatu
+   (5× or more larger).",7

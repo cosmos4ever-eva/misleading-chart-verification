@@ -1,0 +1,132 @@
+{
+  "key": "72fd0503c1069d1589bd0b0ebf59cbba7ee7d5be8777ba2b7e8afdf1c178ed61",
+  "data": {
+    "axes": "horizontal linear scale, ticks 10000000 to 100000000, units visitors",
+    "suspects": [],
+    "evidence": "bar lengths align with printed values and bottom axis ticks",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        89253845,
+        50,
+        135,
+        895,
+        null
+      ],
+      [
+        82747384,
+        50,
+        135,
+        830,
+        null
+      ],
+      [
+        79442152,
+        50,
+        135,
+        797,
+        null
+      ],
+      [
+        62771383,
+        50,
+        135,
+        630,
+        null
+      ],
+      [
+        61871998,
+        50,
+        135,
+        621,
+        null
+      ],
+      [
+        45320610,
+        50,
+        135,
+        455,
+        null
+      ],
+      [
+        41277229,
+        50,
+        135,
+        414,
+        null
+      ],
+      [
+        38818153,
+        50,
+        135,
+        390,
+        null
+      ],
+      [
+        37477229,
+        50,
+        135,
+        376,
+        null
+      ],
+      [
+        36376001,
+        50,
+        135,
+        365,
+        null
+      ],
+      [
+        31053845,
+        50,
+        135,
+        312,
+        null
+      ],
+      [
+        30723999,
+        50,
+        135,
+        309,
+        null
+      ],
+      [
+        29930460,
+        50,
+        135,
+        301,
+        null
+      ],
+      [
+        29218153,
+        50,
+        135,
+        294,
+        null
+      ],
+      [
+        25805846,
+        50,
+        135,
+        260,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1030,
+    "completion_tokens": 233,
+    "total_tokens": 1263,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 902
+  },
+  "created": 1797754365
+}

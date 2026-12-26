@@ -1,0 +1,41 @@
+{
+  "key": "e1b80911cccc1230ca0912216e31523ce23cd69b0fae9085cd55bcdaab5628fe",
+  "data": {
+    "axes": "No numeric axis ticks or units shown; two labeled vertical bars in millions",
+    "suspects": [],
+    "evidence": "Printed labels 108.6M and 101.7M sit on the two yellow bars",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        108.6,
+        300,
+        650,
+        240,
+        null
+      ],
+      [
+        101.7,
+        650,
+        650,
+        570,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 96,
+    "total_tokens": 570,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 346
+  },
+  "created": 1797754387
+}

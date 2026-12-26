@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Chart shows cases rising overall from about 1000 in 2012 to over 2800 in 2023, with a peak near 3200 in 2022, supporting increasing-activity follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 51,
+    "total_tokens": 990,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 939
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"Chart title states increasing respiratory infection cases from 2012 to 2023, with cases rising from about 1000 to over 2800, indicating increasing activity.\"}",
+  "elapsed": 1.79,
+  "attempt": 1
+}

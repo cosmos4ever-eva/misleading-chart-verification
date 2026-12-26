@@ -1,0 +1,220 @@
+{
+  "C": {
+    "metrics": [
+      71.9,
+      70.1,
+      98.8,
+      58.9,
+      40.96,
+      50.6
+    ],
+    "FP": 35,
+    "FN": 1,
+    "labels": {
+      "inappropriate item order": [
+        1,
+        20,
+        1
+      ],
+      "inappropriate use of line chart": [
+        1,
+        24,
+        1
+      ]
+    },
+    "fixed": [],
+    "harmed": [],
+    "p": 1
+  },
+  "line_only": {
+    "metrics": [
+      78.1,
+      75.7,
+      97.6,
+      71.4,
+      43.37,
+      53.01
+    ],
+    "FP": 26,
+    "FN": 2,
+    "labels": {
+      "inappropriate item order": [
+        1,
+        20,
+        1
+      ],
+      "inappropriate use of line chart": [
+        1,
+        7,
+        1
+      ]
+    },
+    "fixed": [
+      "09fde12725fc",
+      "1905344a2a45",
+      "1af9d874f8f3",
+      "9161169c2e79",
+      "9ba80eb4834c",
+      "9e61268f234d",
+      "a60228609e0f",
+      "ad8a62f47ed1",
+      "d98a83aec36c"
+    ],
+    "harmed": [
+      "3b69f7d5d593"
+    ],
+    "p": 0.021484375
+  },
+  "order_only": {
+    "metrics": [
+      76.6,
+      74.8,
+      96.4,
+      69.4,
+      39.76,
+      50.6
+    ],
+    "FP": 27,
+    "FN": 3,
+    "labels": {
+      "inappropriate item order": [
+        0,
+        5,
+        2
+      ],
+      "inappropriate use of line chart": [
+        1,
+        24,
+        1
+      ]
+    },
+    "fixed": [
+      "12410624334e",
+      "15a329a9f2fe",
+      "a0f4dba555a6",
+      "b60e10e44827",
+      "c411c8cf12bd",
+      "ed2505134433",
+      "edd32780b06b",
+      "f9bb854a17a1"
+    ],
+    "harmed": [
+      "6dd2aa3b23b8",
+      "d4558f1cb290"
+    ],
+    "p": 0.109375
+  },
+  "verify": {
+    "metrics": [
+      82.0,
+      81.2,
+      94.0,
+      78.6,
+      43.37,
+      54.22
+    ],
+    "FP": 18,
+    "FN": 5,
+    "labels": {
+      "inappropriate item order": [
+        0,
+        5,
+        2
+      ],
+      "inappropriate use of line chart": [
+        1,
+        7,
+        1
+      ]
+    },
+    "fixed": [
+      "09fde12725fc",
+      "12410624334e",
+      "15a329a9f2fe",
+      "1905344a2a45",
+      "1af9d874f8f3",
+      "9161169c2e79",
+      "9ba80eb4834c",
+      "9e61268f234d",
+      "a0f4dba555a6",
+      "a60228609e0f",
+      "ad8a62f47ed1",
+      "b60e10e44827",
+      "c411c8cf12bd",
+      "d98a83aec36c",
+      "ed2505134433",
+      "edd32780b06b",
+      "f9bb854a17a1"
+    ],
+    "harmed": [
+      "17b9cde196fc",
+      "3b69f7d5d593",
+      "6dd2aa3b23b8",
+      "d4558f1cb290"
+    ],
+    "p": 0.007197380065917969
+  },
+  "drop_both": {
+    "metrics": [
+      85.9,
+      86.5,
+      92.8,
+      84.1,
+      44.58,
+      56.63
+    ],
+    "FP": 12,
+    "FN": 6,
+    "labels": {
+      "inappropriate item order": [
+        0,
+        0,
+        2
+      ],
+      "inappropriate use of line chart": [
+        0,
+        0,
+        2
+      ]
+    },
+    "fixed": [
+      "09fde12725fc",
+      "12410624334e",
+      "15a329a9f2fe",
+      "1905344a2a45",
+      "1af9d874f8f3",
+      "1be5555d2776",
+      "3e68409b05d7",
+      "480e84148c40",
+      "6eadcb8ce190",
+      "87cc295aebe8",
+      "9161169c2e79",
+      "9ba80eb4834c",
+      "9e61268f234d",
+      "a0f4dba555a6",
+      "a60228609e0f",
+      "ad8a62f47ed1",
+      "b60e10e44827",
+      "c3c9a00a92e4",
+      "c411c8cf12bd",
+      "d98a83aec36c",
+      "ed2505134433",
+      "edd32780b06b",
+      "f9bb854a17a1"
+    ],
+    "harmed": [
+      "17b9cde196fc",
+      "3b69f7d5d593",
+      "6dd2aa3b23b8",
+      "a30c6718fcb3",
+      "d4558f1cb290"
+    ],
+    "p": 0.0009122341871261597
+  },
+  "usage": {
+    "triggered": 40,
+    "views": 40,
+    "tokens": 37932,
+    "numeric": 33
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "770c0a21e31801ecd5eefbf9a46081b756961f3e8cb1561ac8a50cd9fd0cb7fa",
+  "data": {
+    "axes": "No axes; donut chart with percentage labels",
+    "suspects": [],
+    "evidence": "Percentages printed inside four donut segments",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 58,
+    "total_tokens": 1314,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1256
+  },
+  "created": 1797754361
+}

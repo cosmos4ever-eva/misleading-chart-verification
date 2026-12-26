@@ -1,0 +1,15 @@
+﻿model,scope,view,n,initial,rule,chosen,tool_if_always,trigger,accepted,fixed,harmed
+omni,paired26,M,26,2,22,26,26,24,23,4,0
+omni,paired26,C,26,14,25,26,26,13,12,1,0
+omni,common,M,57,2,50,57,57,55,53,7,0
+omni,common,C,50,23,46,48,48,29,22,2,0
+vl,paired26,M,26,3,23,26,26,24,23,3,0
+vl,paired26,C,26,8,26,26,26,18,17,0,0
+vl,common,M,57,4,45,56,57,54,52,11,0
+vl,common,C,50,17,48,47,47,36,29,0,1
+max,paired26,M,26,7,25,26,26,19,18,1,0
+max,paired26,C,26,18,26,26,26,8,8,0,0
+max,common,M,57,13,56,57,57,45,43,1,0
+max,common,C,50,31,48,48,48,19,16,0,0
+ds,paired26,M,26,2,26,26,26,24,23,0,0
+ds,paired26,C,26,13,26,26,26,14,13,0,0

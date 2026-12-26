@@ -1,0 +1,33 @@
+{
+  "key": "f2ab8d895a211610dda22a543b3640d8d2345d3c8fdf51694020a8e8b21332fe",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Orange markers align with the 0-80 vertical scale and printed decade-growth values; no clear physical-length conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical ticks are evenly spaced at 10-unit intervals from 0 to 80; horizontal decade labels are evenly spaced, with omitted labels not indicating inconsistent intervals."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Vertical axis visibly starts at 0, and the horizontal axis is a time scale rather than a truncated value baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Vertical values increase upward from 0 to 80 and years increase left to right, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2052,
+    "completion_tokens": 139,
+    "total_tokens": 2191,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1924
+  },
+  "created": 1797754490
+}

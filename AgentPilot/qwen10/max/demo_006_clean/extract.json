@@ -1,0 +1,104 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "values": [
+      [
+        "Mar03",
+        15
+      ],
+      [
+        "Mar04",
+        20
+      ],
+      [
+        "Mar05",
+        28
+      ],
+      [
+        "Mar06",
+        30
+      ],
+      [
+        "Mar07",
+        40
+      ],
+      [
+        "Mar08",
+        90
+      ],
+      [
+        "Mar09",
+        295
+      ],
+      [
+        "Mar10",
+        550
+      ],
+      [
+        "Mar11",
+        760
+      ],
+      [
+        "Mar12",
+        805
+      ],
+      [
+        "Mar13",
+        840
+      ],
+      [
+        "Mar14",
+        875
+      ],
+      [
+        "Mar15",
+        915
+      ],
+      [
+        "Mar16",
+        995
+      ],
+      [
+        "Mar17",
+        1070
+      ],
+      [
+        "Mar18",
+        1155
+      ],
+      [
+        "Mar19",
+        1260
+      ],
+      [
+        "Mar20",
+        1360
+      ],
+      [
+        "Mar21",
+        1405
+      ],
+      [
+        "Mar22",
+        1470
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "No numerical data labels; values read from y-axis tick scale (0-1400, 200 increments) against marker positions. Counts appear cumulative (monotonically increasing)."
+  },
+  "usage": {
+    "prompt_tokens": 781,
+    "total_tokens": 1014,
+    "completion_tokens": 233,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 591,
+      "text_tokens": 190
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 6.69,
+  "attempt": 1
+}

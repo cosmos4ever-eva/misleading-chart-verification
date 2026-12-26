@@ -1,0 +1,33 @@
+{
+  "key": "d00849dfdd521799db8060d2542f8537b73bb6e77183fa94182fcb38f7938111",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The gray profile connects individual countries sorted by descending Democracy Index; the horizontal axis is ordered regime categories, not unordered categories, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis runs Full democracies, Flawed democracies, Hybrid regimes, Authoritarian, a natural ordered progression with no scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual vertical ticks are 0–10 at unit intervals and align with evenly spaced horizontal gridlines; no tick-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The gray area height matches the 0–10 scale and the red marks are categorical indicators, not magnitude bars; no printed magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1184,
+    "completion_tokens": 156,
+    "total_tokens": 1340,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 928
+  },
+  "created": 1797754011
+}

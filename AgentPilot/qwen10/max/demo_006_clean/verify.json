@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "C",
+    "evidence": "Counts rise monotonically from ~15 (Mar03) to ~1470 (Mar22), last-minus-first +1455; clear increasing trend matches rising-case escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1785,
+    "total_tokens": 1839,
+    "completion_tokens": 54,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 523
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.\nCandidate: {\"action\": \"C\", \"evidence\": \"Case counts rise steadily from near zero on Mar03 to over 1400 by Mar22, a clear increasing trend warranting rising-case escalation follow-up.\"}\nEvidence: {\"values\": [[\"Mar03\", 15], [\"Mar04\", 20], [\"Mar05\", 28], [\"Mar06\", 30], [\"Mar07\", 40], [\"Mar08\", 90], [\"Mar09\", 295], [\"Mar10\", 550], [\"Mar11\", 760], [\"Mar12\", 805], [\"Mar13\", 840], [\"Mar14\", 875], [\"Mar15\", 915], [\"Mar16\", 995], [\"Mar17\", 1070], [\"Mar18\", 1155], [\"Mar19\", 1260], [\"Mar20\", 1360], [\"Mar21\", 1405], [\"Mar22\", 1470]], \"quality\": \"estimated\", \"caveat\": \"No numerical data labels; values read from y-axis tick scale (0-1400, 200 increments) against marker positions. Counts appear cumulative (monotonically increasing).\"}\nComputed: {\"mean\": 698.9, \"maximum\": [\"Mar22\", 1470], \"first\": [\"Mar03\", 15], \"last\": [\"Mar22\", 1470], \"last_minus_first\": 1455}",
+  "elapsed": 3.63,
+  "attempt": 1
+}

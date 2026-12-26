@@ -1,0 +1,57 @@
+{
+  "id": "ed2505134433",
+  "key": "ac161260380b59e003dafa63f555a07d062d3df62f1757ad9e6f003281e7360a",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart",
+        "ticks": [
+          "Trey Parker and Matt Stone",
+          "Matt Groening",
+          "Hanna-Barbera",
+          "John Lasseter",
+          "Stephen Hillenburg",
+          "Tim Burton",
+          "Mike Judge",
+          "Seth MacFarlane",
+          "Terry Gilliam"
+        ],
+        "positions": [
+          800,
+          500,
+          300,
+          100,
+          100,
+          100,
+          100,
+          50,
+          50
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Nine vertical bars are arranged left to right in non-increasing height, with values approximately 800, 500, 300, 100, 100, 100, 100, 50, and 50 million. The y-axis is labeled IN MILLIONS and runs from 0 to 900; nominal cartoonist categories are ordered by descending bar height.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 531,
+        "completion_tokens": 167,
+        "total_tokens": 698,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 531
+      },
+      "model": "deepseek-flash",
+      "created": 1797753460
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

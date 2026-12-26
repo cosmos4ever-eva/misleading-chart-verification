@@ -1,0 +1,14 @@
+{
+  "rectangles": [],
+  "axes": [],
+  "size": [
+    1800,
+    841
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": "678704f63d20a4a39d33be55c5e45cd7c9a873a0d793d1ea7105bc212c945c08",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "All three panels use vertical bars; no line connects categories and time is horizontal on the era axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Era categories run chronologically 1960-1970 through 2020-2030; manufacturer and model axes are nominal and sorted by descending count."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual ticks are evenly spaced: 0-50 by 10, 0-14 by 2, and 0-7 by 1, with matching physical gaps along each linear axis."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match the tick grid and printed values, e.g. 2010-2020 about 43, Ford 12, and 240Z 6; no conflicting magnitude labels are visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2345,
+    "completion_tokens": 173,
+    "total_tokens": 2518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2089
+  },
+  "created": 1797753994
+}

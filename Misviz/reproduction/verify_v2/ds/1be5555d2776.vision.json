@@ -1,0 +1,21 @@
+{
+  "key": "0bcd6fb019b0375be9420e1ae0976ce306203ad2bb994ffee503c51c361ad186",
+  "data": {
+    "axes": "Month (Jun, Aug, Oct, Dec, Feb, Apr repeating) vs Motherlover (0–105, ticks every 5)",
+    "suspects": [],
+    "evidence": "L: single blue line connects chronologically ordered month ticks; no unordered categories or vertical time encoding. O: month labels repeat in chronological order (Jun–Apr across years); no scrambled categorical axis. T: y-axis ticks 0–105 are evenly spaced at 5-unit intervals; no conflicting physical gaps. M: no magnitude labels or stacked bars; line peaks near 100, 88, 77, 76 align with the linear y-axis.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1572,
+    "completion_tokens": 148,
+    "total_tokens": 1720,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1444
+  },
+  "created": 1797753999
+}

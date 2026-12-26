@@ -1,0 +1,26 @@
+{
+  "key": "9843049845ab3cd90aa8aadadc1a7441d0363a2497b9c541b1f27c33c3942899",
+  "data": {
+    "axes": "No axis; donut chart with 46% printed in center and headline.",
+    "suspects": [],
+    "evidence": "Green segments encode 46% of the ring; gray remainder encodes the rest.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 452,
+    "completion_tokens": 73,
+    "total_tokens": 525,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 324
+  },
+  "created": 1797754399
+}

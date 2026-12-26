@@ -1,0 +1,106 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "values": [
+      [
+        "Mar03",
+        20
+      ],
+      [
+        "Mar04",
+        25
+      ],
+      [
+        "Mar05",
+        30
+      ],
+      [
+        "Mar06",
+        35
+      ],
+      [
+        "Mar07",
+        40
+      ],
+      [
+        "Mar08",
+        80
+      ],
+      [
+        "Mar09",
+        280
+      ],
+      [
+        "Mar10",
+        550
+      ],
+      [
+        "Mar11",
+        760
+      ],
+      [
+        "Mar12",
+        800
+      ],
+      [
+        "Mar13",
+        830
+      ],
+      [
+        "Mar14",
+        870
+      ],
+      [
+        "Mar15",
+        920
+      ],
+      [
+        "Mar16",
+        990
+      ],
+      [
+        "Mar17",
+        1070
+      ],
+      [
+        "Mar18",
+        1150
+      ],
+      [
+        "Mar19",
+        1260
+      ],
+      [
+        "Mar20",
+        1360
+      ],
+      [
+        "Mar21",
+        1400
+      ],
+      [
+        "Mar22",
+        1460
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Y-axis tick marks at 200-intervals; values interpolated from point positions relative to gridlines. First few points near zero (≈20–40) are small and less precise. X-axis labels appear to be March 2020 dates (despite '2020' label below axis), consistent with pandemic early phase."
+  },
+  "usage": {
+    "prompt_tokens": 765,
+    "completion_tokens": 317,
+    "total_tokens": 1082,
+    "completion_tokens_details": {
+      "text_tokens": 317
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 591,
+      "text_tokens": 174,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 8.7,
+  "attempt": 1
+}

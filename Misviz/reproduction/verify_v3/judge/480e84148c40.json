@@ -1,0 +1,33 @@
+{
+  "key": "3e1721e6dd898e5af8c86c45caa0a8dff854af4d34b8ca816af612a0c0acc607",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed percentages on a 0–45% scale with a zero baseline: 11.2%, 32.5%, 29.0%, 20.7%, and 6.5% are proportional to 147, 426, 380, 271, and 85 px."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical tick labels run 0.00% to 45.00% in 5.00% steps, and their screen positions are evenly spaced at about 97 px per step."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 0.00% and the bars share the zero baseline; no truncated baseline is visible."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical percentage scale increases upward from 0.00% at the bottom to 45.00% at the top, consistent with convention."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1535,
+    "completion_tokens": 195,
+    "total_tokens": 1730,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1407
+  },
+  "created": 1797754485
+}

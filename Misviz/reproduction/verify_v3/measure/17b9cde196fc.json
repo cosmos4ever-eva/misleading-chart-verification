@@ -1,0 +1,45 @@
+{
+  "axes": [
+    {
+      "axis": "x",
+      "values": [
+        1998.0,
+        1999.0,
+        2002.0,
+        2004.0,
+        2005.0,
+        2009.0,
+        2013.0,
+        2014.0,
+        2017.0,
+        2019.0
+      ],
+      "locations": [
+        145,
+        201,
+        258,
+        313,
+        369,
+        423,
+        477,
+        531,
+        584,
+        638
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": true
+    }
+  ],
+  "size": [
+    1192,
+    670
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": true
+  }
+}

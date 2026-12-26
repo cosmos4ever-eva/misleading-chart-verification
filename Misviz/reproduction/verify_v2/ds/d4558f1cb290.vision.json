@@ -1,0 +1,23 @@
+{
+  "key": "11e0fcb30454e0d399cbe3b7fc01243ad7bc9c118b7f353b721703c76e8e6957",
+  "data": {
+    "axes": "country (nominal, alphabetical) vs retention rate (%)",
+    "suspects": [
+      "L"
+    ],
+    "evidence": "L: three series (Day 1, Day 7, Day 30) are connected by lines across unordered nominal country categories; no time or ordered progression is encoded. O: country axis is alphabetical, appropriate for nominal items. T: y-axis ticks 0%, 10%, 20%, 30%, 40% are evenly spaced on a linear scale. M: printed labels align with marker heights relative to the 0% baseline (e.g., Day 1 Argentina 28.8% near 30%, Day 30 Argentina 2.7% near 0%).",
+    "directive": "No numerical confirmation needed; the line connection across nominal categories is visually evident."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1034,
+    "completion_tokens": 165,
+    "total_tokens": 1199,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 906
+  },
+  "created": 1797754025
+}

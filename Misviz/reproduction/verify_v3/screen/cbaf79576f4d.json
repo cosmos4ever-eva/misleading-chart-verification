@@ -1,0 +1,28 @@
+{
+  "key": "a496992dec0c72f3bf8741769dffb7572e0820913056a5930c5bf348e948f3f2",
+  "data": {
+    "axes": "No numeric axis; single circular progress arc labeled 43%",
+    "suspects": [
+      "green circular progress arc"
+    ],
+    "evidence": "Printed text states 43% of employers; green arc is the only quantitative mark",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 474,
+    "completion_tokens": 74,
+    "total_tokens": 548,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 346
+  },
+  "created": 1797754396
+}

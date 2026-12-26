@@ -1,0 +1,33 @@
+{
+  "key": "6a11e06873fe2119a26a1538f1b275a7be343ecdedd52665dbab91d264fe7924",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "The season axis is a diagonal line with dots, and the three series are connected by vertical/diagonal lines across the slanted baseline; the chart is a stylized 3D ribbon rather than a conventional horizontal time axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Seasons run in chronological order from 1997-1998 to 2012-2013, so no categorical scrambling is visible."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric value-axis ticks are shown, so tick-gap conflict cannot be confirmed."
+    },
+    "M": {
+      "status": "uncertain",
+      "why": "The white lower ribbon has printed values such as 8, 6, 4, 3, 0, 5, 3, 6, 7, 10, 7, but its geometric height and baseline are not consistently proportional to those labels; the upper and middle ribbons also use perspective and overlapping fills, making magnitude-to-geometry checks uncertain."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1468,
+    "completion_tokens": 208,
+    "total_tokens": 1676,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1212
+  },
+  "created": 1797753997
+}

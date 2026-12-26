@@ -1,0 +1,26 @@
+{
+  "key": "d60f1155136fb6b84a406d4d7c2db3dcd606d007a7f87cf7751c85b0f9628ca0",
+  "data": {
+    "axes": "No numeric axis; circular infographic with a 75% label",
+    "suspects": [],
+    "evidence": "The 75% is printed inside a circular graphic; no bar or axis ticks encode it",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 500,
+    "completion_tokens": 72,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 372
+  },
+  "created": 1797754364
+}

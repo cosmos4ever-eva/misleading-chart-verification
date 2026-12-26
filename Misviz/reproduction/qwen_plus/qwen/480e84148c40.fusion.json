@@ -1,0 +1,33 @@
+{
+  "key": "07024676da0177d88093c2aeb58e829718e4c065e72bb9f6b8f2431aac0abc94",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Vertical bars on a categorical x-axis; no line connects categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Frequency categories run Everytime, Almost Everytime, Sometimes, Once or Twice, Never, a natural descending order; bar heights need not follow category order."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0.00% to 45.00% in 5.00% steps are evenly spaced and align with the gridlines."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match labels against the 0% baseline: 11.20%, 32.50%, 29.00%, 20.70%, and 6.50% are proportionally consistent."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1768,
+    "completion_tokens": 165,
+    "total_tokens": 1933,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1512
+  },
+  "created": 1797771614
+}

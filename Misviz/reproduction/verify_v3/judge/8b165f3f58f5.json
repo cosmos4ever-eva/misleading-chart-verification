@@ -1,0 +1,33 @@
+{
+  "key": "1a06cecf38be3b6e38c921909259935021ab01ad93a76f2346d2c464d6301e91",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bars align with the 20-29 MPG scale: 2001≈23.2, 2002≈27.0, 2003≈26.9, 2004≈27.8; no printed values conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Vertical tick gaps are approximately 70-74 px for each 1-MPG step, consistent with the labeled 20-29 scale."
+    },
+    "L": {
+      "status": "high",
+      "why": "Vertical axis starts at 20 MPG rather than zero, so bar heights exaggerate differences; e.g. 2001 at about 23.2 appears only about 3.2 units tall."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Vertical MPG scale increases upward from 20 to 29, and years increase left to right."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 951,
+    "completion_tokens": 179,
+    "total_tokens": 1130,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 823
+  },
+  "created": 1797754487
+}

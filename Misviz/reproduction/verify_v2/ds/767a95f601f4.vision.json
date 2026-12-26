@@ -1,0 +1,21 @@
+{
+  "key": "762d16fb8a0fec89b18979abe7ca0f093b893c1d3447e4ae0735f20dd1334c27",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "L: the blue line connects ordered time-period categories, not unordered categories; time is horizontal, not vertical. O: the category axis runs chronologically from 1960-1962 through 2009-2010 to Projected 2030; no scrambling. T: the value-axis ticks are 10, 20, 30, 40, 50 with equal vertical spacing; no conflicting gaps. M: the printed labels 10.7, 12.1, 12.7, 20.5, 27.7, 28.3, 31.7, 33.8, 32.5, 35.9, and 50 align with the marker heights relative to the 10-50 grid; no visible magnitude mismatch.",
+    "directive": "No numerical confirmation needed; the four audited risks are not evident."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 198,
+    "total_tokens": 1179,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 853
+  },
+  "created": 1797754007
+}

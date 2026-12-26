@@ -1,0 +1,26 @@
+{
+  "key": "3ad20342184d6b4a7cb21c47666bfc446853736aaf61cce5166f083814c8c20b",
+  "data": {
+    "axes": "No numeric axis; 3D pie chart with labeled counts",
+    "suspects": [],
+    "evidence": "Printed counts label pie slices; no bars or scale ticks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1053,
+    "completion_tokens": 64,
+    "total_tokens": 1117,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 925
+  },
+  "created": 1797754371
+}

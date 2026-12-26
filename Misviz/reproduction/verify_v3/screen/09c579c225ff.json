@@ -1,0 +1,76 @@
+{
+  "key": "8990e94fd18c671457778da400f372585e3f2d6bfda00bd749200959e65b1c77",
+  "data": {
+    "axes": "Vertical axis on right, ticks 0, 2, 4, 6 in millions of foreclosure starts; zero baseline at bottom.",
+    "suspects": [],
+    "evidence": "Bar heights align with right-side ticks; printed values above bars: 0.4, 0.8, 0.8, 0.9, 1.5, 2.3, and 6.4 million.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        0.4,
+        55,
+        850,
+        815,
+        null
+      ],
+      [
+        0.8,
+        190,
+        850,
+        790,
+        null
+      ],
+      [
+        0.8,
+        325,
+        850,
+        790,
+        null
+      ],
+      [
+        0.9,
+        460,
+        850,
+        780,
+        null
+      ],
+      [
+        1.5,
+        595,
+        850,
+        735,
+        null
+      ],
+      [
+        2.3,
+        730,
+        850,
+        665,
+        null
+      ],
+      [
+        6.4,
+        865,
+        850,
+        160,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 196,
+    "total_tokens": 658,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 334
+  },
+  "created": 1797754362
+}

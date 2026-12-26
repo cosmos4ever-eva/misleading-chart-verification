@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "The chart shows a consistent upward trend in revenue from Q1 to Q4, indicating growth."
+  },
+  "usage": {
+    "prompt_tokens": 1355,
+    "total_tokens": 1393,
+    "completion_tokens": 38,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 93
+    },
+    "completion_tokens_details": {
+      "text_tokens": 38
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 3.89,
+  "attempt": 1
+}

@@ -1,0 +1,26 @@
+{
+  "key": "83a95aea2eb300952ce551a88df6c473995656c0b4004636608c44b92621604b",
+  "data": {
+    "axes": "Dual vertical axes: left Internet speed in Mbps, ticks 10-80; right price in USD per Mbps, ticks .50-4.00.",
+    "suspects": [],
+    "evidence": "Bar heights encode speed and price; no printed values on individual bars.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1242,
+    "completion_tokens": 87,
+    "total_tokens": 1329,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1114
+  },
+  "created": 1797754377
+}

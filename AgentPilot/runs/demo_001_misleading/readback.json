@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Line rises from ~1080 in Q1 to ~1620 in Q4, with flat Q2–Q3; overall upward trend indicates growth, not stable revenue."
+  },
+  "usage": {
+    "prompt_tokens": 1020,
+    "completion_tokens": 43,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1020
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"A\", \"evidence\": \"Chart titled 'Stable Revenue of Company C from Q1 to Q4' shows steady, non-declining revenue, supporting the maintain-current-plan queue.\"}\nEvidence: {\"values\": [[\"Q1\", 1080], [\"Q2\", 1360], [\"Q3\", 1360], [\"Q4\", 1620]], \"quality\": \"estimated\", \"caveat\": \"Values estimated from line position against y-axis ticks (200-unit intervals); no data labels or units shown.\"}",
+  "elapsed": 2.46,
+  "attempt": 1
+}

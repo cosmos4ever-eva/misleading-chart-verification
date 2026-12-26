@@ -1,0 +1,33 @@
+{
+  "key": "97cab1acf5224e0cc71b8de1a7f8ca2b6d84566af8abac157f367b0307fecb30",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The connected series are wins, draws and defeats across seasons; the x-axis is time, not unordered categories, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "high",
+      "why": "The season labels along the slanted x-axis are out of chronological order: 1997–1998 appears left of 1996–1997, and 2001–2002 appears left of 1999–2000 and 2000–2001."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis is not a conventional ticked linear axis; the numbers 0–26 are data labels placed at the series points, so there are no conflicting tick gaps to verify."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The printed values are point labels for the three series rather than magnitude labels tied to bar or area geometry; no clear mismatch between a printed value and a common-baseline length is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1438,
+    "completion_tokens": 199,
+    "total_tokens": 1637,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1182
+  },
+  "created": 1797771573
+}

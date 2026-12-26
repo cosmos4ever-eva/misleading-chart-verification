@@ -1,0 +1,27 @@
+{
+  "key": "44abae4767f8da1bcf9d1d9da0deb5b8e895793da3c68a9a9711f6e42204c6a9",
+  "data": {
+    "axes": "category vs measure, actual labels: years (1996–1997 to 2012–2013) on x-axis; counts (0–26) on y-axis",
+    "suspects": [
+      "O",
+      "T"
+    ],
+    "evidence": "O: x-axis labels are visually scrambled—e.g., '1997–1998' appears left of '1996–1997', and '2001–2002' is placed right of '2000–2001' but left of '1999–2000' in the full chart; category axis is time, which is naturally ordered. T: tick marks at 0, 3, 6, 9, 12, 15?, 18?, 21, 24, 26 are not equally spaced geometrically—e.g., gap between 0 and 3 is visibly larger than between 3 and 6; axis is linear (not log), and spacing mismatch persists across crops.",
+    "directive": "Confirm exact x-axis label order and verify y-axis tick positions numerically against printed values."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 268,
+    "total_tokens": 1143,
+    "completion_tokens_details": {
+      "text_tokens": 268
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 581,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771573
+}

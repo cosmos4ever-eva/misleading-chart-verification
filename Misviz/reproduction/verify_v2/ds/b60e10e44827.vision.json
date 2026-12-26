@@ -1,0 +1,21 @@
+{
+  "key": "c5faf96ed26912c183db369464374f652cc7ed894ab6e0328f8c7ca8145e1778",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Vertical bars share a common baseline; category labels are nominal regions (OCEANIA, LATIN AMERICA, NORTH AMERICA, AFRICA, EUROPE, ASIA), so no natural ordering is required. No connecting line or vertical time encoding. No numeric axis ticks are shown, so tick-gap conflicts cannot be assessed. Printed labels (1%, 7%, 7%, 9%, 22%, 55%) are consistent with bar heights: 7% bars are equal, 9% is slightly taller, 22% is about 2.4x the 9% bar, and 55% is about 2.5x the 22% bar.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1036,
+    "completion_tokens": 174,
+    "total_tokens": 1210,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 908
+  },
+  "created": 1797754019
+}

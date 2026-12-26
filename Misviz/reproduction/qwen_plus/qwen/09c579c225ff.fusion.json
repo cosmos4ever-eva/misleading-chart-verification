@@ -1,0 +1,33 @@
+{
+  "key": "4c8c6cff3bbe1ed544c5033adc64bb97dfabb5e833fa31e037abc1409ca2670f",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Bars are separate vertical columns over a category axis; no line connects unordered categories and time is horizontal, not vertical."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Category sequence 1999, 2004, '05, '06, '07, '08, Sept. 2008-12 is chronological; uneven year gaps are not scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 0, 2, 4, 6 are evenly spaced; bars align proportionally (0.4 near baseline, 2.3 just above 2, 6.4 above 6), so no tick-gap conflict."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Printed values match bar heights relative to the common baseline: 0.4, 0.8, 0.8, 0.9, 1.5, 2.3, and 6.4 rise consistently with their labels."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1735,
+    "completion_tokens": 208,
+    "total_tokens": 1943,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1479
+  },
+  "created": 1797771580
+}

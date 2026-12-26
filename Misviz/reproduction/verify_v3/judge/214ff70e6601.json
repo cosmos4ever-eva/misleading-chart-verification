@@ -1,0 +1,33 @@
+{
+  "key": "aa7d4f7c519b1cdd5be1b73106c52635046e21905586b03deeca27d4e0be6dd8",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Bar lengths are not proportional to printed values: 9.2m is 181px versus 19m at 214px, while 8.5m is 151px and 5.2m is 119px; 9.2m should be about half of 19m, not 85%."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric y-axis ticks or labels are shown, so tick-interval consistency cannot be assessed."
+    },
+    "L": {
+      "status": "absent",
+      "why": "All bars share the same visible baseline at the horizontal axis; no truncated nonzero baseline is evident."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Bars decrease from left to right in the same direction as the printed values, with no reversed numeric axis."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1003,
+    "completion_tokens": 167,
+    "total_tokens": 1170,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 875
+  },
+  "created": 1797754482
+}

@@ -1,0 +1,63 @@
+{
+  "rectangles": [],
+  "axes": [
+    {
+      "axis": "x",
+      "values": [
+        20.0,
+        40.0,
+        60.0,
+        80.0,
+        100.0,
+        120.0,
+        140.0,
+        160.0
+      ],
+      "locations": [
+        357,
+        440,
+        526,
+        611,
+        698,
+        782,
+        867,
+        953
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    },
+    {
+      "axis": "x",
+      "values": [
+        0.0,
+        25.0,
+        50.0,
+        75.0,
+        100.0
+      ],
+      "locations": [
+        269,
+        440,
+        611,
+        782,
+        952
+      ],
+      "unit": "%",
+      "nonzero": false,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    701,
+    426
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

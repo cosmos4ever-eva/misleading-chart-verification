@@ -1,0 +1,21 @@
+{
+  "key": "05569ac0b112c0d2c08e5afd287bb514c86f481307be86440796e3f99f4777de",
+  "data": {
+    "axes": "Year (1938–2010, ordered) vs Real Annual Wage (0–25000, linear)",
+    "suspects": [],
+    "evidence": "Year ticks are chronological and evenly spaced; value ticks 0, 5000, 10000, 15000, 20000, 25000 align with evenly spaced gridlines. Blue bars share a zero baseline and heights track the linear scale; the red Poverty line is horizontal near 22000. No visible category scrambling, tick-gap conflict, or label/size mismatch.",
+    "directive": "No numerical confirmation needed; no listed risk is evident."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 129,
+    "total_tokens": 1004,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 747
+  },
+  "created": 1797754027
+}

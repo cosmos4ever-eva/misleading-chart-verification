@@ -1,0 +1,33 @@
+{
+  "key": "93b838e66016a53bbb44e4b5f75b76ca0fe85f02f29f732f42b519fc486df2ba",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Three data lines (Day 1, Day 7, Day 30) connect nominal country categories left to right, e.g. Argentina to Australia to Bangladesh, with no inherent order."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists nominal country names; nominal items have no natural order requiring sorting."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks 0%, 10%, 20%, 30%, 40% are evenly spaced and match the equal 10-point value intervals."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Point heights align with printed values against the linear y-axis, e.g. 28.8% near 29%, 11% just above 10%, and 2.7% near 3%; no geometric-label mismatch."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2084,
+    "completion_tokens": 174,
+    "total_tokens": 2258,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1828
+  },
+  "created": 1797772284
+}

@@ -1,0 +1,6 @@
+[submodule "AgentPilot/upstream"]
+	path = AgentPilot/upstream
+	url = https://github.com/leolys/MisVisAgentBench.git
+[submodule "Misviz/reproduction/upstream"]
+	path = Misviz/reproduction/upstream
+	url = https://github.com/UKPLab/acl2026-misviz.git

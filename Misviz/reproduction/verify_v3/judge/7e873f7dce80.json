@@ -1,0 +1,33 @@
+{
+  "key": "b7c520c7a2c53bed54e5f9a55a7b8912205db971a45388b054f48231f93ce939",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar heights are proportional to printed values ($204B–$626B) from a common zero baseline; no length/value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric y-axis ticks; x-axis years 2014–2018 are evenly spaced and ordered."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Bars start at a common zero baseline; no truncated axis or exaggerated nonzero baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Vertical bars increase upward with values from $204B to $626B; scale direction is conventional."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 124,
+    "total_tokens": 1057,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 805
+  },
+  "created": 1797754486
+}

@@ -1,0 +1,33 @@
+{
+  "key": "42ded6150b964a13f2b8a39cbb14e8cc6cacebd565d582a2706c57eb393609a7",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Red fill lengths are proportional to printed percentages on a common 0-100 track: 40%→87/100 px, 27%→59/100, 18%→39/100, 10%→22/100, 5%→10/99; deviations within about 1 percentage point."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick marks are shown; the bars are percentage tracks with labels, so there are no tick intervals to compare."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The percentage tracks start at a common zero baseline; the 5% bar is short but not exaggerated by a truncated axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Bar lengths increase with printed percentages (5% shortest, 40% longest), consistent with conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1089,
+    "completion_tokens": 178,
+    "total_tokens": 1267,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 961
+  },
+  "created": 1797754492
+}

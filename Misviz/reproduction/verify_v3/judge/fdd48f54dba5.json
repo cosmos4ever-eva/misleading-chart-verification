@@ -1,0 +1,33 @@
+{
+  "key": "87419bb6af63b66720c2ad2287c02f571d958625778150f8c86257559ea51fc4",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Three orange series are plotted against a linear USD/kg axis; no printed data values conflict with visible line heights."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis tick gaps are consistent with values: 48.2 to 40 is 8.2, 40 to 20 is 20, and 20 to 0.26 is 19.74; x-axis years are evenly spaced."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 0.26, but this is a labeled near-zero baseline rather than a visibly truncated nonzero baseline exaggerating changes."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0.26 to 48.2, and years increase left to right; no inversion is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 171,
+    "total_tokens": 992,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 693
+  },
+  "created": 1797754509
+}

@@ -1,0 +1,41 @@
+{
+  "key": "a77ca2232a9744bbda88788ef58e781ee27b55e048450308231df9cc0f662bd2",
+  "data": {
+    "axes": "No numeric axis or scale ticks; two vertical bars labeled with percentages",
+    "suspects": [],
+    "evidence": "Printed percentage labels on each bar: Protestant 45.67%, Catholic 46.94%",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        45.67,
+        265,
+        800,
+        650,
+        null
+      ],
+      [
+        46.94,
+        545,
+        800,
+        520,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 95,
+    "total_tokens": 865,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 642
+  },
+  "created": 1797754406
+}

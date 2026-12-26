@@ -1,0 +1,16 @@
+{
+  "mean": 20.0,
+  "maximum": [
+    "Surface water",
+    41.2
+  ],
+  "first": [
+    "Surface water",
+    41.2
+  ],
+  "last": [
+    "Rain capture",
+    3.3
+  ],
+  "last_minus_first": -37.9
+}

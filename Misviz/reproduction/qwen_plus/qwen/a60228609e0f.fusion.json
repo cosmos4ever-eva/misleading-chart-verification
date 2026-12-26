@@ -1,0 +1,33 @@
+{
+  "key": "47420988eb1e8570e86f5fa7b02ecec1ba1121c71d2631ec5f0cfd3ca54c3320",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The chart is a stacked area chart with Season on the horizontal axis; no line connects unordered categories, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is Season, ordered 1 through 9; no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis ticks 0.00% through 100.00% are evenly spaced vertically, with consistent physical gaps between consecutive 10% ticks."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The stacked area boundaries align with the linear percentage scale; no printed magnitude labels are inconsistent with the geometric stack heights."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1824,
+    "completion_tokens": 142,
+    "total_tokens": 1966,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1568
+  },
+  "created": 1797772257
+}

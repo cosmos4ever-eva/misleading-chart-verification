@@ -1,0 +1,33 @@
+{
+  "key": "06536e96af73b914e22c842ffe1014e6e6b6e6a7970a7669578b99d4ae385bfc",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Printed values label the three series; no percentage track or conflicting physical lengths are evident."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis ticks are shown; season labels are categorical and irregularly spaced in perspective."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No numeric axis or visibly nonzero value baseline is present."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is present; the season labels run chronologically from 1997-1998 to 2012-2013."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1179,
+    "completion_tokens": 113,
+    "total_tokens": 1292,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1051
+  },
+  "created": 1797754480
+}

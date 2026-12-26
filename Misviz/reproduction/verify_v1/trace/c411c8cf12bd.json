@@ -1,0 +1,61 @@
+{
+  "id": "c411c8cf12bd",
+  "key": "3ad7301a6dd34eec3776133a8fb8de56c5d13d345cc2b835a6cc97ea7e11b801",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "dumbbell chart",
+        "ticks": [
+          "0%",
+          "10%",
+          "20%",
+          "30%",
+          "40%",
+          "50%",
+          "60%",
+          "70%",
+          "80%",
+          "90%",
+          "100%"
+        ],
+        "positions": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Each occupation is a separate horizontal row with orange and blue dots joined by a gray segment; rows are ordered from male-dominated at the top to female-dominated at the bottom, while the percentage axis increases left to right.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1146,
+        "completion_tokens": 134,
+        "total_tokens": 1280,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1146
+      },
+      "model": "deepseek-flash",
+      "created": 1797753457
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

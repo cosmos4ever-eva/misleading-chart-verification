@@ -1,0 +1,33 @@
+{
+  "key": "dfd58adc1a28d4bd1c88b40eb7968ef16206f2aeea52e7397e5b911a297f5785",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The chart uses separate vertical bars for each year; no line connects categories and time is encoded horizontally, not vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis lists years in natural order 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric value-axis ticks are shown; the visible year ticks are evenly spaced and sequential, so no tick-gap conflict is present."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The red segment heights increase consistently with the printed labels 0.3%, 1%, 2%, 6%, 11%, 18%, 26%, 35%, 44%, 53%, and 61%; no clear label-to-geometry mismatch is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1428,
+    "completion_tokens": 198,
+    "total_tokens": 1626,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1172
+  },
+  "created": 1797754003
+}

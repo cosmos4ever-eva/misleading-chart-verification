@@ -1,0 +1,33 @@
+{
+  "key": "ddd52ba1e18ddabe60a2ebd58db4a6fdaf1fef79f959a991f67a554180ee35fd",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects unordered categories and time is not encoded vertically; the marks are histogram bars over numeric word count."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The only categorical items are the legend genres rap, rock, country; they are not plotted on an axis, and the numeric word-count axis is ordered."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual x ticks 0,200,400,600,800,1000 and y ticks 0,200,400,600,800,1000,1200 are evenly spaced and match their linear value gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Stacked bar heights align with the linear y-axis ticks; no printed magnitude labels conflict with the bar geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1650,
+    "completion_tokens": 160,
+    "total_tokens": 1810,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1394
+  },
+  "created": 1797754013
+}

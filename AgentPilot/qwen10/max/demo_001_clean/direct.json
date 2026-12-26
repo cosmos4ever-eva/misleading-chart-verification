@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "C",
+    "evidence": "Chart titled 'Increasing Revenue of Company C from Q1 to Q4' shows revenue rising from ~1,100 to ~1,600 across quarters, indicating growth; route to growth-review queue."
+  },
+  "usage": {
+    "prompt_tokens": 1367,
+    "total_tokens": 1421,
+    "completion_tokens": 54,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 105
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 6.15,
+  "attempt": 1
+}

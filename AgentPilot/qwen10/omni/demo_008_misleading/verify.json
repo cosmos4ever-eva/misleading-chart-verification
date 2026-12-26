@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July's visitor count (200) is significantly below the three-month average (300), requiring a 'Low-visitor review' rather than normal monitoring."
+  },
+  "usage": {
+    "prompt_tokens": 1556,
+    "total_tokens": 1603,
+    "completion_tokens": 47,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 294
+    },
+    "completion_tokens_details": {
+      "text_tokens": 47
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"July's visitor count (200) matches the three-month average line exactly, indicating normal monitoring is appropriate.\"}\nEvidence: {\"values\": [[\"July\", 200], [\"August\", 400], [\"September\", 300]], \"quality\": \"exact\", \"caveat\": \"The orange dashed line represents the calculated three-month average (300 visitors). July's count of 200 is below this reference.\"}\nComputed: {\"mean\": 300, \"maximum\": [\"August\", 400], \"first\": [\"July\", 200], \"last\": [\"September\", 300], \"last_minus_first\": 100}",
+  "elapsed": 10.04,
+  "attempt": 1
+}

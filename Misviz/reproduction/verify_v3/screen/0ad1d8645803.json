@@ -1,0 +1,97 @@
+{
+  "key": "5a7a2eb60bd138eb7c6fe8e9120839184ae8c2f850ec5aa104c8f94741528100",
+  "data": {
+    "axes": "Vertical bars in $Billion; ticks at $2B and $4B, baseline at 0",
+    "suspects": [],
+    "evidence": "Bar heights encode team value; printed endpoint values and $2B/$4B ticks",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        1.85,
+        350,
+        405,
+        455,
+        null
+      ],
+      [
+        4.8,
+        850,
+        405,
+        455,
+        null
+      ],
+      [
+        2.23,
+        350,
+        535,
+        585,
+        null
+      ],
+      [
+        4.12,
+        850,
+        535,
+        585,
+        null
+      ],
+      [
+        1.88,
+        350,
+        665,
+        715,
+        null
+      ],
+      [
+        4.09,
+        850,
+        665,
+        715,
+        null
+      ],
+      [
+        1.31,
+        350,
+        795,
+        845,
+        null
+      ],
+      [
+        4.06,
+        850,
+        795,
+        845,
+        null
+      ],
+      [
+        1.85,
+        350,
+        925,
+        975,
+        null
+      ],
+      [
+        4.0,
+        850,
+        925,
+        975,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 189,
+    "total_tokens": 999,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 682
+  },
+  "created": 1797754363
+}

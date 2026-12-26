@@ -1,0 +1,40 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "values": [
+      [
+        "Nuclear",
+        45
+      ],
+      [
+        "Fossil Fuels",
+        30
+      ],
+      [
+        "Renewables",
+        15
+      ],
+      [
+        "Hydroelectric",
+        10
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Percentages from pie slice labels; Nuclear is largest at 45%."
+  },
+  "usage": {
+    "prompt_tokens": 1208,
+    "total_tokens": 1270,
+    "completion_tokens": 62,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1017,
+      "text_tokens": 191
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.",
+  "elapsed": 6.2,
+  "attempt": 1
+}

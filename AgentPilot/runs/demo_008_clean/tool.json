@@ -1,0 +1,16 @@
+{
+  "mean": 300,
+  "maximum": [
+    "August",
+    400
+  ],
+  "first": [
+    "July",
+    200
+  ],
+  "last": [
+    "September",
+    300
+  ],
+  "last_minus_first": 100
+}

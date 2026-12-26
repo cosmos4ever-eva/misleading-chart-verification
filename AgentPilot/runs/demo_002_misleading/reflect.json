@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "April sales are 250K, equal to the chart's marked average line, so 'Normal monitoring' is appropriate rather than low-sales review."
+  },
+  "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 38,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 941
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"April sales are 250K, below the 300K three-month average (250+400+350)/3, so 'Low-sales review' is appropriate.\"}",
+  "elapsed": 1.61,
+  "attempt": 1
+}

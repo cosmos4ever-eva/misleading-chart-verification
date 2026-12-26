@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "A",
+    "evidence": "Pie chart labels show Nuclear 45%, the largest slice, exceeding Fossil Fuels 30%, Renewables 15%, Hydroelectric 10%; routing criterion is largest category, so route Nuclear to priority monitoring."
+  },
+  "usage": {
+    "prompt_tokens": 1538,
+    "total_tokens": 1595,
+    "completion_tokens": 57,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 276
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"Nuclear is the largest category at 45%, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%), so route Nuclear to priority source monitoring.\"}\nEvidence: {\"values\": [[\"Nuclear\", 45], [\"Fossil Fuels\", 30], [\"Renewables\", 15], [\"Hydroelectric\", 10]], \"quality\": \"exact\", \"caveat\": \"Percentages from pie slice labels; Nuclear is largest at 45%.\"}",
+  "elapsed": 5.4,
+  "attempt": 1
+}

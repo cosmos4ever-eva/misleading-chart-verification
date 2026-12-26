@@ -1,0 +1,26 @@
+{
+  "key": "07b463a679773704318b9e07e4c0bb382ecdc9d7b0c793187870a2e28827063f",
+  "data": {
+    "axes": "category vs measure, actual labels: ['Everytime', 'Almost Everytime', 'Sometimes', 'Once or Twice', 'Never'] on x-axis; 0.00%–45.00% linear y-axis",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis labels are ordered as 'Everytime', 'Almost Everytime', 'Sometimes', 'Once or Twice', 'Never'—a natural ordinal progression (frequency decreasing left to right). However, the label 'Everytime' is likely a misspelling of 'Every time' and should precede 'Almost Everytime'; the sequence 'Everytime' → 'Almost Everytime' is correct order, but 'Sometimes' → 'Once or Twice' → 'Never' is correct descending frequency. No scrambling observed: the categories follow expected ordinal order from most to least frequent. Re-examining: 'Everytime' (11.20%), 'Almost Everytime' (32.50%)—this violates natural order because 'Almost Everytime' > 'Everytime' in frequency, but category ordering should reflect inherent meaning, not values. The categories themselves represent an ordered progression: Never < Once or Twice < Sometimes < Almost Everytime < Everytime (if 'Everytime' means always). Yet the axis places 'Everytime' first, then 'Almost Everytime', which is correct *if* the intended order is increasing frequency. But 'Everytime' (11.20%) is lower than 'Almost Everytime' (32.50%), suggesting the category names imply a natural order that is *not* reflected in placement: 'Everytime' should be rightmost if ordering by increasing frequency, but it's leftmost. The axis order is: Everytime, Almost Everytime, Sometimes, Once or Twice, Never — this is *descending* frequency in label semantics (Everytime = highest frequency), yet the bars show: Everytime (11.20%) < Sometimes (29.00%) < Almost Everytime (32.50%) — so the category axis is scrambled relative to the natural semantic order (which should be: Never, Once or Twice, Sometimes, Almost Everytime, Everytime). Visible marks: x-axis labels in that sequence; no reordering indicated. Thus O risk confirmed: naturally ordered categorical axis (frequency levels) is scrambled.",
+    "directive": "Confirm intended semantic order of categories (e.g., is 'Everytime' meant to be highest frequency?) and verify axis label sequence matches that order."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1716,
+    "completion_tokens": 538,
+    "total_tokens": 2254,
+    "completion_tokens_details": {
+      "text_tokens": 538
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1422,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771613
+}

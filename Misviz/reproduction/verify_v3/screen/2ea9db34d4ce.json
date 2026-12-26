@@ -1,0 +1,26 @@
+{
+  "key": "2b45fe9336a32305efe2fac60b935f0a7b32b66b18932072de3fba9e4cbfbfc8",
+  "data": {
+    "axes": "No numeric axis; single printed percentage 62% for international visitors.",
+    "suspects": [],
+    "evidence": "Large printed 62% and a donut chart with a red segment and gray remainder encode the share.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": true,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 76,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 322
+  },
+  "created": 1797754372
+}

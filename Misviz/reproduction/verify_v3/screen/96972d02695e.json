@@ -1,0 +1,69 @@
+{
+  "key": "bc49781790cb3fe1086ca6daa0e660a3487165fb8d4ac0df8caaf04bca9a4768",
+  "data": {
+    "axes": "Vertical linear scale 0 to 20% with ticks every 5%; bars extend above 20%.",
+    "suspects": [],
+    "evidence": "Printed percentages label each bar; purple and blue segments encode perfect and typical use.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        0.05,
+        150,
+        790,
+        750,
+        null
+      ],
+      [
+        0.8,
+        310,
+        790,
+        750,
+        null
+      ],
+      [
+        9,
+        470,
+        790,
+        550,
+        null
+      ],
+      [
+        9,
+        625,
+        790,
+        550,
+        null
+      ],
+      [
+        18,
+        780,
+        790,
+        320,
+        null
+      ],
+      [
+        22,
+        935,
+        790,
+        220,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 136,
+    "total_tokens": 1108,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 844
+  },
+  "created": 1797754386
+}

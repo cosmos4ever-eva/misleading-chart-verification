@@ -1,0 +1,33 @@
+{
+  "key": "34284e04a3fa383f7ad04ec259ebb262661730a0e0ea7f8f1d0a34dc09ed2020",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The single blue line connects month ticks in chronological order (Jun, Aug, Oct, Dec, Feb, Apr repeating); time is horizontal, not vertical, and no unordered categories are connected."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is a chronological month sequence (Jun, Aug, Oct, Dec, Feb, Apr repeating across years); no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis ticks 0–105 are evenly spaced at 5-unit intervals with matching physical gaps; the x-axis month ticks are evenly spaced and chronological."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No magnitude labels or stacked bars are present; the line peaks near 100, 88, 77 and 76 align with the linear y-axis scale."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1743,
+    "completion_tokens": 174,
+    "total_tokens": 1917,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1487
+  },
+  "created": 1797754001
+}

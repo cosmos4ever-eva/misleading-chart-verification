@@ -1,0 +1,33 @@
+{
+  "key": "b54dfd1e8102cdb380d43810babab3acd8307324394e0954014df7ea9eebce5f",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The stacked area connects residence halls across an ordered weekly time axis; no unordered categories are connected as a line and time is horizontal, not vertical."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is the vertical stack of residence halls, which are nominal items; no naturally ordered categorical sequence is visibly scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The vertical axis ticks run from 0 to 3200 in 200-unit steps and are evenly spaced; the horizontal date ticks are also evenly spaced."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Stacked band thicknesses are consistent with the printed cumulative values and the 200-unit grid; no specific label-to-geometry mismatch is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2176,
+    "completion_tokens": 154,
+    "total_tokens": 2330,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1920
+  },
+  "created": 1797771660
+}

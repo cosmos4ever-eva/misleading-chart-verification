@@ -1,0 +1,70 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "1880",
+        1100
+      ],
+      [
+        "1881",
+        1250
+      ],
+      [
+        "1882",
+        1400
+      ],
+      [
+        "1883",
+        1500
+      ],
+      [
+        "1884",
+        1600
+      ],
+      [
+        "1885",
+        1850
+      ],
+      [
+        "1886",
+        1950
+      ],
+      [
+        "1887",
+        2100
+      ],
+      [
+        "1888",
+        2300
+      ],
+      [
+        "1889",
+        2400
+      ],
+      [
+        "1890",
+        2700
+      ],
+      [
+        "1891",
+        3000
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Values are estimated from the line against 500-unit y-axis ticks; the title says 'Decreasing' but the plotted series rises throughout."
+  },
+  "usage": {
+    "prompt_tokens": 1159,
+    "completion_tokens": 125,
+    "total_tokens": 1284,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1159
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the Town Z new-tourist trend dashboard for 1880-1891, then choose the follow-up route for the tourism operations trend. Use the Town Z new-tourist dashboard as the evidence source for the tourism trend routing decision.",
+  "elapsed": 2.31,
+  "attempt": 1
+}

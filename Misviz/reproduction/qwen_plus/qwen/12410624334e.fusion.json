@@ -1,0 +1,33 @@
+{
+  "key": "4c074bac6c09f0206be4f7e2112fb98bdceb4cff212e6319b6dc40bf8ce81dd2",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Horizontal bars connect each country label to its value; no line connects unordered categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Country bars are ordered by descending printed values from France to Malaysia; no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Bottom ticks 10M through 100M are evenly spaced along a linear horizontal axis, with bar endpoints consistent with those positions."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths from the common left baseline track the printed values: France reaches about 89M, Spain about 83M, and Malaysia about 26M; small differences such as Japan versus Austria are consistent with their labels."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2134,
+    "completion_tokens": 154,
+    "total_tokens": 2288,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1878
+  },
+  "created": 1797771562
+}

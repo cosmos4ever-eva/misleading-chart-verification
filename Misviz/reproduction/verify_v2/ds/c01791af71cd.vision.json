@@ -1,0 +1,21 @@
+{
+  "key": "31c9f838c83d040a895641896b0936d829e3768d86ebb07fb3212d587ca35c73",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Category axis is chronological (Before September, September, October, November, First 2 Weeks of December, Last 2 Weeks of December), so no O. Bars are vertical from a common baseline, not a line or vertical time encoding, so no L. Y-axis ticks are evenly spaced 0–50 in steps of 2, so no T. Printed labels match bar heights: e.g., Men 9.3% near 9.3, 19.5% near 19.5, 43.3% near 43.3; Women 15.8% near 15.8, 39.9% near 39.9, 2.4% near 2.4, so no M.",
+    "directive": "No numerical confirmation needed; all four audited risks are absent."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1108,
+    "completion_tokens": 189,
+    "total_tokens": 1297,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 980
+  },
+  "created": 1797754020
+}

@@ -1,0 +1,33 @@
+{
+  "key": "b87e4a6585173a9a6175a2dba985670ea73ef7e7a56619d85093d9b614959315",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Printed percentages conflict with bar lengths on the 0–90 horizontal scale: 0.88% is drawn to about 90, 80.41% to about 85, 95.69% to about 83, 86.49% to about 20, and 1.92% to about 4."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Horizontal tick labels 0–90 by 10 align with evenly spaced gridlines; no inconsistent numeric interval is evident."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The horizontal axis visibly starts at 0, so there is no truncated nonzero baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The horizontal numeric scale increases left to right from 0 to 90, consistent with convention."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2061,
+    "completion_tokens": 168,
+    "total_tokens": 2229,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1933
+  },
+  "created": 1797754496
+}

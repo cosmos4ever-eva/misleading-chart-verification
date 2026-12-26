@@ -1,0 +1,39 @@
+{
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        105.0,
+        100.0,
+        95.0,
+        90.0,
+        85.0,
+        80.0,
+        70.0
+      ],
+      "locations": [
+        67,
+        107,
+        149,
+        190,
+        229,
+        272,
+        353
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1390,
+    781
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

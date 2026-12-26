@@ -1,0 +1,21 @@
+{
+  "key": "c3b43f166bf8139dc59d68c4ccce3ae6ade250d533f21ef2e708aed24739bd2b",
+  "data": {
+    "axes": "year (1950–2010 ticks) vs percentage (0%–100% ticks)",
+    "suspects": [],
+    "evidence": "L: lines connect sequential years on a horizontal time axis; no vertical time encoding. O: year ticks 1950, 1960, 1970, 1980, 1990, 2000, 2010 are evenly ordered; no categorical axis. T: 0%, 25%, 50%, 75%, 100% ticks are evenly spaced on a linear scale. M: no magnitude labels on marks; line heights are consistent with the percentage axis and legend colors.",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 955,
+    "completion_tokens": 147,
+    "total_tokens": 1102,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 827
+  },
+  "created": 1797754013
+}

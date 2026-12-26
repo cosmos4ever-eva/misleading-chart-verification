@@ -1,0 +1,76 @@
+{
+  "key": "81c022d7c26cd8ead8bfa20f71d71acbf426a839922c14fe93fb2d6f3cb699a7",
+  "data": {
+    "axes": "Percentages printed at right; no visible scale ticks or axis labels",
+    "suspects": [],
+    "evidence": "Orange fill lengths vary with printed percentages; dark blue remainder extends to a common right edge",
+    "directive": "axis check",
+    "direction": "h",
+    "track": true,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        26,
+        145,
+        35,
+        350,
+        890
+      ],
+      [
+        22,
+        145,
+        35,
+        320,
+        890
+      ],
+      [
+        11,
+        145,
+        35,
+        155,
+        890
+      ],
+      [
+        13,
+        145,
+        35,
+        175,
+        890
+      ],
+      [
+        11,
+        145,
+        35,
+        155,
+        890
+      ],
+      [
+        7,
+        145,
+        35,
+        115,
+        890
+      ],
+      [
+        10,
+        145,
+        35,
+        145,
+        890
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 490,
+    "completion_tokens": 141,
+    "total_tokens": 631,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 362
+  },
+  "created": 1797754406
+}

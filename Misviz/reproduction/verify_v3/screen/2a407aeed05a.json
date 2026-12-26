@@ -1,0 +1,26 @@
+{
+  "key": "8eec8929e58749a15ecde90e8df44de2884fb0df9d4cb59f5096cd94c18b2741",
+  "data": {
+    "axes": "No axes; pie chart with legend percentages",
+    "suspects": [],
+    "evidence": "Percentages printed in legend beside colored pie slices; no bars or scale ticks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 460,
+    "completion_tokens": 64,
+    "total_tokens": 524,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 332
+  },
+  "created": 1797754371
+}

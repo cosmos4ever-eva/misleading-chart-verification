@@ -1,0 +1,42 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "values": [
+      [
+        "Q1",
+        1100
+      ],
+      [
+        "Q2",
+        1360
+      ],
+      [
+        "Q3",
+        1360
+      ],
+      [
+        "Q4",
+        1620
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Y-axis ticks at 200-unit intervals; Q1 ~1100 (midway between 1000–1200), Q2/Q3 ~1360 (slightly below 1400), Q4 ~1620 (slightly above 1600). No gridlines or data labels; estimates based on visual interpolation."
+  },
+  "usage": {
+    "prompt_tokens": 2677,
+    "completion_tokens": 150,
+    "total_tokens": 2827,
+    "completion_tokens_details": {
+      "text_tokens": 150
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 2522,
+      "text_tokens": 155,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 11.67,
+  "attempt": 1
+}

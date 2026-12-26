@@ -1,0 +1,33 @@
+{
+  "key": "20f6ea182cfc1cba4128fdeac777b051a19f3f198a57f4f9a41a8bcc721bbc0f",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The red Poverty line is a flat reference line at about 21,500, not a data line connecting unordered categories; the blue bars are a time series with no connecting line."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year axis runs chronologically from 1938 to 2010; uneven gaps between labeled years are not scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 0, 5000, 10000, 15000, 20000, 25000 are evenly spaced and align with the linear gridlines."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match the linear y-axis scale, e.g. the 1968 peak reaches about 21,000 and the 1938 bar about 9,500; no printed magnitude labels conflict with geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1298,
+    "completion_tokens": 179,
+    "total_tokens": 1477,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1042
+  },
+  "created": 1797772285
+}

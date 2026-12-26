@@ -1,0 +1,33 @@
+{
+  "key": "6538c657b8296885044b0ca2f96cee0bc50df84eb59e79f885e74fa5f7619a5a",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Line endpoints align with printed labels on the logarithmic scale: Curitiba 364 sits between 100 and 1000, Foz do Iguaçu 113 just above 100, and Cascavel 73 below 100."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 1, 10, 100, 1000, 10000 are evenly spaced, consistent with a logarithmic scale; x-axis dates are evenly spaced."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The y-axis starts at 1 on a logarithmic scale, which is appropriate for the plotted values and not a truncated linear baseline."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Values increase upward from 1 to 10000, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1052,
+    "completion_tokens": 164,
+    "total_tokens": 1216,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 924
+  },
+  "created": 1797754483
+}

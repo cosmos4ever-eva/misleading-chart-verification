@@ -1,0 +1,212 @@
+{
+  "pairs": 99,
+  "excluded": [
+    "3845"
+  ],
+  "by_view": {
+    "C": {
+      "conflict": {
+        "n": 19,
+        "endpoint_direction_ok": 17,
+        "solver_direction_ok": 2,
+        "solver_exact": 1
+      },
+      "agree": {
+        "n": 57,
+        "endpoint_direction_ok": 55,
+        "solver_direction_ok": 55,
+        "solver_exact": 30
+      },
+      "unresolved": {
+        "n": 23,
+        "endpoint_direction_ok": 0,
+        "solver_direction_ok": 16,
+        "solver_exact": 4
+      }
+    },
+    "M": {
+      "conflict": {
+        "n": 40,
+        "endpoint_direction_ok": 36,
+        "solver_direction_ok": 4,
+        "solver_exact": 2
+      },
+      "agree": {
+        "n": 28,
+        "endpoint_direction_ok": 17,
+        "solver_direction_ok": 17,
+        "solver_exact": 15
+      },
+      "unresolved": {
+        "n": 31,
+        "endpoint_direction_ok": 2,
+        "solver_direction_ok": 4,
+        "solver_exact": 3
+      }
+    }
+  },
+  "strategies": {
+    "solver": {
+      "measurements": 0,
+      "pairs_exact": 11,
+      "C": {
+        "direction": 73,
+        "exact": 35,
+        "fixed": 0,
+        "broken": 0,
+        "distance": 141
+      },
+      "M": {
+        "direction": 25,
+        "exact": 20,
+        "fixed": 0,
+        "broken": 0,
+        "distance": 299
+      },
+      "DS": 1.595959595959596
+    },
+    "table_fallback": {
+      "measurements": 0,
+      "pairs_exact": 27,
+      "C": {
+        "direction": 83,
+        "exact": 69,
+        "fixed": 39,
+        "broken": 5,
+        "distance": 58
+      },
+      "M": {
+        "direction": 50,
+        "exact": 34,
+        "fixed": 20,
+        "broken": 6,
+        "distance": 187
+      },
+      "DS": 1.303030303030303
+    },
+    "mirror": {
+      "measurements": 0,
+      "pairs_exact": 22,
+      "C": {
+        "direction": 88,
+        "exact": 41,
+        "fixed": 7,
+        "broken": 1,
+        "distance": 97
+      },
+      "M": {
+        "direction": 57,
+        "exact": 35,
+        "fixed": 17,
+        "broken": 2,
+        "distance": 181
+      },
+      "DS": 0.8484848484848485
+    },
+    "pixel_conflict": {
+      "measurements": 59,
+      "pairs_exact": 34,
+      "C": {
+        "direction": 89,
+        "exact": 52,
+        "fixed": 17,
+        "broken": 0,
+        "distance": 79
+      },
+      "M": {
+        "direction": 56,
+        "exact": 52,
+        "fixed": 32,
+        "broken": 0,
+        "distance": 165
+      },
+      "DS": 0.8686868686868687
+    },
+    "pixel_unresolved": {
+      "measurements": 113,
+      "pairs_exact": 57,
+      "C": {
+        "direction": 93,
+        "exact": 65,
+        "fixed": 30,
+        "broken": 0,
+        "distance": 53
+      },
+      "M": {
+        "direction": 79,
+        "exact": 74,
+        "fixed": 54,
+        "broken": 0,
+        "distance": 79
+      },
+      "DS": 0.26262626262626265
+    },
+    "pixel_all": {
+      "measurements": 198,
+      "pairs_exact": 85,
+      "C": {
+        "direction": 95,
+        "exact": 88,
+        "fixed": 53,
+        "broken": 0,
+        "distance": 23
+      },
+      "M": {
+        "direction": 90,
+        "exact": 87,
+        "fixed": 67,
+        "broken": 0,
+        "distance": 36
+      },
+      "DS": 0.13131313131313133
+    },
+    "pixel_nominal": {
+      "measurements": 198,
+      "pairs_exact": 89,
+      "C": {
+        "direction": 95,
+        "exact": 90,
+        "fixed": 55,
+        "broken": 0,
+        "distance": 21
+      },
+      "M": {
+        "direction": 93,
+        "exact": 91,
+        "fixed": 71,
+        "broken": 0,
+        "distance": 25
+      },
+      "DS": 0.04040404040404041
+    }
+  },
+  "pixel_status": {
+    "ok": 174,
+    "ticks_irregular": 16,
+    "boundary": 8
+  },
+  "table": {
+    "covered": 142,
+    "correct": 94
+  },
+  "pixel": {
+    "covered": 174,
+    "correct": 170
+  },
+  "shared_wrong_M": [
+    "M717",
+    "M2997",
+    "M3146",
+    "M3477",
+    "M4564",
+    "M4643",
+    "M6690",
+    "M7106",
+    "M7740",
+    "M7834",
+    "M8165"
+  ],
+  "pixel_fixes_shared_M": 11,
+  "same_endpoint_direction_pairs": 50,
+  "opposite_solver_directions_in_same": 23
+}

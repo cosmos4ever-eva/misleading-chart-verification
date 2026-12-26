@@ -1,0 +1,28 @@
+{
+  "key": "51a01ad6d9937cbb348b239d241b30c88cd8dc2fd47595376480fdb5a4991b6d",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O",
+      "T",
+      "M"
+    ],
+    "evidence": "O: Category axis shows years 2010–2020 in correct chronological order—no scrambling. However, the red segment labels (0.3%, 1%, 2%, 6%, 11%, 18%, 26%, 35%, 44%, 53%, 61%) are placed *inside* bars but do not align with any visible tick marks on a value axis; no explicit y-axis or ticks shown, so O not triggered by category axis. T: No visible linear y-axis ticks—only bar heights and internal percentage labels; cannot verify tick spacing vs physical gaps; thus T not confirmed from visible marks. M: Bar heights (geometric lengths) for red segments visually increase monotonically: 2010 (very short), 2011 (slightly taller), ..., 2020 (tallest). Ratio of 2020 red bar height to 2010 red bar height ≈ 61 / 0.3 = 203×, but visual height ratio appears <50×—strong mismatch. Also 2014 red bar labeled 11% is visibly ~2× taller than 2013’s 6%, consistent; but 2015 (18%) appears only ~1.3× taller than 2014 (11%), inconsistent with 1.64× expected. Visible bar heights vs printed % values conflict.",
+    "directive": "Measure pixel heights of red segments from baseline (bottom of red portion) to top of red portion for each year; compare ratios to printed % values. Confirm y-axis scale is linear and zero-baseline."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 396,
+    "total_tokens": 1799,
+    "completion_tokens_details": {
+      "text_tokens": 396
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1109,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771609
+}

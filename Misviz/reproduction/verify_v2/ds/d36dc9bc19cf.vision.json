@@ -1,0 +1,23 @@
+{
+  "key": "b5a1aa98a1d335f7f2e81f9ab5fa598f1741c70ed954996615e2eb0185b60e9f",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Horizontal bars start at 0 with evenly spaced ticks 0-90; categories are nominal policy options, so no ordering risk. Printed percentages conflict with bar lengths: 0.88% bar extends past 90, 80.41% reaches ~85, 95.69% reaches ~82, 86.49% reaches ~20, 1.92% reaches ~5, 4.10% reaches ~2, and 17.56% reaches ~1.",
+    "directive": "Confirm the intended percentage for each category and whether the printed labels or bar lengths are correct."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2566,
+    "completion_tokens": 142,
+    "total_tokens": 2708,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2438
+  },
+  "created": 1797754025
+}

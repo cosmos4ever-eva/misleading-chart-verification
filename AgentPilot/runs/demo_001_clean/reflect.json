@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Chart shows revenue rising from ~1,100 in Q1 to ~1,600 in Q4, with a Q2–Q3 plateau, indicating overall growth."
+  },
+  "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 42,
+    "total_tokens": 976,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 934
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. \nCandidate: {\"action\": \"C\", \"evidence\": \"Revenue rises from about 1,100 in Q1 to over 1,600 in Q4, with a flat Q2\\u2013Q3 plateau, indicating overall growth.\"}",
+  "elapsed": 1.8,
+  "attempt": 1
+}

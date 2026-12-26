@@ -1,0 +1,26 @@
+{
+  "key": "3d04f1a0f61bc5ba5386797d65583371cd05f8b72cd888570561a88a7df41a62",
+  "data": {
+    "axes": "No visible axis or scale ticks; area chart with printed values in CO2-equivalent units.",
+    "suspects": [],
+    "evidence": "Printed numbers 54 121, 53 969, 52 492, and 52 041 label successive years along the sloping top edge.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 822,
+    "completion_tokens": 91,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 694
+  },
+  "created": 1797754392
+}

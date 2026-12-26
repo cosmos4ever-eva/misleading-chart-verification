@@ -1,0 +1,50 @@
+{
+  "key": "78c864bb48db3c1782806f7aa7512276fd386ce23cf88e098bc3b515fdba36ca",
+  "data": {
+    "axes": "No numeric axis; three labeled horizontal bars show dollar costs ($54, $71, $94).",
+    "suspects": [
+      "Horizontal bars may encode cost, but no scale or baseline is shown."
+    ],
+    "evidence": "Printed dollar values beside each bar: $54, $71, $94.",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        54,
+        240,
+        125,
+        265,
+        null
+      ],
+      [
+        71,
+        360,
+        125,
+        300,
+        null
+      ],
+      [
+        94,
+        480,
+        125,
+        225,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 797,
+    "completion_tokens": 118,
+    "total_tokens": 915,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 669
+  },
+  "created": 1797754403
+}

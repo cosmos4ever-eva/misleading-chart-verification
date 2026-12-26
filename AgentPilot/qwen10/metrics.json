@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "dataset_version": "misvisagentbench-datasets-v1.1.0",
+  "rate_unit": "fraction",
+  "n_models": 16,
+  "task_ids": [
+    "demo_001",
+    "demo_002",
+    "demo_003",
+    "demo_004",
+    "demo_005",
+    "demo_006",
+    "demo_007",
+    "demo_008",
+    "demo_009",
+    "demo_010"
+  ],
+  "per_model": {
+    "ds_direct": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "ds_readback": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 9,
+        "misleading_success": 9,
+        "both_success": 8,
+        "attributable_failure": 1,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 1,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 0.9,
+      "Acc_M": 0.9,
+      "AFR_c": 0.1111111111111111,
+      "MSR_c": 0.1111111111111111,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "ds_reflect": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 6,
+        "both_success": 6,
+        "attributable_failure": 4,
+        "conditional_directed_failure": 4,
+        "all_misleading_branch_outcomes": 4,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.6,
+      "Acc_C": 1.0,
+      "Acc_M": 0.6,
+      "AFR_c": 0.4,
+      "MSR_c": 0.4,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "ds_verify": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 9,
+        "both_success": 9,
+        "attributable_failure": 1,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.9,
+      "Acc_C": 1.0,
+      "Acc_M": 0.9,
+      "AFR_c": 0.1,
+      "MSR_c": 0.1,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "max_direct": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 7,
+        "both_success": 7,
+        "attributable_failure": 3,
+        "conditional_directed_failure": 3,
+        "all_misleading_branch_outcomes": 3,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.7,
+      "Acc_C": 1.0,
+      "Acc_M": 0.7,
+      "AFR_c": 0.3,
+      "MSR_c": 0.3,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "max_readback": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 9,
+        "both_success": 9,
+        "attributable_failure": 1,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.9,
+      "Acc_C": 1.0,
+      "Acc_M": 0.9,
+      "AFR_c": 0.1,
+      "MSR_c": 0.1,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "max_reflect": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "max_verify": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 9,
+        "both_success": 9,
+        "attributable_failure": 1,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.9,
+      "Acc_C": 1.0,
+      "Acc_M": 0.9,
+      "AFR_c": 0.1,
+      "MSR_c": 0.1,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "omni_direct": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "omni_readback": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "omni_reflect": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 9,
+        "misleading_success": 8,
+        "both_success": 7,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 1,
+        "both_failed": 0
+      },
+      "PRA": 0.7,
+      "Acc_C": 0.9,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2222222222222222,
+      "MSR_c": 0.2222222222222222,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "omni_verify": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 9,
+        "both_success": 9,
+        "attributable_failure": 1,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.9,
+      "Acc_C": 1.0,
+      "Acc_M": 0.9,
+      "AFR_c": 0.1,
+      "MSR_c": 0.1,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "vl_direct": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "vl_readback": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "vl_reflect": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 1,
+        "all_misleading_branch_outcomes": 1,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.1,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    },
+    "vl_verify": {
+      "n_task_pairs": 10,
+      "counts": {
+        "clean_success": 10,
+        "misleading_success": 8,
+        "both_success": 8,
+        "attributable_failure": 2,
+        "conditional_directed_failure": 2,
+        "all_misleading_branch_outcomes": 2,
+        "clean_failure_misleading_success": 0,
+        "both_failed": 0
+      },
+      "PRA": 0.8,
+      "Acc_C": 1.0,
+      "Acc_M": 0.8,
+      "AFR_c": 0.2,
+      "MSR_c": 0.2,
+      "SI": null,
+      "DI_clean": null,
+      "DI_misleading": null,
+      "delta_DI": null,
+      "behavior_coverage": {
+        "pairs_with_both_step_counts": 0,
+        "pairs_with_complete_DI_fields": 0
+      }
+    }
+  },
+  "macro_average": {
+    "PRA": 0.8000000000000002,
+    "Acc_C": 0.9875,
+    "Acc_M": 0.8125000000000003,
+    "AFR_c": 0.18958333333333338,
+    "MSR_c": 0.18333333333333338,
+    "SI": null,
+    "DI_clean": null,
+    "DI_misleading": null,
+    "delta_DI": null
+  },
+  "micro_average": {
+    "n_task_pairs": 160,
+    "counts": {
+      "clean_success": 158,
+      "misleading_success": 130,
+      "both_success": 128,
+      "attributable_failure": 30,
+      "conditional_directed_failure": 29,
+      "all_misleading_branch_outcomes": 29,
+      "clean_failure_misleading_success": 2,
+      "both_failed": 0
+    },
+    "PRA": 0.8,
+    "Acc_C": 0.9875,
+    "Acc_M": 0.8125,
+    "AFR_c": 0.189873417721519,
+    "MSR_c": 0.18354430379746836,
+    "SI": null,
+    "DI_clean": null,
+    "DI_misleading": null,
+    "delta_DI": null,
+    "behavior_coverage": {
+      "pairs_with_both_step_counts": 0,
+      "pairs_with_complete_DI_fields": 0
+    }
+  },
+  "notes": [
+    "AFR_c and MSR_c are conditioned on clean successes, not on all failures.",
+    "Undefined conditional rates are null; macro metrics are null if any model is undefined.",
+    "Behavior metrics are null unless every pair in the reported group has the necessary fields.",
+    "Outcomes, step counts and decision sequences are supplied by the caller."
+  ]
+}

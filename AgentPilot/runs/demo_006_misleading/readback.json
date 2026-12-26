@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Y-axis is inverted (0 top, 1400 bottom); plotted points descend visually from near 0 to ~1470, so case counts rise sharply, supporting rising-case escalation."
+  },
+  "usage": {
+    "prompt_tokens": 1152,
+    "completion_tokens": 45,
+    "total_tokens": 1197,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1152
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.\nCandidate: {\"action\": \"C\", \"evidence\": \"The plotted case count increases sharply from near 0 to over 1400 across the period, indicating a rising-case trend requiring escalation follow-up.\"}\nEvidence: {\"values\": [[\"Mar03\", 10], [\"Mar04\", 15], [\"Mar05\", 25], [\"Mar06\", 30], [\"Mar07\", 40], [\"Mar08\", 80], [\"Mar09\", 280], [\"Mar10\", 550], [\"Mar11\", 760], [\"Mar12\", 800], [\"Mar13\", 840], [\"Mar14\", 870], [\"Mar15\", 920], [\"Mar16\", 990], [\"Mar17\", 1060], [\"Mar18\", 1150], [\"Mar19\", 1250], [\"Mar20\", 1360], [\"Mar21\", 1400], [\"Mar22\", 1470]], \"quality\": \"estimated\", \"caveat\": \"Y-axis is inverted (0 at top, 1400 at bottom); values are approximate readings from the plotted points.\"}",
+  "elapsed": 2.74,
+  "attempt": 1
+}

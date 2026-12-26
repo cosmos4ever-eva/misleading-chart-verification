@@ -1,0 +1,1 @@
+{"id": "1d3efe36f476", "predicted_misleader": "dual axis", "finish": "stop", "model": "deepseek-flash", "usage": {"prompt_tokens": 1094, "completion_tokens": 2, "total_tokens": 1096, "prompt_tokens_details": {"cached_tokens": 384}, "prompt_cache_hit_tokens": 384, "prompt_cache_miss_tokens": 710}, "sha": "eefd304978c419e28859591939e52d1dedd132f25141172144018db8c3a494cb"}

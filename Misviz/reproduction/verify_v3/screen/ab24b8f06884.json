@@ -1,0 +1,26 @@
+{
+  "key": "5f53e537ce3f7bd00438e7c9719e21d47934b9974b1399dc90e9a137342c6d4b",
+  "data": {
+    "axes": "Vertical axis 0-80 in steps of 10; horizontal axis years 1810-2000.",
+    "suspects": [],
+    "evidence": "Thin blue vertical bars encode annual prison construction counts; orange circles encode population growth percentages. No individual bar labels.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 86,
+    "total_tokens": 1154,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 940
+  },
+  "created": 1797754390
+}

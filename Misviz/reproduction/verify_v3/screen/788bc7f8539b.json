@@ -1,0 +1,26 @@
+{
+  "key": "f3f4d12d65b25401f1cfcd1d69e9eeb8112b235902d989a592cea28c00525b4c",
+  "data": {
+    "axes": "pie chart; slices labeled with upvote counts and percentages",
+    "suspects": [],
+    "evidence": "numbers are printed inside pie slices as upvote counts and percentages",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 776,
+    "completion_tokens": 64,
+    "total_tokens": 840,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 648
+  },
+  "created": 1797754380
+}

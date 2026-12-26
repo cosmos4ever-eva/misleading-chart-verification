@@ -1,0 +1,57 @@
+{
+  "id": "6dd2aa3b23b8",
+  "key": "d90ea9045066f94ca44383a61b992d8bdc07e1a1d7a8bd9bd211f6aa12e0a7f4",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "line chart",
+        "ticks": [
+          "1935",
+          "1959",
+          "1961",
+          "1967",
+          "1983",
+          "1999",
+          "2003",
+          "2010",
+          "2018"
+        ],
+        "positions": [
+          1935,
+          1959,
+          1961,
+          1967,
+          1983,
+          1999,
+          2003,
+          2010,
+          2018
+        ],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "Two connected series, Individuals (blue) and Corporations (orange), are plotted at nine year labels in strictly increasing chronological order from 1935 to 2018; the x-axis is categorical with uneven year spacing, and the lines connect successive points in that order.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1132,
+        "completion_tokens": 139,
+        "total_tokens": 1271,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1132
+      },
+      "model": "deepseek-flash",
+      "created": 1797753449
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

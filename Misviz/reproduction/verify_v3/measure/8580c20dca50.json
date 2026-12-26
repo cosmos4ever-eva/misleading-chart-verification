@@ -1,0 +1,148 @@
+{
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        1994.0,
+        2004.0,
+        2014.0,
+        2024.0,
+        2034.0,
+        2044.0,
+        2054.0
+      ],
+      "locations": [
+        476,
+        537,
+        600,
+        662,
+        727,
+        791,
+        863
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        2004.0,
+        2014.0,
+        2024.0,
+        2034.0,
+        2044.0,
+        2054.0
+      ],
+      "locations": [
+        537,
+        600,
+        662,
+        727,
+        791,
+        863
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        2014.0,
+        2024.0,
+        2034.0,
+        2044.0,
+        2054.0,
+        2064.0
+      ],
+      "locations": [
+        600,
+        662,
+        727,
+        791,
+        863,
+        943
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        1954.0,
+        1964.0,
+        1974.0,
+        1984.0,
+        1994.0
+      ],
+      "locations": [
+        247,
+        295,
+        357,
+        415,
+        476
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        1964.0,
+        1974.0,
+        1984.0,
+        1994.0,
+        2004.0
+      ],
+      "locations": [
+        295,
+        357,
+        415,
+        476,
+        537
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    },
+    {
+      "axis": "y",
+      "values": [
+        1974.0,
+        1984.0,
+        1994.0,
+        2004.0,
+        2014.0
+      ],
+      "locations": [
+        357,
+        415,
+        476,
+        537,
+        600
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": true,
+      "uneven": false
+    }
+  ],
+  "size": [
+    817,
+    947
+  ],
+  "signals": {
+    "review": true,
+    "ratio": false,
+    "track": false,
+    "axis": true
+  }
+}

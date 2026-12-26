@@ -1,0 +1,33 @@
+{
+  "key": "3bfd8cb8e27080e3934bfa918b4cbcf35fc9cd17fd54fed83f4d5612c70da36e",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Horizontal bars are not connected to one another, and the horizontal axis is a numeric measure rather than time."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical categories are nominal policy options; no naturally ordered categorical sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual bottom ticks are evenly spaced at 0,10,20,...,90 and align with evenly spaced vertical gridlines; no tick-gap conflict."
+    },
+    "M": {
+      "status": "high",
+      "why": "Printed percentages conflict with bar lengths from the common zero baseline: 0.88% extends past 90, 80.41% to about 85, 95.69% to about 82, 86.49% to about 20, 1.92% to about 5, 4.10% to about 2, and 17.56% to about 1."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1906,
+    "completion_tokens": 190,
+    "total_tokens": 2096,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1650
+  },
+  "created": 1797754028
+}

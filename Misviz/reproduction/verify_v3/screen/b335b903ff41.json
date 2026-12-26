@@ -1,0 +1,62 @@
+{
+  "key": "0ffecf305bb47d3b6e1828f6b6560414f80c93cc835e0384e1eb424e2505994f",
+  "data": {
+    "axes": "horizontal linear scale, avg points per season; ticks 100 to 280 by 20",
+    "suspects": [],
+    "evidence": "printed values at bar tips; bottom axis ticks",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 100,
+    "bars": [
+      [
+        266.6,
+        250,
+        164,
+        910,
+        null
+      ],
+      [
+        203.5,
+        400,
+        164,
+        630,
+        null
+      ],
+      [
+        198.4,
+        550,
+        164,
+        606,
+        null
+      ],
+      [
+        183.7,
+        700,
+        164,
+        541,
+        null
+      ],
+      [
+        126.3,
+        850,
+        164,
+        288,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 123,
+    "total_tokens": 1385,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1134
+  },
+  "created": 1797754393
+}

@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "A",
+    "evidence": "Nuclear (45%) is the largest slice in the pie chart, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%)."
+  },
+  "usage": {
+    "prompt_tokens": 1528,
+    "total_tokens": 1575,
+    "completion_tokens": 47,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 266
+    },
+    "completion_tokens_details": {
+      "text_tokens": 47
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"Nuclear (45%) is the largest slice in the pie chart, exceeding Fossil Fuels (30%), Renewables (15%), and Hydroelectric (10%).\"}\nEvidence: {\"values\": [[\"Nuclear\", 45], [\"Fossil Fuels\", 30], [\"Renewables\", 15], [\"Hydroelectric\", 10]], \"quality\": \"exact\", \"caveat\": \"Pie chart shows percentages of global energy consumption by source; Nuclear is the largest at 45%.\"}",
+  "elapsed": 3.94,
+  "attempt": 1
+}

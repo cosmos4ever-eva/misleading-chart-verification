@@ -1,0 +1,67 @@
+﻿id,file,width,height,status
+a2ed2d795852,img/000177_bfd2c06d903bc985_truncated axis.jpg,696,380,axis_missing
+ee65f632a91d,img/000298_9495c1d4dc3a6d2d_misrepresentation.jpg,1024,512,axis_missing
+ac9d7689d615,img/000478_be4a033e2c4fc371_dual axis.png,1024,875,ticks_irregular
+cb54d480ffbb,img/000759_b879277c07749694_inappropriate use of line chart.png,1024,581,axis_missing
+a81e0f723d77,img/000793_857ad1817e857a9a_inconsistent binning size.jpg,640,480,axis_missing
+2d6bd81d1c8e,img/001189_9bca1ed014669d73_dual axis.png,698,469,axis_missing
+d099f5d286e3,img/001303_f7c4c4cec06e984e_3d.jpg,1500,904,ticks_irregular
+b1e3f51bab42,img/001352_8ff40af22cc37dc0_inconsistent tick intervals-dual axis.jpg,780,439,axis_missing
+9a5abb573a2a,img/001453_85e09db417620ff9_inconsistent tick intervals.jpg,640,1365,axis_missing
+ae44fc1f0734,img/001574_d45555551555555d_inconsistent tick intervals.png,850,600,axis_missing
+9b380c752e97,img/001642_bf363e35946cc0c8_inconsistent tick intervals.png,1001,526,axis_missing
+bf45a1200ec1,img/002219_ab85952ea1d2bc6c_inconsistent tick intervals.jpg,1125,1776,ticks_irregular
+e485bf67bc39,img/002367_9338109d95784fcf_inconsistent tick intervals.png,604,547,axis_missing
+ecfd8110e484,img/003180_e000031eff909eff_truncated axis.jpg,559,414,axis_missing
+54b138599c0e,img/003248_a73727371670f0e0_misrepresentation-dual axis.png,1139,935,axis_missing
+f68d1d1064f0,img/003762_ca3a2b2a6a92b367_dual axis.png,908,476,axis_missing
+007c9daeff40,img/004152_f761676de121a521_inconsistent tick intervals.png,723,379,ticks_irregular
+7cb3657dc9b3,img/004176_80fcff1782382ce9_dual axis.jpg,1026,532,axis_missing
+6301e1b581c4,img/004373_ea5595946e4a73b0_dual axis.jpg,1200,819,axis_missing
+49fb7fa412d1,img/004735_faa5853885a5667a_inappropriate axis range.png,678,406,axis_missing
+f4a819b1f1ed,img/006211_d00d2e3d2f2d2b2b_dual axis.png,1024,620,axis_missing
+172b78d129f7,img/182195820301_inconsistent tick intervals.png,1280,1860,ticks_irregular
+706517d3640f,img/161064051667_inappropriate use of line chart.png,1280,754,ticks_irregular
+d90db0304537,img/125358968650_misrepresentation.png,774,382,axis_missing
+4a16bc0018c9,img/73990683170_inappropriate use of line chart.png,1023,1168,axis_missing
+9cc2da1d7750,img/3gc2mw_truncated axis.png,643,527,ticks_irregular
+c98cd8e6c779,img/9bzlxi_inappropriate axis range_inconsistent binning size.png,1445,1082,axis_missing
+b9695b14b67d,img/32wm4k_dual axis_truncated axis.png,649,352,axis_missing
+4fade9aeab03,img/39gjb3_truncated axis_inconsistent binning size.png,1119,793,axis_missing
+14017d9f089b,img/53jx7p_inappropriate use of line chart.png,1072,421,axis_missing
+852aa26c7e6a,img/59d1r1_truncated axis_inconsistent tick intervals.png,2961,4266,axis_missing
+34c00468b633,img/7268qi_dual axis_truncated axis.png,2080,820,axis_missing
+2b74bb10762a,img/a76af3_truncated axis_inappropriate axis range_inconsistent tick intervals.png,600,371,axis_missing
+89813883feaa,img/fspyl6_inconsistent tick intervals.png,2662,1996,axis_missing
+c96fa42fab16,img/g39a3d_inappropriate item order.png,4608,3456,ticks_irregular
+31739c5110b8,img/m42tyz_misrepresentation.png,1907,1081,ticks_irregular
+3751f3e46c1f,img/msoagj_inconsistent tick intervals.png,1080,663,axis_missing
+1226e1852703,img/10ix9j.png,853,619,axis_missing
+8e3facf8a9b4,img/1348vu.png,640,480,ticks_irregular
+3c08f1430a7a,img/20bhgh.png,1058,1283,axis_missing
+bc6f018eaa21,img/20eh2z.png,720,576,ticks_irregular
+10bb4e0015f8,img/21st4c.png,765,470,axis_missing
+f85decb1fe48,img/29j1eo.png,707,439,axis_missing
+d1f563a7d46a,img/3dzpck.png,910,660,axis_missing
+a3a25f1f9a6d,img/3fic45.png,815,615,ticks_irregular
+0410acbc3fbb,img/4dm169.png,1440,960,ticks_irregular
+c322cb5070b4,img/61dp4z.png,6600,4200,ticks_irregular
+923ee6ca2e51,img/6aiked.png,600,371,axis_missing
+4404c83974c5,img/6kumw8.png,2065,2454,axis_missing
+cac334f5a9a3,img/6sa5hx.png,721,779,axis_missing
+d2d2a0ddba6d,img/71hsfo.png,1182,755,axis_missing
+854b19df09f0,img/7c0hp7.png,2934,2521,axis_missing
+d28a056766e8,img/7ddubf.png,555,640,axis_missing
+f9d54579de48,img/7p0wc7.png,1019,1317,ticks_irregular
+d2964c5c8961,img/7pmhaj.png,2456,1638,ticks_irregular
+6287cb50ef3b,img/7xbi1q.png,1920,1080,axis_missing
+1fe2d1af4e63,img/853xc8.png,1920,1080,axis_missing
+ee5bb3e7d708,img/87be86.png,851,485,axis_missing
+6de29124c8bc,img/8cnlhb.png,2048,976,axis_missing
+842f96b755ed,img/94kafp.png,982,551,axis_missing
+9773aff6e415,img/b5ojao.png,2068,1404,unreadable
+01301e39728e,img/chocn0.png,1008,360,axis_missing
+758b086c2ccf,img/dezwly.png,1832,1832,axis_missing
+869279736cdc,img/ejovuq.png,1400,600,axis_missing
+c1bcf87c6619,img/ltroeg.png,1499,1083,axis_missing
+250a3858a5d3,img/utzve.png,850,35,axis_missing

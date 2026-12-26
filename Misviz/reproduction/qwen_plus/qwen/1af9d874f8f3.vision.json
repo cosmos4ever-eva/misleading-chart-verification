@@ -1,0 +1,26 @@
+{
+  "key": "8fc8fb4ec08e6b36d781e766593245346feecb52637bcc95d4af2d4cd604a6ff",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis labels (Online, Through friends, At a bar/restaurant, Co-workers, In college, Prim./Sec. school, In church) are positioned vertically in descending order of 2010 values, not by natural ordering (e.g., chronological life stages or alphabetical). 'Prim./Sec. school' and 'In college' appear above 'Co-workers' and 'At a bar/restaurant', violating expected progression of meeting venues by life stage; no inherent order for venues, but 'Prim./Sec. school' and 'In college' are naturally earlier than 'Co-workers'—their vertical placement suggests intentional reordering, not nominal randomness. No L: lines connect ordered time (x-axis) to categories (y-axis), not unordered categories. No T: x-axis ticks (1980,1990,2000,2010) are evenly spaced and match physical gaps; y-axis % ticks align with gridlines. No M: all data are lines, no bars/areas with magnitude labels to compare geometry vs values.",
+    "directive": "Confirm whether category axis was intentionally sorted by 2010 value (valid nominal ordering) or misordered relative to natural progression (e.g., life-stage sequence); if natural progression is implied, O applies."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 2476,
+    "completion_tokens": 297,
+    "total_tokens": 2773,
+    "completion_tokens_details": {
+      "text_tokens": 297
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 2182,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771586
+}

@@ -1,0 +1,58 @@
+{
+  "id": "09c579c225ff",
+  "key": "19a53355a7415c54716dcfb91512eb444c20ae106a171cf328afeac5bd75ca3f",
+  "before": [
+    "inappropriate item order",
+    "inappropriate use of line chart",
+    "inconsistent binning size"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart",
+        "ticks": [
+          "1999",
+          "2004",
+          "'05",
+          "'06",
+          "'07",
+          "'08",
+          "Sept. 2008-12"
+        ],
+        "positions": [
+          0.4,
+          0.8,
+          0.8,
+          0.9,
+          1.5,
+          2.3,
+          6.4
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Seven vertical bars are arranged left to right by labeled time periods, with values 0.4, 0.8, 0.8, 0.9, 1.5, 2.3, and 6.4 million; the final red bar is labeled projected. The values are nondecreasing, with a repeated 0.8.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 450,
+        "completion_tokens": 162,
+        "total_tokens": 612,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 450
+      },
+      "model": "deepseek-flash",
+      "created": 1797753440
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": [
+    "inappropriate use of line chart",
+    "inconsistent binning size"
+  ]
+}

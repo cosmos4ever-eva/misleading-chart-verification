@@ -1,0 +1,26 @@
+{
+  "key": "04cad253668bdd8f83c4e3b489f2e0615865cc59bc78ba12a57160777a134be9",
+  "data": {
+    "axes": "No numeric axes; three pie-style percentage callouts labeled 14%, 30%, and 30%.",
+    "suspects": [],
+    "evidence": "Printed percentages appear inside or beside circular pie graphics; no horizontal or vertical bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 80,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 516
+  },
+  "created": 1797754364
+}

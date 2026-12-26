@@ -1,0 +1,26 @@
+{
+  "key": "92c97e2155fec53d62c6902b977321bf6d54e18365d3adf3448afe2a046f4889",
+  "data": {
+    "axes": "Vertical percentage axis 0% to 100% in 10% ticks; horizontal years 1935-2018.",
+    "suspects": [],
+    "evidence": "Line markers with printed percentage labels encode values; no bars or progress bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1144,
+    "completion_tokens": 81,
+    "total_tokens": 1225,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1016
+  },
+  "created": 1797754379
+}

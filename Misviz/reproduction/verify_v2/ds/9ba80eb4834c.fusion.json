@@ -1,0 +1,33 @@
+{
+  "key": "0c81231770c4c91aae0b399232abf92e2b44b1fbf92a763c5e7455f0cc1ffc17",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The blue boundary connects ordered years along the horizontal axis; no unordered categories are connected and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year axis runs in ascending order from 1789 to 2017 in regular 6-year steps; no categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis ticks 0, 10k, 20k, 30k, 40k, 50k, 60k, 70k, and 80k are evenly spaced and align with evenly spaced horizontal gridlines; the x-axis year ticks are also evenly spaced."
+    },
+    "M": {
+      "status": "absent",
+      "why": "No printed magnitude labels are attached to the blue area or orange peak, so there is no visible label-versus-geometry inconsistency to compare."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1506,
+    "completion_tokens": 180,
+    "total_tokens": 1686,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1250
+  },
+  "created": 1797754014
+}

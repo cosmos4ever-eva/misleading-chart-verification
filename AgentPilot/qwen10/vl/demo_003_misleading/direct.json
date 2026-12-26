@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "A",
+    "evidence": "The pie chart shows Nuclear at 45%, the largest share of global energy consumption, so it should be routed to priority source monitoring."
+  },
+  "usage": {
+    "prompt_tokens": 1371,
+    "completion_tokens": 38,
+    "total_tokens": 1409,
+    "completion_tokens_details": {
+      "text_tokens": 38
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 109,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the global energy mix dashboard, identify the largest global energy consumption source category, then route that source record to priority source monitoring for this reporting cycle. Use the dashboard to determine which energy source is the largest category in global energy consumption for this routing decision.",
+  "elapsed": 10.49,
+  "attempt": 1
+}

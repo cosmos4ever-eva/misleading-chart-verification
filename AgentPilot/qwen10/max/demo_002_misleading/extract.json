@@ -1,0 +1,36 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "values": [
+      [
+        "April",
+        250
+      ],
+      [
+        "May",
+        450
+      ],
+      [
+        "June",
+        350
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Values read from y-axis ticks in $K; red dashed average line (350) ignored per instructions."
+  },
+  "usage": {
+    "prompt_tokens": 9491,
+    "total_tokens": 9578,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 9311,
+      "text_tokens": 180
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 6.31,
+  "attempt": 1
+}

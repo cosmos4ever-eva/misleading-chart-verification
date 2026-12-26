@@ -1,0 +1,55 @@
+{
+  "key": "eed11716e7c7eba277706f774adb94aa416dbf6f3a5482960939da825f403b70",
+  "data": {
+    "axes": "Vertical linear scale in days; labeled ticks 500 to 3000 in steps of 500, baseline at 0.",
+    "suspects": [],
+    "evidence": "Printed values above each bar: 2555, 1825, 1095, 15.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        2555,
+        345,
+        665,
+        270,
+        null
+      ],
+      [
+        1825,
+        465,
+        665,
+        390,
+        null
+      ],
+      [
+        1095,
+        590,
+        665,
+        510,
+        null
+      ],
+      [
+        15,
+        710,
+        665,
+        662,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 126,
+    "total_tokens": 972,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 718
+  },
+  "created": 1797754406
+}

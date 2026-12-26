@@ -1,0 +1,62 @@
+{
+  "key": "0a2849b9d9a455fb9e14b26b41900f05153413256ce2271a8c556a0bb8c6baaa",
+  "data": {
+    "axes": "No visible scale ticks or units; horizontal bars with printed values",
+    "suspects": [],
+    "evidence": "Printed numbers on green labels: 45, 22, 13, 9, 5; gray bars extend rightward from a common left edge",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        45,
+        145,
+        510,
+        985,
+        null
+      ],
+      [
+        22,
+        245,
+        510,
+        900,
+        null
+      ],
+      [
+        13,
+        345,
+        510,
+        825,
+        null
+      ],
+      [
+        9,
+        445,
+        510,
+        750,
+        null
+      ],
+      [
+        5,
+        545,
+        510,
+        675,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 129,
+    "total_tokens": 579,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 322
+  },
+  "created": 1797754391
+}

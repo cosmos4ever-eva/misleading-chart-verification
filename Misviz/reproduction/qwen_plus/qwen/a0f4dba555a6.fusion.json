@@ -1,0 +1,33 @@
+{
+  "key": "4350b53e1baa0107051b749fa93a5ec4a72acbb572c5731d64658a62c3ed5088",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects unordered categories, and time is not encoded vertically; the chart uses stacked bars over net-worth categories."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The horizontal categories are $10k, $100K, $1M, $10M, $100M, $1B+, a naturally ordered numeric progression; no categorical scrambling is visible."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The vertical axis has actual ticks at 0%, 20%, 40%, 60%, 80%, and 100% with equal physical spacing, consistent with a linear scale; the horizontal net-worth labels are categories, not a linear value axis."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Stacked bar segments reach the 100% baseline consistently, and no printed magnitude labels conflict with segment geometry; the legend labels are category names rather than values."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1332,
+    "completion_tokens": 186,
+    "total_tokens": 1518,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1076
+  },
+  "created": 1797772225
+}

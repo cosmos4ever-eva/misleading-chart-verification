@@ -1,0 +1,26 @@
+{
+  "key": "854610652ca58aad15a1b28960614785121a36ca4935ab37fd05a49eef1ae45d",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "In Income section, '$30,000 - $49,999' bar shows 51% (blue) and 42% (red); geometric lengths appear nearly equal but labeled values differ by 9 points—requires linear length ratio check against baseline. In Education, 'College graduate' blue bar labeled 49% vs red 45%: visible length difference is small; need measurement to confirm if 4% gap matches geometry. No L (no lines connecting unordered categories), no O (category axes ordered naturally: Sex, Race, Education, Income all follow conventional progression), no T (axis ticks not shown; no linear numeric axis with tick marks to verify spacing).",
+    "directive": "Measure pixel lengths of blue/red bars per category (especially Income $30k–$49k and Education College grad) relative to full bar width to verify M."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1476,
+    "completion_tokens": 216,
+    "total_tokens": 1692,
+    "completion_tokens_details": {
+      "text_tokens": 216
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1182,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772296
+}

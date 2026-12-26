@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "The chart shows a consistent upward trend in case counts from March 03 to March 22, indicating rising activity that requires escalation."
+  },
+  "usage": {
+    "prompt_tokens": 1375,
+    "total_tokens": 1422,
+    "completion_tokens": 47,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 113
+    },
+    "completion_tokens_details": {
+      "text_tokens": 47
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.",
+  "elapsed": 4.15,
+  "attempt": 1
+}

@@ -1,0 +1,26 @@
+{
+  "key": "cf07e88ce303c92b13b242c733f0495048121d26e992d7673ba81474caf4b988",
+  "data": {
+    "axes": "Vertical percentage scale 18 to 28 in steps of 2; horizontal years 2005 to 2013.",
+    "suspects": [],
+    "evidence": "Two line series encode percentages; no bars or progress bars are present.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 18,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 79,
+    "total_tokens": 713,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 506
+  },
+  "created": 1797754375
+}

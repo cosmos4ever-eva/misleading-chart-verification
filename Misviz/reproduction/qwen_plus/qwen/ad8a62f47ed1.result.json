@@ -1,0 +1,27 @@
+{
+  "id": "ad8a62f47ed1",
+  "v1": [],
+  "v2": [],
+  "geometry": {
+    "years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "year_deltas": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "x_deltas": [
+      163,
+      162,
+      162,
+      161
+    ],
+    "uneven_values_at_regular_spacing": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "B",
+    "evidence": "April bar at 250 is below the red average line at 350 (mean of 250,450,350); April is low-sales, so select 'Low-sales review'."
+  },
+  "usage": {
+    "prompt_tokens": 1585,
+    "total_tokens": 1642,
+    "completion_tokens": 57,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 323
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"April bar (~250) sits below the red three-month average line (~350), so April is low-sales; select 'Low-sales review'.\"}\nEvidence: {\"values\": [[\"April\", 250], [\"May\", 450], [\"June\", 350]], \"quality\": \"exact\", \"caveat\": \"Sales in $K; bar tops align with tick gridlines (250/450/350). Red dashed Average line at 350 ignored as reference.\"}\nComputed: {\"mean\": 350, \"maximum\": [\"May\", 450], \"first\": [\"April\", 250], \"last\": [\"June\", 350], \"last_minus_first\": 100}",
+  "elapsed": 3.52,
+  "attempt": 1
+}

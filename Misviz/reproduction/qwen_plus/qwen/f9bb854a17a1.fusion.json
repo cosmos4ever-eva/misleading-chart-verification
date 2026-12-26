@@ -1,0 +1,33 @@
+{
+  "key": "042e86fd5f8e693c4f36197b39bae9c3b7ef0af52f900fed986a0daa8eb919b7",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Vertical bars connect each country category to the baseline; no line connects unordered categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Country axis is nominal (Canada, United States, United Kingdom, China); no naturally ordered categorical sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks are 0, 500, 1000, 1500, 2000, 2500, 3000 and are evenly spaced; no tick-gap conflict."
+    },
+    "M": {
+      "status": "high",
+      "why": "China's bar is labeled 15 but its visible height is roughly one-third of the 500-unit grid interval (about 150–170), far above the near-baseline height expected for 15; the other bars match their labels."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1457,
+    "completion_tokens": 175,
+    "total_tokens": 1632,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1201
+  },
+  "created": 1797772307
+}

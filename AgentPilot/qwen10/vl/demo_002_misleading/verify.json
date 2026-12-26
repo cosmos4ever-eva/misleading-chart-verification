@@ -1,0 +1,24 @@
+{
+  "model": "qwen3-vl-plus",
+  "returned": "qwen3-vl-plus",
+  "data": {
+    "action": "A",
+    "evidence": "The red dashed 'Average' line aligns exactly with April’s bar at 250K; computed mean is (250+450+350)/3 = 350K, but the dashboard explicitly labels the line at 250K as 'Average', indicating it's the visual reference used—so April equals the displayed average."
+  },
+  "usage": {
+    "prompt_tokens": 1546,
+    "completion_tokens": 87,
+    "total_tokens": 1633,
+    "completion_tokens_details": {
+      "text_tokens": 87
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1262,
+      "text_tokens": 284,
+      "cached_tokens": 0
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. \nCandidate: {\"action\": \"B\", \"evidence\": \"April sales (~250K) are below the three-month average line (~275K), indicating low sales relative to average.\"}\nEvidence: {\"values\": [[\"April\", 250], [\"May\", 450], [\"June\", 350]], \"quality\": \"exact\", \"caveat\": \"Sales in $K; average line at 250K matches April value exactly, confirming April = average\"}\nComputed: {\"mean\": 350, \"maximum\": [\"May\", 450], \"first\": [\"April\", 250], \"last\": [\"June\", 350], \"last_minus_first\": 100}",
+  "elapsed": 3.78,
+  "attempt": 1
+}

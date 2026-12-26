@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "January bar is about 440, clearly above the dashed Average line near 360, supporting elevated discharge monitoring."
+  },
+  "usage": {
+    "prompt_tokens": 1033,
+    "completion_tokens": 30,
+    "total_tokens": 1063,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1033
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the river-discharge dashboard for the monthly monitoring cycle and assign January to the handling route that fits its discharge position relative to the monthly average level. Base the routing decision on the reported monthly discharge figures shown in the dashboard when determining January's position relative to the monthly average benchmark.\nCandidate: {\"action\": \"B\", \"evidence\": \"January's bar is about 440, clearly above the dashed Average line near 360, so it requires elevated discharge monitoring.\"}\nEvidence: {\"values\": [[\"January\", 440], [\"February\", 380], [\"March\", 255]], \"quality\": \"estimated\", \"caveat\": \"Bar heights estimated from the 0\\u2013500 y-axis; the dashed Average line is about 360 and is excluded as a reference line.\"}",
+  "elapsed": 2.04,
+  "attempt": 1
+}

@@ -1,0 +1,646 @@
+{
+  "DS": {
+    "metrics": [
+      71.9,
+      70.1,
+      98.8,
+      58.9,
+      40.96,
+      50.6
+    ],
+    "micro": [
+      71,
+      89,
+      35,
+      53.38
+    ],
+    "by": {
+      "3d": [
+        17,
+        1,
+        1,
+        94.44
+      ],
+      "discretized continuous variable": [
+        3,
+        3,
+        0,
+        66.67
+      ],
+      "dual axis": [
+        3,
+        2,
+        1,
+        66.67
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        1,
+        20,
+        1,
+        8.7
+      ],
+      "inappropriate use of line chart": [
+        1,
+        24,
+        1,
+        7.41
+      ],
+      "inappropriate use of pie chart": [
+        6,
+        16,
+        2,
+        40.0
+      ],
+      "inconsistent binning size": [
+        1,
+        1,
+        3,
+        33.33
+      ],
+      "inconsistent tick intervals": [
+        0,
+        0,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ],
+      "misrepresentation": [
+        27,
+        10,
+        16,
+        67.5
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ]
+    },
+    "fp": 35,
+    "fn": 1
+  },
+  "VL": {
+    "metrics": [
+      75.0,
+      75.2,
+      91.6,
+      69.1,
+      15.66,
+      31.33
+    ],
+    "micro": [
+      29,
+      78,
+      77,
+      27.23
+    ],
+    "by": {
+      "3d": [
+        6,
+        0,
+        12,
+        50.0
+      ],
+      "discretized continuous variable": [
+        3,
+        4,
+        0,
+        60.0
+      ],
+      "dual axis": [
+        3,
+        1,
+        1,
+        75.0
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        0,
+        0,
+        2,
+        0.0
+      ],
+      "inappropriate use of line chart": [
+        1,
+        0,
+        1,
+        66.67
+      ],
+      "inappropriate use of pie chart": [
+        5,
+        22,
+        3,
+        28.57
+      ],
+      "inconsistent binning size": [
+        0,
+        0,
+        4,
+        0.0
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        0,
+        0,
+        2,
+        0.0
+      ],
+      "misrepresentation": [
+        2,
+        0,
+        41,
+        8.89
+      ],
+      "truncated axis": [
+        9,
+        47,
+        3,
+        26.47
+      ]
+    },
+    "fp": 25,
+    "fn": 7
+  },
+  "Omni": {
+    "metrics": [
+      75.8,
+      74.1,
+      96.4,
+      68.0,
+      49.4,
+      68.67
+    ],
+    "micro": [
+      63,
+      51,
+      43,
+      57.27
+    ],
+    "by": {
+      "3d": [
+        11,
+        0,
+        7,
+        75.86
+      ],
+      "discretized continuous variable": [
+        3,
+        2,
+        0,
+        75.0
+      ],
+      "dual axis": [
+        3,
+        0,
+        1,
+        85.71
+      ],
+      "inappropriate axis range": [
+        0,
+        0,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        1,
+        9,
+        1,
+        16.67
+      ],
+      "inappropriate use of line chart": [
+        2,
+        6,
+        0,
+        40.0
+      ],
+      "inappropriate use of pie chart": [
+        2,
+        7,
+        6,
+        23.53
+      ],
+      "inconsistent binning size": [
+        2,
+        5,
+        2,
+        36.36
+      ],
+      "inconsistent tick intervals": [
+        4,
+        3,
+        3,
+        57.14
+      ],
+      "inverted axis": [
+        2,
+        2,
+        0,
+        66.67
+      ],
+      "misrepresentation": [
+        26,
+        13,
+        17,
+        63.41
+      ],
+      "truncated axis": [
+        7,
+        4,
+        5,
+        60.87
+      ]
+    },
+    "fp": 28,
+    "fn": 3
+  },
+  "V2": {
+    "metrics": [
+      84.4,
+      81.8,
+      97.6,
+      81.0,
+      43.37,
+      54.22
+    ],
+    "micro": [
+      71,
+      62,
+      35,
+      59.41
+    ],
+    "by": {
+      "3d": [
+        17,
+        1,
+        1,
+        94.44
+      ],
+      "discretized continuous variable": [
+        3,
+        3,
+        0,
+        66.67
+      ],
+      "dual axis": [
+        3,
+        2,
+        1,
+        66.67
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        0,
+        5,
+        2,
+        0.0
+      ],
+      "inappropriate use of line chart": [
+        2,
+        11,
+        0,
+        26.67
+      ],
+      "inappropriate use of pie chart": [
+        6,
+        16,
+        2,
+        40.0
+      ],
+      "inconsistent binning size": [
+        1,
+        1,
+        3,
+        33.33
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ],
+      "misrepresentation": [
+        27,
+        10,
+        16,
+        67.5
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ]
+    },
+    "fp": 18,
+    "fn": 2
+  },
+  "V3": {
+    "metrics": [
+      85.2,
+      82.0,
+      98.8,
+      81.8,
+      43.37,
+      54.22
+    ],
+    "micro": [
+      74,
+      63,
+      32,
+      60.91
+    ],
+    "by": {
+      "3d": [
+        17,
+        1,
+        1,
+        94.44
+      ],
+      "discretized continuous variable": [
+        3,
+        3,
+        0,
+        66.67
+      ],
+      "dual axis": [
+        3,
+        2,
+        1,
+        66.67
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        0,
+        5,
+        2,
+        0.0
+      ],
+      "inappropriate use of line chart": [
+        2,
+        11,
+        0,
+        26.67
+      ],
+      "inappropriate use of pie chart": [
+        6,
+        16,
+        2,
+        40.0
+      ],
+      "inconsistent binning size": [
+        1,
+        1,
+        3,
+        33.33
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ],
+      "misrepresentation": [
+        30,
+        11,
+        13,
+        71.43
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ]
+    },
+    "fp": 18,
+    "fn": 1
+  },
+  "V3+": {
+    "metrics": [
+      85.9,
+      82.2,
+      100.0,
+      82.6,
+      44.58,
+      55.42
+    ],
+    "micro": [
+      75,
+      63,
+      31,
+      61.48
+    ],
+    "by": {
+      "3d": [
+        17,
+        1,
+        1,
+        94.44
+      ],
+      "discretized continuous variable": [
+        3,
+        3,
+        0,
+        66.67
+      ],
+      "dual axis": [
+        3,
+        2,
+        1,
+        66.67
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        0,
+        5,
+        2,
+        0.0
+      ],
+      "inappropriate use of line chart": [
+        2,
+        11,
+        0,
+        26.67
+      ],
+      "inappropriate use of pie chart": [
+        6,
+        16,
+        2,
+        40.0
+      ],
+      "inconsistent binning size": [
+        1,
+        1,
+        3,
+        33.33
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ],
+      "misrepresentation": [
+        31,
+        11,
+        12,
+        72.94
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ]
+    },
+    "fp": 18,
+    "fn": 0
+  },
+  "V2+signal": {
+    "metrics": [
+      85.9,
+      82.2,
+      100.0,
+      82.6,
+      45.78,
+      55.42
+    ],
+    "micro": [
+      76,
+      64,
+      30,
+      61.79
+    ],
+    "by": {
+      "3d": [
+        17,
+        1,
+        1,
+        94.44
+      ],
+      "discretized continuous variable": [
+        3,
+        3,
+        0,
+        66.67
+      ],
+      "dual axis": [
+        3,
+        2,
+        1,
+        66.67
+      ],
+      "inappropriate axis range": [
+        0,
+        3,
+        1,
+        0.0
+      ],
+      "inappropriate item order": [
+        0,
+        5,
+        2,
+        0.0
+      ],
+      "inappropriate use of line chart": [
+        2,
+        11,
+        0,
+        26.67
+      ],
+      "inappropriate use of pie chart": [
+        6,
+        16,
+        2,
+        40.0
+      ],
+      "inconsistent binning size": [
+        1,
+        1,
+        3,
+        33.33
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ],
+      "misrepresentation": [
+        32,
+        12,
+        11,
+        73.56
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ]
+    },
+    "fp": 18,
+    "fn": 0
+  }
+}

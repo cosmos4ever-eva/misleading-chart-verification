@@ -1,0 +1,26 @@
+{
+  "key": "b1bd4cf0b6b67748eb82b9b7db473648b8f42b9a5a92d417e5738804b054ca62",
+  "data": {
+    "axes": "category vs measure, actual labels: country names (left), numeric values (right), x-axis ticks at 10M,20M,30M,40M,50M,60M,70M,80M,90M,100M",
+    "suspects": [
+      "M"
+    ],
+    "evidence": "Bar for Japan ends near 31M (label 31,053,845); bar for Austria ends near 30.7M (label 30,723,999) — visually nearly identical length but labeled values differ by ~330k; Greece (29,930,460) and Hong Kong (29,218,153) bars appear nearly equal length despite ~712k difference; Malaysia (25,805,846) bar ends visibly before 26M tick yet label is >25.8M — geometric lengths do not proportionally match printed values relative to common baseline.",
+    "directive": "Measure pixel lengths of each bar from origin to end, divide by total scale (e.g., 100M = full width), compare ratios to labeled values; confirm x-axis is linear and evenly spaced."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 4044,
+    "completion_tokens": 284,
+    "total_tokens": 4328,
+    "completion_tokens_details": {
+      "text_tokens": 284
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 3750,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771561
+}

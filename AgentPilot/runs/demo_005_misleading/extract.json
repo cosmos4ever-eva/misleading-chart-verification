@@ -1,0 +1,34 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "January",
+        445
+      ],
+      [
+        "February",
+        385
+      ],
+      [
+        "March",
+        260
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Bar heights estimated from the 0–500 y-axis; the dashed Average line is at about 445, and January's bar appears to meet it."
+  },
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 59,
+    "total_tokens": 905,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 846
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the river-discharge dashboard for the monthly monitoring cycle and assign January to the handling route that fits its discharge position relative to the monthly average level. Base the routing decision on the reported monthly discharge figures shown in the dashboard when determining January's position relative to the monthly average benchmark.",
+  "elapsed": 1.66,
+  "attempt": 1
+}

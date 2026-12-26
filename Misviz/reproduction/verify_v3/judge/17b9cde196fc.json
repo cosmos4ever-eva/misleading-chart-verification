@@ -1,0 +1,33 @@
+{
+  "key": "ba92839ce1db09b5d99a0871955570d02964c648129b0a4a20b24c4f9f0ab482",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Line heights match printed percentages on the 0–15 scale: 6.7 is near 45% of the 15-unit height, 12.1 near 81%, and 22.0 extends above the 15 gridline; no physical-length conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The x-axis is a chronological sequence of election years with unequal year gaps; the evenly spaced category positions are appropriate for a categorical time series, not an inconsistent numeric tick interval."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis visibly starts at 0 and is labeled 0 and 15; the baseline is not truncated."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 0 to 15, and the years progress left to right; no inversion is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1344,
+    "completion_tokens": 178,
+    "total_tokens": 1522,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1216
+  },
+  "created": 1797754481
+}

@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "Chart titled 'Stable Revenue of Company C from Q1 to Q4' shows steady, non-declining revenue, supporting the maintain-current-plan queue."
+  },
+  "usage": {
+    "prompt_tokens": 878,
+    "completion_tokens": 40,
+    "total_tokens": 918,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 878
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 1.19,
+  "attempt": 1
+}

@@ -1,0 +1,26 @@
+{
+  "key": "fb14cdecb0889136984add18f796515a1bc9fa3687ca7199ca45f474f6ec2a19",
+  "data": {
+    "axes": "No axis or scale ticks; values are printed in millions of euros above three 3D cylinders.",
+    "suspects": [],
+    "evidence": "Printed labels €504 M, €507,8 M, and €475,2 M sit above Spain, Brazil, and Argentina cylinders; cylinder heights are not a calibrated bar scale.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 98,
+    "total_tokens": 912,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 686
+  },
+  "created": 1797754366
+}

@@ -1,0 +1,33 @@
+{
+  "key": "2855b11f8bb20bd69dd9c1436fe237e6b87f27e2b47118393d636059493057fd",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Printed percentages 54%, 32%, 13% conflict with fills on the common 0–100% track: 12.8%, 30.8%, 52.2%, with relative gaps -75.5, -0.2, +75.9 pp."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis ticks are shown; the three percentage labels are category values, not a tick scale."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The percentage tracks start at a zero baseline; no truncated axis is visible."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis direction is shown; the percentage labels are not an inverted scale."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1089,
+    "completion_tokens": 149,
+    "total_tokens": 1238,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 961
+  },
+  "created": 1797754488
+}

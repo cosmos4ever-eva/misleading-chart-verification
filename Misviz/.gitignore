@@ -1,0 +1,4 @@
+/img/
+/pilot/images/
+*.log
+__pycache__/

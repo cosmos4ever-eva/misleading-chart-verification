@@ -1,0 +1,33 @@
+{
+  "key": "528054e5ea110a5ec7cc0d9a08af17239808764003ca82db7cbc3d96d2abadcd",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "The white top boundary is a continuous line connecting the unordered year categories 2012, 2013, 2017 and 2018, with no 2014–2016 marks; the years are also placed along the sloping boundary rather than on a horizontal time axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year labels appear in chronological order: 2012, 2013, 2017, 2018."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No value-axis ticks are visible; the printed values are annotations, not axis ticks, so a tick-spacing conflict cannot be confirmed."
+    },
+    "M": {
+      "status": "absent",
+      "why": "The printed values decrease as the top boundary descends (54 121, 53 969, 52 492, 52 041), consistent with the geometry; no magnitude-label inconsistency is evident."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1356,
+    "completion_tokens": 189,
+    "total_tokens": 1545,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1100
+  },
+  "created": 1797754020
+}

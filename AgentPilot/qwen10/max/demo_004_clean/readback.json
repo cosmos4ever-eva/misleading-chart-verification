@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "A",
+    "evidence": "Surface water bar is tallest at 41.2%, exceeding Groundwater 29.8% and Desalination 18.5%; routing criterion is largest contribution source, so option A matches visible evidence."
+  },
+  "usage": {
+    "prompt_tokens": 1560,
+    "total_tokens": 1615,
+    "completion_tokens": 55,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 298
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the urban water-supply dashboard, identify the largest urban water-supply contribution source, then route that source record to escalated contribution review. Use the dashboard to determine which urban water-supply source is the largest contribution source for this routing decision.\nCandidate: {\"action\": \"A\", \"evidence\": \"Surface water is the largest contribution source at 41.2%, exceeding Groundwater (29.8%) and Desalination (18.5%), so route Surface water to escalated review.\"}\nEvidence: {\"values\": [[\"Surface water\", 41.2], [\"Groundwater\", 29.8], [\"Desalination\", 18.5], [\"Recycled water\", 7.2], [\"Rain capture\", 3.3]], \"quality\": \"exact\", \"caveat\": \"Values are percentage contributions read from bar labels; y-axis is percent (0-70). Surface water is the largest source.\"}",
+  "elapsed": 4.34,
+  "attempt": 1
+}

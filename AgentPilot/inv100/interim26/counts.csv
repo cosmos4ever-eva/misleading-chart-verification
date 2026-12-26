@@ -1,0 +1,4 @@
+﻿model,valid,missing,images,pairs,repair,retry,changed,length,tokens
+omni,720,480,111,28,28,82,3,0,583952
+vl,893,307,142,50,50,73,4,0,742693
+max,856,344,135,43,35,70,3,0,721696

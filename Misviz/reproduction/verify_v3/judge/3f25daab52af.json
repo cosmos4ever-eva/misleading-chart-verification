@@ -1,0 +1,33 @@
+{
+  "key": "9b86b60ee6d404134c3fe02f3ceffc44fb57db0b64da9923d2201828ec4512f3",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Line positions match the printed percentage scale: e.g. 2005 at 18.8, 2010 purple peak at 26.8, and 2012 orange peak at 21.8, with no length/value conflict."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks 18,20,22,24,26,28 are evenly spaced at about 158 px per 2 points; x-axis years are evenly spaced at about 85 px per year."
+    },
+    "L": {
+      "status": "absent",
+      "why": "The vertical axis starts at 18%, but the plotted values are percentages and the axis is explicitly labeled from 18 to 28; no truncated-baseline exaggeration is evident."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical scale increases upward from 18 to 28 and the horizontal years increase left to right, matching conventional orientation."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1071,
+    "completion_tokens": 191,
+    "total_tokens": 1262,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 943
+  },
+  "created": 1797754484
+}

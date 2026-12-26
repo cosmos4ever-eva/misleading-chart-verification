@@ -1,0 +1,70 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "2012",
+        1000
+      ],
+      [
+        "2013",
+        1050
+      ],
+      [
+        "2014",
+        1450
+      ],
+      [
+        "2015",
+        1150
+      ],
+      [
+        "2016",
+        1350
+      ],
+      [
+        "2017",
+        1500
+      ],
+      [
+        "2018",
+        2150
+      ],
+      [
+        "2019",
+        2100
+      ],
+      [
+        "2020",
+        2080
+      ],
+      [
+        "2021",
+        2800
+      ],
+      [
+        "2022",
+        3180
+      ],
+      [
+        "2023",
+        2900
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Point values estimated from a 0–3200 y-axis with 800-unit gridlines; no data labels are shown."
+  },
+  "usage": {
+    "prompt_tokens": 785,
+    "completion_tokens": 122,
+    "total_tokens": 907,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 785
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.",
+  "elapsed": 1.68,
+  "attempt": 1
+}

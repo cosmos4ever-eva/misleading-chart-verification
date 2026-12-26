@@ -1,0 +1,58 @@
+{
+  "id": "3e68409b05d7",
+  "key": "7575a835353059135a2a7772edeb179c7f71334f1195984d059ca31c29d20704",
+  "before": [
+    "inappropriate use of line chart"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "stacked area chart",
+        "ticks": [
+          "Aug 13, 17",
+          "Aug 27, 17",
+          "Sep 10, 17",
+          "Sep 24, 17",
+          "Oct 8, 17",
+          "Oct 22, 17",
+          "Nov 5, 17",
+          "Nov 19, 17",
+          "Dec 3, 17",
+          "Dec 17, 17",
+          "Dec 31, 17",
+          "Jan 14, 18",
+          "Jan 28, 18",
+          "Feb 11, 18",
+          "Feb 25, 18",
+          "Mar 11, 18",
+          "Mar 25, 18",
+          "Apr 8, 18",
+          "Apr 22, 18",
+          "May 6, 18"
+        ],
+        "positions": [],
+        "line": "ordered_x",
+        "order": "monotone",
+        "evidence": "The x-axis is labeled 'Week of Average Values' and its date ticks progress chronologically from Aug 13, 17 through May 6, 18. The stacked colored bands connect successive weekly values in that order, with labeled breaks and semester markers aligned to the timeline.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 980,
+        "completion_tokens": 232,
+        "total_tokens": 1212,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 980
+      },
+      "model": "deepseek-flash",
+      "created": 1797753448
+    }
+  ],
+  "sequence": "unavailable",
+  "removed": [],
+  "after": [
+    "inappropriate use of line chart"
+  ]
+}

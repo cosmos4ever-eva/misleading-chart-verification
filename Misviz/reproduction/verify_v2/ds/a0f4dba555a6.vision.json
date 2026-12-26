@@ -1,0 +1,21 @@
+{
+  "key": "f339c939fe9bd77e9e2c2cf4135b8dd5d45676a201e192cea2eb38e806c557d7",
+  "data": {
+    "axes": "Net Worth (category) vs % of Assets (measure)",
+    "suspects": [],
+    "evidence": "Net Worth categories are ordered $10k, $100K, $1M, $10M, $100M, $1B+; nominal categories need no sorting. The value axis has evenly spaced 0%, 20%, 40%, 60%, 80%, 100% ticks. Stacked bars share a 0% baseline and reach 100%; no printed segment values conflict with geometry. No connecting line or vertical time encoding is visible.",
+    "directive": "No numerical confirmation needed; no listed risk is evident."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 134,
+    "total_tokens": 1009,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 747
+  },
+  "created": 1797754014
+}

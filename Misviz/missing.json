@@ -1,0 +1,578 @@
+[
+ {
+  "image_path": "img/3boekg_truncated axis.png",
+  "misleader": [
+   "truncated axis"
+  ],
+  "chart_type": [
+   "line chart",
+   "scatter plot"
+  ],
+  "image_url": "https://thelittledataset.files.wordpress.com/2015/06/pix11.png",
+  "wayback_image_url": "https://web.archive.org/web/20240928121915/https://thelittledataset.files.wordpress.com/2015/06/pix11.png",
+  "split": "val",
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 57,
+    "y": 918,
+    "width": 47,
+    "height": 41
+   }
+  ],
+  "domain": "thelittledataset.files.wordpress.com",
+  "id": "3a0f182a68e4",
+  "available": false,
+  "downloads": {
+   "direct": "404",
+   "archive": "404",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/4pp4ua_inappropriate use of line chart_inconsistent tick intervals.png",
+  "misleader": [
+   "inconsistent tick intervals",
+   "inappropriate use of line chart"
+  ],
+  "chart_type": [
+   "line chart"
+  ],
+  "image_url": "http://media.vocativ.com/photos/2016/06/2016_06_24-BrexitTexit-JS-R32888441789.png",
+  "wayback_image_url": "https://web.archive.org/web/20240513090609/http://media.vocativ.com/photos/2016/06/2016_06_24-BrexitTexit-JS-R32888441789.png",
+  "split": "test",
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 45,
+    "y": 658,
+    "width": 123,
+    "height": 264
+   }
+  ],
+  "domain": "media.vocativ.com",
+  "id": "41c9d4fc24f1",
+  "available": false,
+  "downloads": {
+   "direct": "403",
+   "archive": "403",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/4q4rhc_inappropriate use of line chart_dual axis.png",
+  "misleader": [
+   "dual axis",
+   "inappropriate use of line chart"
+  ],
+  "chart_type": [
+   "bar chart",
+   "line chart"
+  ],
+  "image_url": "http://i.imgur.com/LKzT9WS.jpg",
+  "wayback_image_url": "https://web.archive.org/web/20231001152800/http://i.imgur.com/LKzT9WS.jpg",
+  "split": "test",
+  "bbox": [
+   {
+    "name": "rect",
+    "x": 6,
+    "y": 34,
+    "width": 83,
+    "height": 450
+   },
+   {
+    "name": "rect",
+    "x": 1029,
+    "y": 27,
+    "width": 47,
+    "height": 475
+   }
+  ],
+  "domain": "i.imgur.com",
+  "id": "811f2e430ea1",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/fals1a_misrepresentation.png",
+  "misleader": [
+   "misrepresentation"
+  ],
+  "chart_type": [
+   "bar chart"
+  ],
+  "image_url": "https://imgur.com/3GQc9JM.jpg",
+  "wayback_image_url": "https://web.archive.org/web/20250620094724/https://imgur.com/3GQc9JM",
+  "split": "test",
+  "bbox": [],
+  "domain": "imgur.com",
+  "id": "a06f88bb725e",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/10hiat.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/sAbm3.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20241006211348/https://i.imgur.com/sAbm3.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "4c5260bba1ff",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/12o66v.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/2zgif.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20241009133123/https://i.imgur.com/2zgif.png",
+  "split": "val",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "5c4823251543",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/1wr1w2.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/XGFxi7K.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240923040441/https://i.imgur.com/XGFxi7K.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "b0eaf4deb0ec",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/298gxu.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/4PGpEGp.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240520211234/https://i.imgur.com/4PGpEGp.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "3fab893744bb",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/2igzx0.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/KrM0bcC.png",
+  "chart_type": [
+   "map"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240928173831/https://i.imgur.com/KrM0bcC.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "01c3c0e7ae96",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/2jluid.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/JhajSXX.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240314004722/https://i.imgur.com/JhajSXX.png",
+  "split": "dev",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "0fc4c40f0af3",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/2kgnuc.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/ZaGz45K.png",
+  "chart_type": [
+   "pie chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20230616060357/http://i.imgur.com/ZaGz45K.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "d0afd59d810d",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/2xkyow.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/KYx7Sgk.png",
+  "chart_type": [
+   "map"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240121120638/http://i.imgur.com/KYx7Sgk.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "732214ca6256",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/32q4fk.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/y0wErLS.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20241018061718/http://i.imgur.com/y0wErLS.png",
+  "split": "val",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "e12e44e0cfac",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/3kko1s.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/DZFHGZN.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240414191631/https://i.imgur.com/DZFHGZN.png",
+  "split": "dev",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "70dd64e237b0",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "UnidentifiedImageError"
+  }
+ },
+ {
+  "image_path": "img/43twht.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/958QjeG.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20241018010209/http://i.imgur.com/958QjeG.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "df1793202cc7",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/53g27h.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/oNt6c6a.jpg",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20230930162256/http://i.imgur.com/oNt6c6a.jpg",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "e28724fd72d0",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/5oanki.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/Wh2eWOp.png",
+  "chart_type": [
+   "scatter plot"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527030838/http://i.imgur.com/Wh2eWOp.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "54fb1029e4ca",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/5p1sd4.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/unKB9N9.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031249/http://i.imgur.com/unKB9N9.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "4175c4ade63d",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/5rrpim.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/BD755jm.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031551/http://i.imgur.com/BD755jm.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "39721a8fa7a5",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/5xbg2u.png",
+  "misleader": [],
+  "image_url": "http://i.imgur.com/OUq5WRS.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240811152012/https://i.imgur.com/OUq5WRS.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "4ea1861baa7f",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/5ztclc.png",
+  "misleader": [],
+  "image_url": "https://i.gyazo.com/cdf875fb4d27be2405df4869483f9e6a.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20221210201838/https://i.gyazo.com/cdf875fb4d27be2405df4869483f9e6a.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.gyazo.com",
+  "id": "64fc978dfb00",
+  "available": false,
+  "downloads": {
+   "direct": "503",
+   "archive": "UnidentifiedImageError",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/74w1ij.png",
+  "misleader": [],
+  "image_url": "https://i.redd.it/t1jmcnhzufqz.png",
+  "chart_type": [
+   "line chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240512101600/https://i.redd.it/t1jmcnhzufqz.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.redd.it",
+  "id": "da462c59c8e3",
+  "available": false,
+  "downloads": {
+   "direct": "404",
+   "archive": "UnidentifiedImageError",
+   "raw": "UnidentifiedImageError"
+  }
+ },
+ {
+  "image_path": "img/7wip45.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/Li4KOtG.png",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031600/https://i.imgur.com/Li4KOtG.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "801b94ada26e",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/7ywqo6.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/JHEZ80U.png",
+  "chart_type": [
+   "map",
+   "scatter plot"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031832/https://i.imgur.com/JHEZ80U.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "e0efa0309c5b",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/81fv5p.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/EhPSI9e.png",
+  "chart_type": [
+   "line chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031804/https://i.imgur.com/EhPSI9e.png",
+  "split": "dev",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "3030a296d6ac",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "429"
+  }
+ },
+ {
+  "image_path": "img/82wdpk.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/4fhbw2a.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031534/https://i.imgur.com/4fhbw2a.png",
+  "split": "val",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "150af1b2b6bb",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/89tcd8.png",
+  "misleader": [],
+  "image_url": "https://i.imgur.com/kBMIroO.png",
+  "chart_type": [
+   "other"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20240527031604/https://i.imgur.com/kBMIroO.png",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.imgur.com",
+  "id": "3b6fa5c257d6",
+  "available": false,
+  "downloads": {
+   "direct": "429",
+   "archive": "429",
+   "raw": "SSLError"
+  }
+ },
+ {
+  "image_path": "img/gzp34s.png",
+  "misleader": [],
+  "image_url": "https://i.redd.it/2uhoiwdriw351.jpg",
+  "chart_type": [
+   "bar chart"
+  ],
+  "wayback_image_url": "https://web.archive.org/web/20241115020507/https://i.redd.it/2uhoiwdriw351.jpg",
+  "split": "test",
+  "bbox": [],
+  "domain": "i.redd.it",
+  "id": "0189a0dd3d08",
+  "available": false,
+  "downloads": {
+   "direct": "404",
+   "archive": "404",
+   "raw": "SSLError"
+  }
+ }
+]

@@ -1,0 +1,97 @@
+{
+  "key": "0a7ef29e1d83e30def510235a23d99162100a039906908216b2dce966117fa53",
+  "data": {
+    "axes": "Top percent scale 0-100%; bottom numeric scale 0-160; mixed units by metric",
+    "suspects": [],
+    "evidence": "Printed values beside each horizontal bar; bar lengths follow bottom numeric scale, not top percent scale",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        1.72,
+        0,
+        0,
+        1.72,
+        null
+      ],
+      [
+        15.96,
+        0,
+        0,
+        15.96,
+        null
+      ],
+      [
+        24.2,
+        0,
+        0,
+        24.2,
+        null
+      ],
+      [
+        155,
+        0,
+        0,
+        155,
+        null
+      ],
+      [
+        84,
+        0,
+        0,
+        84,
+        null
+      ],
+      [
+        4.99,
+        0,
+        0,
+        4.99,
+        null
+      ],
+      [
+        3.83,
+        0,
+        0,
+        3.83,
+        null
+      ],
+      [
+        3.13,
+        0,
+        0,
+        3.13,
+        null
+      ],
+      [
+        5.56,
+        0,
+        0,
+        5.56,
+        null
+      ],
+      [
+        58.75,
+        0,
+        0,
+        58.75,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 201,
+    "total_tokens": 669,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 340
+  },
+  "created": 1797754373
+}

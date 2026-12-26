@@ -1,0 +1,62 @@
+{
+  "key": "9e95c31d19591a26dbb912edfef761ff7bc32912dfc91d304b0dba46dcba9a0d",
+  "data": {
+    "axes": "Percent of U.S. workforce; labeled 5% to 40%",
+    "suspects": [],
+    "evidence": "Red fill lengths against white tracks encode printed percentages",
+    "directive": "axis check",
+    "direction": "h",
+    "track": true,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        40,
+        590,
+        530,
+        650,
+        650
+      ],
+      [
+        27,
+        590,
+        530,
+        611,
+        650
+      ],
+      [
+        18,
+        590,
+        530,
+        584,
+        650
+      ],
+      [
+        10,
+        590,
+        530,
+        560,
+        650
+      ],
+      [
+        5,
+        590,
+        530,
+        545,
+        650
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 510,
+    "completion_tokens": 115,
+    "total_tokens": 625,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 382
+  },
+  "created": 1797754393
+}

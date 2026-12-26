@@ -1,0 +1,24 @@
+{
+  "key": "ae2f3b14694afc868274eb940efc3fec71069684af075aa52428720a65a50aef",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "L",
+      "O"
+    ],
+    "evidence": "L: blue and orange lines connect year categories 1935, 1959, 1961, 1967, 1983, 1999, 2003, 2010, 2018 at equal horizontal spacing despite unequal time gaps. O: the year axis is not chronological; 1959 precedes 1961, but 1967 precedes 1983, 1999, 2003, 2010, 2018, and the labels are not sorted by date. T: y-axis ticks 0%–100% are evenly spaced and match the linear scale. M: point labels align with the plotted heights, e.g. 50% at the 50% gridline and 89% near 90%.",
+    "directive": "Confirm whether the year axis is intended as an ordered time scale or a categorical sequence, and whether the connecting lines are intended to imply time trends."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2225,
+    "completion_tokens": 213,
+    "total_tokens": 2438,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2097
+  },
+  "created": 1797754005
+}

@@ -1,0 +1,33 @@
+{
+  "key": "6d548ee8a2a4e5dfeae65f7f385dbc307bcd99264ee4efb5df1884345e39c74a",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Four separate vertical bars for nominal countries; no line connects categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Category axis lists nominal countries Canada, United States, United Kingdom, China; no naturally ordered categorical sequence is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual horizontal gridlines are evenly spaced at 500, 1000, 1500, 2000, 2500, and 3000, matching their linear value gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights relative to the common baseline match printed values: 2555 just above 2500, 1825 between 1500 and 2000, 1095 just above 1000, and 15 near zero."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1337,
+    "completion_tokens": 167,
+    "total_tokens": 1504,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1081
+  },
+  "created": 1797754034
+}

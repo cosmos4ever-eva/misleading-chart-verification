@@ -1,0 +1,27 @@
+{
+  "key": "58a11570a12d86f93aecc8dc2ac78777d23fd75ba38268a307296d81d36af3d7",
+  "data": {
+    "axes": "category vs measure, actual labels: x=Obese + time ranges (1960-1962, ..., Projected 2030), y=prevalence % (10–50)",
+    "suspects": [
+      "O",
+      "T"
+    ],
+    "evidence": "O: x-axis categories are time ranges but not in natural chronological order—'Obese' appears first, then '1960-1962', ..., 'Projected 2030'; 'Obese' is a nominal label placed before temporal categories, violating natural ordering of time. T: tick marks at y=10,20,30,40,50 are evenly spaced; however, data point 10.7 sits visibly below the 10 tick line (should be above 10), and 50 sits exactly on the 50 tick—geometric gap from 10 to 20 is ~1 grid unit, but 10.7 to 20.5 spans ~1.0 grid units while value difference is 9.8, suggesting inconsistent scaling; need to verify exact y-tick positions and pixel distances.",
+    "directive": "Confirm y-axis tick positions (pixel coordinates) and compute pixel-per-unit ratio; verify x-axis category sequence excludes 'Obese' as a misplaced nominal label before temporal series."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 299,
+    "total_tokens": 1412,
+    "completion_tokens_details": {
+      "text_tokens": 299
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 819,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771630
+}

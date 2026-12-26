@@ -1,0 +1,16 @@
+{
+  "mean": 365,
+  "maximum": [
+    "January",
+    450
+  ],
+  "first": [
+    "January",
+    450
+  ],
+  "last": [
+    "March",
+    260
+  ],
+  "last_minus_first": -190
+}

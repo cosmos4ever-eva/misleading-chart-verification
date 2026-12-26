@@ -1,0 +1,26 @@
+{
+  "key": "85a8176cea6d4190facd80f10fc5375ef78ad8fae8b94579f163ae8e3b618b5b",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis (YEARS) shows 1935, 1959, 1961, 1967, 1983, 1999, 2003, 2010, 2018 — all dates are in ascending order; no scrambling. L: line connects ordered time points vertically encoded as years on x-axis — valid. T: tick marks at 0%, 10%, ..., 100% are evenly spaced; values (e.g., 50% at ~50% height, 89% near 90% line) align with linear scale — no conflict. M: point labels (e.g., 50%, 32%, 68%) match vertical positions relative to baseline (0%); orange and blue lines show proportional lengths matching labeled percentages — no magnitude inconsistency. O: none observed — years are correctly ordered; nominal categories not present.",
+    "directive": "No numerical confirmation needed; all four risks ruled out by visible evidence."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 3380,
+    "completion_tokens": 253,
+    "total_tokens": 3633,
+    "completion_tokens_details": {
+      "text_tokens": 253
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 3086,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797771619
+}

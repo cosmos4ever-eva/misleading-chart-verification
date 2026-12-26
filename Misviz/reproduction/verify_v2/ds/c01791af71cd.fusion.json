@@ -1,0 +1,33 @@
+{
+  "key": "45c860383b7de2116beb644dda3178cafd50e9d30dba5be91865a4ba283f76e9",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Vertical bars from a common baseline; no line connects categories and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Category axis follows chronological order: Before September, September, October, November, First 2 Weeks of December, Last 2 Weeks of December."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Y-axis ticks run 0–50 in even steps of 2 with uniform physical spacing; no tick-gap conflict."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match printed values against the linear 0–50 axis, e.g. Men 43.3% reaches about 43.3, Women 39.9% about 39.9, and 2.4% about 2.4."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1405,
+    "completion_tokens": 166,
+    "total_tokens": 1571,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1149
+  },
+  "created": 1797754022
+}

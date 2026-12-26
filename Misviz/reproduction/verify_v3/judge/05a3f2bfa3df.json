@@ -1,0 +1,33 @@
+{
+  "key": "36c98d9eadd3cceed6c571ced110fbfa435c24d2d8cf3fca262b9af82d962083",
+  "data": {
+    "M": {
+      "status": "high",
+      "why": "Bar lengths are not proportional to printed percentages: 61% is 765 px while 55% is 557 px, and 38% is 191 px versus 36% at 174 px; scaled to 100, 55% is 17.4 pp short and 38% is 37.3 pp short."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric axis or tick marks are shown; the bars are directly labeled with percentages."
+    },
+    "L": {
+      "status": "absent",
+      "why": "No visible numeric axis or nonzero baseline is shown; bars start at a common left edge."
+    },
+    "O": {
+      "status": "absent",
+      "why": "No numeric axis is shown, and the bars decrease in length with decreasing printed percentages."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1863,
+    "completion_tokens": 161,
+    "total_tokens": 2024,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1735
+  },
+  "created": 1797754476
+}

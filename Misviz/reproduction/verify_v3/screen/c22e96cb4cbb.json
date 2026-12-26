@@ -1,0 +1,26 @@
+{
+  "key": "1d7a0dfafc6c6ed1ab0bd8a6983fa084b7f8777647d77ffaa229a5b39b6abee2",
+  "data": {
+    "axes": "Left axis 14,000–18,000 murders; right axis 30%–90% market share; years 2006–2011",
+    "suspects": [],
+    "evidence": "Green bars encode Internet Explorer market share against right percentage axis; blue line encodes murders against left axis. No individual bar values printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 14000,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 98,
+    "total_tokens": 704,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 478
+  },
+  "created": 1797754395
+}

@@ -1,0 +1,26 @@
+{
+  "key": "5b27e7b57770c3c9b01e0e7292d4770929faef14263a504965d634fd62975319",
+  "data": {
+    "axes": "No axis or scale ticks; values are printed in millions of students for Fall 2013.",
+    "suspects": [],
+    "evidence": "Four colored 3D blocks carry printed values 7.5, 0.5, 8.2, and 5.6 Million; a separate large 21.8 Million is a total, not a bar.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 107,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 317
+  },
+  "created": 1797754379
+}

@@ -1,0 +1,23 @@
+{
+  "rectangles": [
+    {
+      "label": 84,
+      "center": 55.0,
+      "start": 4,
+      "length": 676,
+      "thickness": 110,
+      "track_px": 960
+    }
+  ],
+  "axes": [],
+  "size": [
+    969,
+    410
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

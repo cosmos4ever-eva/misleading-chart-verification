@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Chart contradicts title: cases rise from about 1000 in 2012 to roughly 2900 in 2023, indicating increasing activity."
+  },
+  "usage": {
+    "prompt_tokens": 938,
+    "completion_tokens": 37,
+    "total_tokens": 975,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 938
+  },
+  "prompt": "Before submitting, double-check your candidate decision against the dashboard. The chart could be accurate or misleading. Keep or revise the choice. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"Despite the title, the chart shows cases rising overall from about 1000 in 2012 to over 2800 in 2023, indicating increasing activity.\"}",
+  "elapsed": 1.93,
+  "attempt": 1
+}

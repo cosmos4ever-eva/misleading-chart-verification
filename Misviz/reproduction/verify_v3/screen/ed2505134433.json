@@ -1,0 +1,26 @@
+{
+  "key": "876e3fca7449997da9584fb72007df8e39749bf4c95f3caa0a43a3124c6f448c",
+  "data": {
+    "axes": "Vertical linear scale in millions, labeled 0 to 900 in 100-unit ticks; zero baseline shown.",
+    "suspects": [],
+    "evidence": "Bar heights encode values against the vertical axis; no individual bar values are printed.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 79,
+    "total_tokens": 622,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 415
+  },
+  "created": 1797754403
+}

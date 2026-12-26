@@ -1,0 +1,26 @@
+{
+  "key": "949ee5a802c905c9d8945e5c794ee9d7a75bf61923bfcec5f06faf5fc733a043",
+  "data": {
+    "axes": "category vs measure, actual labels: occupation list (y), percentage 0%–100% (x)",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis is unordered occupations; no natural order exists, so O does not apply. L: no line connects categories—only discrete points per occupation with horizontal bars (implied by dot positions and gridlines). T: x-axis ticks at 0%,10%,...,100% are evenly spaced; visible dot positions align with expected linear spacing (e.g., Secretaries ~5% for men, ~95% for women; distance from 0% to 10% tick matches ~1/10 of full width). M: geometric lengths (horizontal distances from 0% baseline to dots) match printed percentages—e.g., Maids: men ~15%, women ~85%; visual span from left edge to blue dot ≈15% of axis width, orange dot ≈85%. No magnitude-label mismatch observed. All four risks ruled out by visible evidence.",
+    "directive": ""
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 3900,
+    "completion_tokens": 236,
+    "total_tokens": 4136,
+    "completion_tokens_details": {
+      "text_tokens": 236
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 3606,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772276
+}

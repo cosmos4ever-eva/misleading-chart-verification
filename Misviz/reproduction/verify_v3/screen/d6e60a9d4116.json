@@ -1,0 +1,26 @@
+{
+  "key": "5aa2f054b393f69a0248c8a921262476a6a83c80807ba6b3f509884ece83ad2a",
+  "data": {
+    "axes": "x AGE 20-40; y SALARY 0-35,000,000 linear",
+    "suspects": [],
+    "evidence": "scatter points only; no bars or progress tracks",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 996,
+    "completion_tokens": 70,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 868
+  },
+  "created": 1797754398
+}

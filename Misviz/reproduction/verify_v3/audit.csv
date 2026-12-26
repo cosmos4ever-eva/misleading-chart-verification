@@ -1,0 +1,129 @@
+﻿ID,官方,V2,V3,V3+,匹配柱数,数值序列数,比例异常,规则触发,标注与柱长及整条像素,DeepSeek比例依据
+013d2368ff6f,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+05917fc7f230,truncated axis,truncated axis,truncated axis,truncated axis,0,2,False,False,[],"The 265,000, 432,000 and 475,000 labels align with the plotted start and end levels on the 200,000–500,000 scale; no clear length/value conflict."
+05a3f2bfa3df,truncated axis,truncated axis,"misrepresentation,truncated axis","misrepresentation,truncated axis",10,0,True,False,"[(61, 765, None), (55, 557, None), (53, 526, None), (52, 508, None), (48, 407, None), (47, 396, None), (46, 383, None), (46, 383, None), (38, 191, None), (36, 174, None)]","Bar lengths are not proportional to printed percentages: 61% is 765 px while 55% is 557 px, and 38% is 191 px versus 36% at 174 px; scaled to 100, 55% is 17.4 pp short and 38% is 37.3 pp short."
+080dae59eb4b,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+09618e96fcef,3d,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,1,False,False,[],"Three separate infographic percentages (84%, 76%, 20%) are shown with decorative pie-like icons; no shared 0-100 track or comparable bar lengths to conflict with printed values."
+09c579c225ff,inconsistent binning size,"inappropriate use of line chart,inconsistent binning size","inappropriate use of line chart,inconsistent binning size","inappropriate use of line chart,inconsistent binning size",7,0,False,False,"[(0.4, 17, None), (0.8, 30, None), (0.8, 29, None), (0.9, 35, None), (1.5, 56, None), (2.3, 76, None), (6.4, 75, None)]","The 6.4 million bar is about 75 px tall, nearly the same as the 2.3 million bar at 76 px, while the 0–6 axis implies 6.4 should be roughly 2.8 times taller; the 6.4 bar is also visibly truncated at the top."
+09fde12725fc,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],
+0ad1d8645803,no misleader,"inappropriate axis range,truncated axis","inappropriate axis range,truncated axis","inappropriate axis range,truncated axis",2,2,True,False,"[(1.85, 43, None), (4.8, 81, None)]","Bar heights match printed values on a zero-based $2B/$4B scale: e.g. $1.85B vs $4.80B gives 43/81 px ≈ 0.53, close to 1.85/4.80 ≈ 0.39 after accounting for the 0 baseline; no clear exaggeration."
+0c1f044a6bed,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,0,False,False,[],
+0c61d7393ea5,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],"Bars align with the 0–3.0% axis; e.g., Weightlifting reaches about 2.65% and Modern Pentathlon about 0.15%, with no clear length/value conflict."
+0df37a39e102,"3d,misrepresentation",inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+0ed91b5c4e7a,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+12410624334e,no misleader,no misleader,no misleader,no misleader,2,3,False,False,"[(89253845, 1201, None), (82747384, 1114, None)]","Bar lengths match printed values on the 10M–100M linear scale: France 89,253,845 spans about 1201 px and Spain 82,747,384 about 1114 px, consistent with the tick spacing."
+12f0923ec0e2,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+13b5352e0b99,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],
+14f635c5704f,misrepresentation,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+159aff2d7618,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,0,False,False,[],
+15a329a9f2fe,no misleader,no misleader,no misleader,no misleader,0,0,False,False,[],
+16094536b8d8,3d,"3d,inappropriate use of line chart","3d,inappropriate use of line chart","3d,inappropriate use of line chart",0,1,False,False,[],Printed values label the three series; no percentage track or conflicting physical lengths are evident.
+1767f4973ec1,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],Bars start at the zero baseline and lengths align with the linear Submission Count scale; no printed bar values conflict with geometry.
+17b9cde196fc,inconsistent tick intervals,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,1,False,False,[],"Line heights match printed percentages on the 0–15 scale: 6.7 is near 45% of the 15-unit height, 12.1 near 81%, and 22.0 extends above the 15 gridline; no physical-length conflict."
+1905344a2a45,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],
+1af9d874f8f3,no misleader,no misleader,no misleader,no misleader,0,4,False,False,[],
+1bc6a3cab35b,"3d,truncated axis","3d,truncated axis","3d,truncated axis","3d,truncated axis",0,2,False,False,[],Bars align with the $680–$800 scale; no printed values conflict with physical lengths.
+1be5555d2776,no misleader,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,1,False,False,[],
+1c01f380c8e1,inverted axis,inverted axis,inverted axis,inverted axis,0,1,False,False,[],"No conflicting printed values; the 873 and 721 labels align with the inverted 0–1,000 scale."
+1d3efe36f476,inappropriate axis range,dual axis,dual axis,dual axis,0,1,False,False,[],
+214ff70e6601,misrepresentation,truncated axis,"misrepresentation,truncated axis","misrepresentation,truncated axis",6,0,True,False,"[(20.8, 251, None), (19, 214, None), (9.2, 181, None), (8.5, 151, None), (5.2, 119, None), (4.4, 98, None)]","Bar lengths are not proportional to printed values: 9.2m is 181px versus 19m at 214px, while 8.5m is 151px and 5.2m is 119px; 9.2m should be about half of 19m, not 85%."
+267acf8eb331,misrepresentation,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+27e5adb4fbc9,"3d,misrepresentation","3d,inappropriate use of pie chart,misrepresentation","3d,inappropriate use of pie chart,misrepresentation","3d,inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+2a407aeed05a,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+2e47e262ee9a,3d,"3d,inappropriate use of pie chart,misrepresentation","3d,inappropriate use of pie chart,misrepresentation","3d,inappropriate use of pie chart,misrepresentation",1,0,False,False,"[(84, 676, 960)]",
+2ea9db34d4ce,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+2ef55b95e618,"discretized continuous variable,misrepresentation",discretized continuous variable,discretized continuous variable,discretized continuous variable,0,0,False,False,[],
+2fc4493d9133,inappropriate item order,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+34c8f17d3ee0,inconsistent tick intervals,inappropriate axis range,inappropriate axis range,inappropriate axis range,0,0,False,False,[],"Line endpoints align with printed labels on the logarithmic scale: Curitiba 364 sits between 100 and 1000, Foz do Iguaçu 113 just above 100, and Cascavel 73 below 100."
+35c1d4079fa9,misrepresentation,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+3b45d40c9f66,dual axis,"inappropriate axis range,inappropriate use of line chart,inconsistent tick intervals","inappropriate axis range,inappropriate use of line chart,inconsistent tick intervals","inappropriate axis range,inappropriate use of line chart,inconsistent tick intervals",0,2,False,False,[],
+3b69f7d5d593,misrepresentation,no misleader,misrepresentation,misrepresentation,11,1,True,True,"[(0.3, 13, 26), (1, 35, 374), (2, 63, 374), (6, 96, 374), (11, 135, 374), (18, 164, 374), (26, 199, 374), (35, 244, 374), (44, 272, 291), (53, 305, 374), (61, 336, 374)]","Red fills are not proportional to printed percentages on the common 0–100% track: 2018 is 44% but fills about 73% of the bar, 2019 is 53% but fills about 82%, and 2020 is 61% but fills about 90%; 2017 is 35% but fills about 65%."
+3e68409b05d7,no misleader,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,1,False,False,[],
+3f25daab52af,"inconsistent binning size,truncated axis",truncated axis,truncated axis,truncated axis,0,1,False,False,[],"Line positions match the printed percentage scale: e.g. 2005 at 18.8, 2010 purple peak at 26.8, and 2012 orange peak at 21.8, with no length/value conflict."
+412cfdbc1022,inconsistent binning size,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+42b3ffe9ad9a,no misleader,discretized continuous variable,discretized continuous variable,discretized continuous variable,0,2,False,False,[],
+47b07aa554bc,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+480e84148c40,no misleader,inappropriate item order,inappropriate item order,inappropriate item order,5,1,False,False,"[(11.2, 147, None), (32.5, 426, None), (29.0, 380, None), (20.7, 271, None), (6.5, 85, None)]","Bar lengths match printed percentages on a 0–45% scale with a zero baseline: 11.2%, 32.5%, 29.0%, 20.7%, and 6.5% are proportional to 147, 426, 380, 271, and 85 px."
+4d0e11fbdcc8,no misleader,truncated axis,truncated axis,truncated axis,0,2,False,False,[],
+4f15b82f3ca6,dual axis,dual axis,dual axis,dual axis,0,1,False,False,[],
+4fb886fa522f,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+5d635481834c,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+658d3aa45c2d,"discretized continuous variable,inconsistent binning size",discretized continuous variable,discretized continuous variable,discretized continuous variable,0,0,False,False,[],
+67c35806263e,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,0,False,False,[],
+6dd2aa3b23b8,inconsistent tick intervals,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,3,False,False,[],"Both series are plotted on a 0–100% vertical scale; printed values match marker heights (e.g., 89% near 90%, 11% near 10%), and the two series sum to 100% at each year."
+6eadcb8ce190,no misleader,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,0,False,False,[],
+70c13d1c6e3e,misrepresentation,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+767a95f601f4,"inconsistent tick intervals,truncated axis","inappropriate item order,inconsistent binning size,truncated axis","inappropriate item order,inconsistent binning size,truncated axis","inappropriate item order,inconsistent binning size,truncated axis",0,1,False,False,[],"Plotted point heights match printed percentages on the 10-50 linear scale; e.g., 10.7 sits just above 10 and 50 sits at 50."
+788bc7f8539b,no misleader,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+7e873f7dce80,misrepresentation,truncated axis,truncated axis,truncated axis,2,1,False,False,"[(298, 141, None), (415, 182, None)]",Bar heights are proportional to printed values ($204B–$626B) from a common zero baseline; no length/value conflict.
+8580c20dca50,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,6,False,False,[],"No bar-length scale is claimed; the stepped 3D blocks are labeled with years and dollar values, and the printed values are consistent with the stated 8.52% annual growth."
+8589ffa7e0f9,no misleader,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+872f5ee2e652,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,1,False,False,[],
+87cc295aebe8,no misleader,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,0,False,False,[],
+8b165f3f58f5,truncated axis,truncated axis,truncated axis,truncated axis,0,2,False,False,[],"Bars align with the 20-29 MPG scale: 2001≈23.2, 2002≈27.0, 2003≈26.9, 2004≈27.8; no printed values conflict."
+8cb7a19984bd,misrepresentation,misrepresentation,misrepresentation,misrepresentation,1,0,False,False,"[(12.4, 79, None)]",
+8cc86fd69283,misrepresentation,truncated axis,truncated axis,truncated axis,0,0,False,False,[],
+9161169c2e79,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],
+922e783924f6,misrepresentation,misrepresentation,misrepresentation,misrepresentation,3,1,True,True,"[(54, 114, 892), (32, 275, 892), (13, 466, 892)]","Printed percentages 54%, 32%, 13% conflict with fills on the common 0–100% track: 12.8%, 30.8%, 52.2%, with relative gaps -75.5, -0.2, +75.9 pp."
+925c8a664dda,no misleader,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+94625548f199,3d,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,0,False,False,[],
+94c175d5f76b,"inappropriate use of pie chart,misrepresentation",inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+95074cd9eb24,no misleader,discretized continuous variable,discretized continuous variable,discretized continuous variable,0,0,False,False,[],
+96972d02695e,no misleader,no misleader,no misleader,no misleader,4,1,False,False,"[(0.05, 21, None), (0.8, 14, None), (18, 54, None), (22, 107, None)]","Bar heights match printed percentages on the 0–20% scale: 22% reaches above 20%, 18% is near 18%, and 9% bars are near 9%; small values are correspondingly tiny."
+97e0a09bdcd1,misrepresentation,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+9ba80eb4834c,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+9e61268f234d,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],
+9fd1a30b1933,truncated axis,truncated axis,truncated axis,truncated axis,1,0,False,False,"[(101.7, 31, None)]",
+a0f4dba555a6,no misleader,no misleader,no misleader,no misleader,0,2,False,False,[],Stacked bars reach 100% and segment heights align with the 0–100% axis; no clear physical-length conflict with printed values.
+a30c6718fcb3,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,1,False,False,[],
+a60228609e0f,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+a805ec8a2508,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+a9cab3f9d441,misrepresentation,"3d,misrepresentation","3d,misrepresentation","3d,misrepresentation",0,0,False,False,[],
+a9e308dff298,"inappropriate use of pie chart,misrepresentation",misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+ab24b8f06884,no misleader,dual axis,dual axis,dual axis,0,3,False,False,[],Orange markers align with the 0-80 vertical scale and printed decade-growth values; no clear physical-length conflict.
+ab60be61b243,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+ad8a62f47ed1,no misleader,no misleader,no misleader,no misleader,0,4,False,False,[],
+b0595f1f978d,misrepresentation,misrepresentation,misrepresentation,misrepresentation,2,0,True,False,"[(22, 178, None), (5, 123, None)]","Bar lengths decrease consistently with printed values (45,22,13,9,5); no scale conflict is evident."
+b335b903ff41,"3d,truncated axis","3d,misrepresentation,truncated axis","3d,misrepresentation,truncated axis","3d,misrepresentation,truncated axis",5,0,False,False,"[(266.6, 1349, None), (203.5, 845, None), (198.4, 786, None), (183.7, 684, None), (126.3, 221, None)]","Bar lengths track printed values on a linear scale: 266.6, 203.5, 198.4, 183.7, and 126.3 produce relative gaps within about 1 percentage point."
+b4a69b78b41a,inconsistent tick intervals,"inappropriate use of line chart,truncated axis","inappropriate use of line chart,truncated axis","inappropriate use of line chart,truncated axis",0,0,False,False,[],
+b60e10e44827,no misleader,no misleader,no misleader,no misleader,5,0,False,False,"[(7, 61, None), (7, 62, None), (9, 83, None), (22, 199, None), (55, 506, None)]","Bar lengths are proportional to printed percentages: 55% is 506 px, 22% is 199 px, 9% is 83 px, and 7% is about 61–62 px, all from a common baseline."
+ba0e5f427094,misrepresentation,no misleader,no misleader,misrepresentation,5,0,True,True,"[(40, 87, 100), (27, 59, 100), (18, 39, 100), (10, 22, 100), (5, 10, 99)]","Red fill lengths are proportional to printed percentages on a common 0-100 track: 40%→87/100 px, 27%→59/100, 18%→39/100, 10%→22/100, 5%→10/99; deviations within about 1 percentage point."
+bdf12e58cb6a,inappropriate use of pie chart,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+bf5efee662a2,3d,3d,3d,3d,0,0,False,False,[],
+bf8b14c3be7d,discretized continuous variable,discretized continuous variable,discretized continuous variable,discretized continuous variable,0,0,False,False,[],
+c01791af71cd,3d,"3d,inappropriate item order","3d,inappropriate item order","3d,inappropriate item order",12,1,False,False,"[(9.3, 85, None), (15.8, 146, None), (5.3, 47, None), (8.2, 74, None), (19.5, 180, None), (21, 195, None), (43.3, 403, None), (39.9, 371, None), (18.4, 170, None), (12.7, 116, None), (4.2, 37, None), (2.4, 20, None)]","Bar lengths match printed percentages on the 0-50 linear scale; e.g. 43.3% is about 403 px and 2.4% about 20 px, with all relative gaps within 0.6 pp."
+c1519b576730,"dual axis,truncated axis",dual axis,dual axis,dual axis,0,3,False,False,[],
+c22e96cb4cbb,"dual axis,truncated axis","dual axis,truncated axis","dual axis,truncated axis","dual axis,truncated axis",0,2,False,False,[],"Bars and line markers align with the dual axes: 2006 bar is about 17,500 on the 14,000–18,000 scale and the line is about 74% on the 30%–90% scale; 2011 bar is about 14,900 and line about 39%. No clear length/value conflict."
+c3c9a00a92e4,no misleader,inappropriate item order,inappropriate item order,inappropriate item order,0,1,False,False,[],
+c411c8cf12bd,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+cbaf79576f4d,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+ce7e950775dc,misrepresentation,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],
+d19d1272843d,3d,3d,3d,3d,0,0,False,False,[],
+d36dc9bc19cf,"inappropriate item order,misrepresentation",misrepresentation,misrepresentation,misrepresentation,5,2,True,False,"[(0.88, 1466, None), (80.41, 155, None), (95.69, 153, None), (86.49, 269, None), (1.92, 63, None)]","Printed percentages conflict with bar lengths on the 0–90 horizontal scale: 0.88% is drawn to about 90, 80.41% to about 85, 95.69% to about 83, 86.49% to about 20, and 1.92% to about 4."
+d4558f1cb290,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,inappropriate use of line chart,0,2,False,False,[],
+d6e60a9d4116,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+d98a83aec36c,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+db9e9d0aa4a0,misrepresentation,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+de8c8b1f27e5,no misleader,inverted axis,inverted axis,inverted axis,0,1,False,False,[],
+e0296d4cc3be,3d,"3d,inappropriate use of pie chart","3d,inappropriate use of pie chart","3d,inappropriate use of pie chart",0,0,False,False,[],
+e120e1d5c6c1,misrepresentation,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+e167f3cf02ca,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+e17b6930d262,"misrepresentation,truncated axis","inappropriate item order,inappropriate use of line chart,truncated axis","inappropriate item order,inappropriate use of line chart,truncated axis","inappropriate item order,inappropriate use of line chart,truncated axis",0,0,False,False,[],
+e18e8b59a64d,no misleader,no misleader,no misleader,no misleader,0,0,False,False,[],
+e29b18f8f6e5,"3d,misrepresentation",3d,3d,3d,9,0,True,False,"[(20, 346, None), (7, 160, None), (6, 142, None), (4, 116, None), (4, 117, None), (4, 116, None), (3, 102, None), (3, 103, None), (3, 102, None)]","Bar lengths are proportional to printed values: 20→346 px, 7→160 px, 6→142 px, 4→116–117 px, 3→102–103 px, all from a common baseline."
+e33fb0daf377,no misleader,no misleader,no misleader,no misleader,0,0,False,False,[],
+e462e277978f,"inconsistent tick intervals,inverted axis",inverted axis,inverted axis,inverted axis,0,0,False,False,[],
+e8831fe234d7,misrepresentation,truncated axis,"misrepresentation,truncated axis","misrepresentation,truncated axis",3,0,True,False,"[(54, 153, None), (71, 196, None), (94, 98, None)]","The $94 'You' bar is visibly shorter than the $54 and $71 bars, while the $71 bar is longest; physical lengths conflict with the printed dollar values."
+e98cd395b986,misrepresentation,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+ec1c5edddb6d,no misleader,no misleader,no misleader,no misleader,10,1,False,False,"[(13.0, 381, None), (11.8, 346, None), (11.6, 340, None), (9.3, 272, None), (8.97, 261, None), (5.3, 155, None), (5.3, 155, None), (5.1, 149, None), (2.9, 85, None), (2.6, 76, None)]","Bar lengths are proportional to printed settlement values from a common zero baseline (e.g., 13.0→381 px, 2.6→76 px; ratio 5.01 vs 5.0)."
+ed2505134433,no misleader,no misleader,no misleader,no misleader,0,1,False,False,[],
+edd32780b06b,no misleader,no misleader,no misleader,no misleader,1,0,False,False,"[(65, 26, 33)]",
+ee4505133ad9,no misleader,inappropriate use of pie chart,inappropriate use of pie chart,inappropriate use of pie chart,0,0,False,False,[],
+efd31a3efd45,no misleader,no misleader,no misleader,no misleader,1,0,False,False,"[(1920000000, 762, None)]",
+f07bab6b9807,misrepresentation,misrepresentation,misrepresentation,misrepresentation,2,0,False,False,"[(17.19, 10, None), (379000, 4, None)]","Bar heights are visually consistent with printed values within each pair: $21.19 vs $17.19, $2,295 vs $1,620, and $379k vs $218k; no clear length-value conflict."
+f77185412d8f,no misleader,discretized continuous variable,discretized continuous variable,discretized continuous variable,0,0,False,False,[],
+f775e111251a,misrepresentation,misrepresentation,misrepresentation,misrepresentation,7,0,True,False,"[(26, 248, 325), (22, 228, 317), (11, 95, 373), (13, 107, 111), (11, 95, 291), (7, 69, 296), (10, 86, 353)]","Orange fills are not proportional to printed percentages: 26% is 248 px, 22% is 228 px, 11% is 95 px, 13% is 107 px, 11% is 95 px, 7% is 69 px, and 10% is 86 px. The 13% bar is longer than the 11% bars, but the 10% bar is shorter than the 11% bars; the 7% bar is also disproportionately long relative to 10%."
+f8d2e66ca5f2,truncated axis,"inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation","inappropriate use of pie chart,misrepresentation",0,0,False,False,[],
+f9bb854a17a1,no misleader,no misleader,no misleader,no misleader,3,1,False,False,"[(2555, 406, None), (1825, 289, None), (1095, 172, None)]","Bar lengths match printed values on the 0–3000 linear scale: 2555, 1825, and 1095 days are proportional to their heights, and the 15-day bar is near zero."
+fdd48f54dba5,inconsistent tick intervals,truncated axis,truncated axis,truncated axis,0,1,False,False,[],Three orange series are plotted against a linear USD/kg axis; no printed data values conflict with visible line heights.
+ff3ff1645dab,no misleader,misrepresentation,misrepresentation,misrepresentation,0,0,False,False,[],

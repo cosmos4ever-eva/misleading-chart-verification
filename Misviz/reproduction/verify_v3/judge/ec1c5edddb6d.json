@@ -1,0 +1,33 @@
+{
+  "key": "c6e99e103fea86ff7cb125650fdf80822feed399505fae3ba2ca2a18e775c02e",
+  "data": {
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths are proportional to printed settlement values from a common zero baseline (e.g., 13.0→381 px, 2.6→76 px; ratio 5.01 vs 5.0)."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The 1–10 row labels are evenly spaced ranks, not a numeric axis; no inconsistent tick intervals are shown."
+    },
+    "L": {
+      "status": "absent",
+      "why": "Bars start at a common zero baseline and lengths scale linearly with values; no truncated axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Rows are ranked from largest to smallest settlement, a conventional ranking layout; no inverted numeric axis."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 146,
+    "total_tokens": 2131,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1857
+  },
+  "created": 1797754498
+}

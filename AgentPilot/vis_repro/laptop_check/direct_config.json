@@ -1,0 +1,20 @@
+{
+  "stage": "direct",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+  "sha_inputs": "f1851b9f4af05a4bffbe134f60a2a03b786ff37dede1852e2974ce7d213b8419",
+  "prompts": null,
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "transformers": "4.57.3",
+  "python": "3.10.19",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "dtype": "bfloat16",
+  "attn": "sdpa",
+  "conv3d_memory_format": "channels_last_3d",
+  "sampling": false,
+  "seed": 20261225,
+  "batch": 6,
+  "max_new_tokens": 512
+}

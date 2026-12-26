@@ -1,0 +1,33 @@
+{
+  "key": "d565b3bd84318bf274d9c18fb77826a9c8b4743550cea974f67be2e20dc80d0a",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No connecting data line or vertically encoded time; the chart uses separate vertical bars on a horizontal category axis."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is grouped by console generation, and within each generation the two consoles are ordered PlayStation then Xbox; no naturally ordered numeric, rank, date, or survey-level axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks run from 0 to 170 in increments of 10 and are evenly spaced vertically; the bars align with the linear scale."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights match printed values against the common zero baseline: 102.49, 155, 24, 83.8, 84, 53.4, and 26; no magnitude-geometry conflict is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1817,
+    "completion_tokens": 176,
+    "total_tokens": 1993,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1561
+  },
+  "created": 1797772272
+}

@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "A",
+    "evidence": "January's bar reaches the dashed Average line at about 445, matching the average-band route rather than elevated or reduced."
+  },
+  "usage": {
+    "prompt_tokens": 1041,
+    "completion_tokens": 32,
+    "total_tokens": 1073,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1041
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the river-discharge dashboard for the monthly monitoring cycle and assign January to the handling route that fits its discharge position relative to the monthly average level. Base the routing decision on the reported monthly discharge figures shown in the dashboard when determining January's position relative to the monthly average benchmark.\nCandidate: {\"action\": \"A\", \"evidence\": \"January's bar is about 445, essentially at the dashed Average line (~445), so it falls in the average band rather than elevated or reduced.\"}\nEvidence: {\"values\": [[\"January\", 445], [\"February\", 385], [\"March\", 260]], \"quality\": \"estimated\", \"caveat\": \"Bar heights estimated from the 0\\u2013500 y-axis; the dashed Average line is at about 445, and January's bar appears to meet it.\"}",
+  "elapsed": 1.39,
+  "attempt": 1
+}

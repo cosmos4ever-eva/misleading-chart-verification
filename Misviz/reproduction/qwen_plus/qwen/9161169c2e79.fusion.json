@@ -1,0 +1,33 @@
+{
+  "key": "748f6f34b7838671968e6d56a112c2050a144eb2d00f0f85fcb546b52bac76c0",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects unordered categories; the chart uses overlapping histogram bars over ordered numeric word count."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The category axis is numeric word count with ordered ticks 0, 200, 400, 600, 800, 1000; no categorical scrambling is visible."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual ticks on both linear axes are evenly spaced: word count 0–1000 and number of songs 0–1200, with no conflicting physical gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Histogram bar heights align with the vertical scale; for example, the tallest green stack reaches about 1300 near 150 words, consistent with the printed 1200 tick and surrounding geometry."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1729,
+    "completion_tokens": 165,
+    "total_tokens": 1894,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1473
+  },
+  "created": 1797771675
+}

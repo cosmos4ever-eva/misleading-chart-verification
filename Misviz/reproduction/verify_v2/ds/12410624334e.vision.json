@@ -1,0 +1,21 @@
+{
+  "key": "5f8ba4188f838d601e0479bc98e3d48a1456532f6dc524356086500661d99b63",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Horizontal bars are ordered by descending printed values from France (89,253,845) to Malaysia (25,805,846); category order is a ranking, not a scrambled natural order. Bottom ticks are evenly spaced at 10,000,000 intervals from 10,000,000 to 100,000,000, with no conflicting physical gaps. Bar lengths align with the linear scale and printed values (e.g., France ends near 89M, Spain near 83M, Malaysia near 26M); flags and labels sit at bar ends without changing the common baseline. No connecting line or vertical time encoding is visible.",
+    "directive": "No numerical confirmation needed; no suspect risks found."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2396,
+    "completion_tokens": 161,
+    "total_tokens": 2557,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 2268
+  },
+  "created": 1797753990
+}

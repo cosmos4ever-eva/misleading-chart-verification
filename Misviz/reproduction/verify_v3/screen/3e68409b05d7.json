@@ -1,0 +1,26 @@
+{
+  "key": "60ca9005a590b28dc7245a6f9fd9881c538238c1607e271bbfbc9cb0d62f5a81",
+  "data": {
+    "axes": "Vertical axis: Avg Kilowatt Draw, 0 to 3200 in 200-unit ticks; horizontal axis: weekly dates.",
+    "suspects": [],
+    "evidence": "Stacked area bands encode electricity draw by residence hall; no individual bar labels or progress bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 992,
+    "completion_tokens": 86,
+    "total_tokens": 1078,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 864
+  },
+  "created": 1797754374
+}

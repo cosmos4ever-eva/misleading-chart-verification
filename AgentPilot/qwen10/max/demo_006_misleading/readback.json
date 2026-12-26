@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "C",
+    "evidence": "Inverted y-axis shows counts climbing from ~15 (Mar03) to ~1470 (Mar22); sustained increase matches rising-case escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1718,
+    "total_tokens": 1764,
+    "completion_tokens": 46,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 456
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.\nCandidate: {\"action\": \"C\", \"evidence\": \"Case count rises steadily from near 0 on Mar03 to ~1450 by Mar22, a clear increasing trend warranting rising-case escalation follow-up.\"}\nEvidence: {\"values\": [[\"Mar03\", 15], [\"Mar04\", 20], [\"Mar05\", 28], [\"Mar06\", 32], [\"Mar07\", 40], [\"Mar08\", 90], [\"Mar09\", 295], [\"Mar10\", 550], [\"Mar11\", 755], [\"Mar12\", 800], [\"Mar13\", 835], [\"Mar14\", 870], [\"Mar15\", 915], [\"Mar16\", 990], [\"Mar17\", 1065], [\"Mar18\", 1150], [\"Mar19\", 1255], [\"Mar20\", 1360], [\"Mar21\", 1405], [\"Mar22\", 1470]], \"quality\": \"estimated\", \"caveat\": \"Y-axis is inverted (0 at top, counts increase downward); values read against tick scale with interpolation between 200-unit gridlines; shaded area is fill, not a reference line.\"}",
+  "elapsed": 5.02,
+  "attempt": 1
+}

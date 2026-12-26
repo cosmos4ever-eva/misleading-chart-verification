@@ -1,0 +1,54 @@
+{
+  "rectangles": [],
+  "axes": [
+    {
+      "axis": "y",
+      "values": [
+        170.0,
+        160.0,
+        150.0,
+        140.0,
+        130.0,
+        120.0,
+        110.0,
+        100.0,
+        60.0,
+        50.0,
+        40.0,
+        30.0,
+        20.0,
+        10.0
+      ],
+      "locations": [
+        100,
+        144,
+        188,
+        233,
+        276,
+        320,
+        364,
+        407,
+        584,
+        628,
+        672,
+        716,
+        761,
+        804
+      ],
+      "unit": "",
+      "nonzero": true,
+      "reverse": false,
+      "uneven": false
+    }
+  ],
+  "size": [
+    1232,
+    682
+  ],
+  "signals": {
+    "review": false,
+    "ratio": false,
+    "track": false,
+    "axis": false
+  }
+}

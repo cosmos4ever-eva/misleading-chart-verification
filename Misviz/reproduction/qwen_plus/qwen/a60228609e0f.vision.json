@@ -1,0 +1,27 @@
+{
+  "key": "bff79ec11a63e23dc7f0720b9ef9b7928610377a3374ba024b8ad9adbba1425f",
+  "data": {
+    "axes": "Season (ordered numeric) vs Percent Of Total Words Spoken (linear measure)",
+    "suspects": [
+      "T",
+      "M"
+    ],
+    "evidence": "T: Tick marks at 10.00%, 20.00%, ..., 100.00% are evenly spaced vertically; however, the physical gap between 0.00% and 10.00% is visibly larger than between 90.00% and 100.00% (grid lines show non-uniform spacing near bottom). M: At Season 8, Michael’s area (purple) ends at ~0% but label implies non-zero contribution; Dwight’s (light pink) top edge at Season 8 is ~22% yet stacked height from baseline suggests ~25%—discrepancy between printed % values and linear stack heights. L/O not triggered: season axis is correctly ordered numeric; no unordered categories scrambled.",
+    "directive": "Measure vertical pixel distances between consecutive y-axis ticks (0–10, 10–20, ..., 90–100) to confirm linearity; extract exact y-values of layer boundaries at Seasons 1, 4, 8 to verify magnitude-label consistency."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 2184,
+    "completion_tokens": 273,
+    "total_tokens": 2457,
+    "completion_tokens_details": {
+      "text_tokens": 273
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1890,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772256
+}

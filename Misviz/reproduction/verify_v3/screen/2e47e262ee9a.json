@@ -1,0 +1,44 @@
+{
+  "key": "7e72a85dc9a5518906ad0c6599cad57ef4b198bd1575c1d6b460ace7a6c67538",
+  "data": {
+    "axes": "Percent increase; no visible scale ticks or baseline",
+    "suspects": [
+      "Two horizontal progress bars with contrasting white tracks",
+      "Pie chart labeled 7.7%"
+    ],
+    "evidence": "Printed labels 84% and 148% at the right ends of the two bars; 7.7% appears in the pie chart and money bag",
+    "directive": "axis check",
+    "direction": "h",
+    "track": true,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": [
+      [
+        84,
+        128,
+        0,
+        420,
+        800
+      ],
+      [
+        148,
+        128,
+        0,
+        750,
+        800
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 120,
+    "total_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 392
+  },
+  "created": 1797754371
+}

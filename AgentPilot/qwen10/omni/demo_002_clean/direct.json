@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "B",
+    "evidence": "April sales (~250K) are significantly below the three-month average line (350K), indicating low performance requiring review."
+  },
+  "usage": {
+    "prompt_tokens": 1364,
+    "total_tokens": 1411,
+    "completion_tokens": 47,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 102
+    },
+    "completion_tokens_details": {
+      "text_tokens": 47
+    }
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 6.79,
+  "attempt": 1
+}

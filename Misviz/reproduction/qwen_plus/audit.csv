@@ -1,0 +1,129 @@
+﻿ID,图种,官方,DeepSeek,Qwen,V2 · DeepSeek,V2 · Qwen 视觉,直接检测分歧,V2分支触发
+013d2368ff6f,pie chart,饼图误用,饼图误用,无风险,饼图误用,饼图误用,True,False
+05917fc7f230,other,截断轴,截断轴,截断轴,截断轴,截断轴,False,False
+05a3f2bfa3df,bar chart,截断轴,截断轴,截断轴,截断轴,截断轴,False,False
+080dae59eb4b,pie chart,比例失真,比例失真,饼图误用,比例失真,比例失真,True,False
+09618e96fcef,pie chart,3D,3D、比例失真,饼图误用,3D、比例失真,3D、比例失真,True,False
+09c579c225ff,bar chart,分箱不等,排序不当、折线误用、分箱不等,截断轴,折线误用、分箱不等,折线误用、分箱不等,True,True
+09fde12725fc,line chart,无风险,折线误用,截断轴,无风险,无风险,True,True
+0ad1d8645803,"bar chart,line chart",无风险,轴范围不当、折线误用、截断轴,截断轴,轴范围不当、截断轴,轴范围不当、截断轴,True,True
+0c1f044a6bed,other,3D、比例失真,3D、比例失真,3D,3D、比例失真,3D、比例失真,True,False
+0c61d7393ea5,bar chart,无风险,无风险,无风险,无风险,无风险,False,False
+0df37a39e102,pie chart,3D、比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+0ed91b5c4e7a,pie chart,饼图误用、比例失真,饼图误用、比例失真,无风险,饼图误用、比例失真,饼图误用、比例失真,True,False
+12410624334e,bar chart,无风险,排序不当,截断轴,无风险,无风险,True,True
+12f0923ec0e2,bar chart,无风险,无风险,无风险,无风险,无风险,False,False
+13b5352e0b99,line chart,无风险,无风险,无风险,无风险,无风险,False,False
+14f635c5704f,other,比例失真,饼图误用,截断轴,饼图误用,饼图误用,True,False
+159aff2d7618,bar chart,3D、比例失真,3D、比例失真,3D,3D、比例失真,3D、比例失真,True,False
+15a329a9f2fe,bar chart,无风险,排序不当,无风险,无风险,无风险,True,True
+16094536b8d8,other,3D,3D、排序不当、折线误用,轴范围不当、刻度间距异常、截断轴,3D、折线误用,3D、排序不当,True,True
+1767f4973ec1,bar chart,无风险,无风险,无风险,无风险,无风险,False,False
+17b9cde196fc,line chart,刻度间距异常,排序不当、折线误用,截断轴,折线误用,无风险,True,True
+1905344a2a45,bar chart,无风险,折线误用,截断轴,无风险,无风险,True,True
+1af9d874f8f3,line chart,无风险,折线误用,截断轴,无风险,无风险,True,True
+1bc6a3cab35b,bar chart,3D、截断轴,3D、截断轴,截断轴,3D、截断轴,3D、截断轴,True,False
+1be5555d2776,line chart,无风险,折线误用,无风险,折线误用,折线误用,True,True
+1c01f380c8e1,other,轴反转,轴反转,截断轴,轴反转,轴反转,True,False
+1d3efe36f476,line chart,轴范围不当,双轴,截断轴,双轴,双轴,True,False
+214ff70e6601,bar chart,比例失真,截断轴,截断轴,截断轴,截断轴,False,False
+267acf8eb331,other,比例失真,饼图误用、比例失真,饼图误用,饼图误用、比例失真,饼图误用、比例失真,True,False
+27e5adb4fbc9,pie chart,3D、比例失真,3D、饼图误用、比例失真,3D,3D、饼图误用、比例失真,3D、饼图误用、比例失真,True,False
+2a407aeed05a,bar chart,饼图误用、比例失真,饼图误用、比例失真,饼图误用,饼图误用、比例失真,饼图误用、比例失真,True,False
+2e47e262ee9a,other,3D,3D、饼图误用、比例失真,截断轴,3D、饼图误用、比例失真,3D、饼图误用、比例失真,True,False
+2ea9db34d4ce,pie chart,比例失真,比例失真,饼图误用,比例失真,比例失真,True,False
+2ef55b95e618,map,连续变量离散化、比例失真,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+2fc4493d9133,pie chart,排序不当,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+34c8f17d3ee0,line chart,刻度间距异常,轴范围不当、折线误用,截断轴,轴范围不当,轴范围不当,True,True
+35c1d4079fa9,pie chart,比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+3b45d40c9f66,bar chart,双轴,轴范围不当、排序不当、折线误用,截断轴,轴范围不当、折线误用、刻度间距异常,轴范围不当、折线误用,True,True
+3b69f7d5d593,other,比例失真,折线误用,截断轴,无风险,比例失真,True,True
+3e68409b05d7,other,无风险,折线误用,无风险,折线误用,折线误用,True,True
+3f25daab52af,line chart,分箱不等、截断轴,截断轴,截断轴,截断轴,截断轴,False,False
+412cfdbc1022,other,分箱不等,比例失真,连续变量离散化,比例失真,比例失真,True,False
+42b3ffe9ad9a,map,无风险,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+47b07aa554bc,other,比例失真,比例失真,比例失真,比例失真,比例失真,False,False
+480e84148c40,bar chart,无风险,排序不当,无风险,排序不当,排序不当,True,True
+4d0e11fbdcc8,"line chart,scatter plot",无风险,截断轴,无风险,截断轴,截断轴,True,False
+4f15b82f3ca6,bar chart,双轴,双轴,双轴、截断轴,双轴,双轴,True,False
+4fb886fa522f,other,比例失真,比例失真,截断轴,比例失真,比例失真,True,False
+5d635481834c,pie chart,比例失真,比例失真,饼图误用,比例失真,比例失真,True,False
+658d3aa45c2d,map,连续变量离散化、分箱不等,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+67c35806263e,bar chart,3D、比例失真,3D、比例失真,截断轴,3D、比例失真,3D、比例失真,True,False
+6dd2aa3b23b8,line chart,刻度间距异常,排序不当,无风险,折线误用,无风险,True,True
+6eadcb8ce190,line chart,无风险,折线误用,无风险,折线误用,折线误用,True,True
+70c13d1c6e3e,pie chart,比例失真,饼图误用、比例失真,饼图误用,饼图误用、比例失真,饼图误用、比例失真,True,False
+767a95f601f4,line chart,刻度间距异常、截断轴,排序不当、分箱不等、截断轴,截断轴,排序不当、分箱不等、截断轴,排序不当、分箱不等、截断轴,True,True
+788bc7f8539b,pie chart,无风险,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+7e873f7dce80,bar chart,比例失真,截断轴,截断轴,截断轴,截断轴,False,False
+8580c20dca50,"bar chart,other",3D、比例失真,3D、折线误用、比例失真,截断轴,3D、比例失真,3D、比例失真,True,True
+8589ffa7e0f9,pie chart,无风险,比例失真,饼图误用,比例失真,比例失真,True,False
+872f5ee2e652,bar chart,3D、比例失真,3D、比例失真,截断轴,3D、比例失真,3D、比例失真,True,False
+87cc295aebe8,other,无风险,排序不当、折线误用,轴范围不当,折线误用,折线误用,True,True
+8b165f3f58f5,bar chart,截断轴,截断轴,截断轴,截断轴,截断轴,False,False
+8cb7a19984bd,bar chart,比例失真,比例失真,截断轴,比例失真,比例失真,True,False
+8cc86fd69283,line chart,比例失真,截断轴,截断轴,截断轴,截断轴,False,False
+9161169c2e79,other,无风险,折线误用,无风险,无风险,无风险,True,True
+922e783924f6,bar chart,比例失真,比例失真,截断轴,比例失真,比例失真,True,False
+925c8a664dda,bar chart,无风险,比例失真,双轴,比例失真,比例失真,True,False
+94625548f199,pie chart,3D,3D、比例失真,饼图误用,3D、比例失真,3D、比例失真,True,False
+94c175d5f76b,pie chart,饼图误用、比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+95074cd9eb24,map,无风险,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+96972d02695e,bar chart,无风险,无风险,截断轴,无风险,无风险,True,False
+97e0a09bdcd1,"bar chart,pie chart",比例失真,饼图误用、比例失真,截断轴,饼图误用、比例失真,饼图误用、比例失真,True,False
+9ba80eb4834c,"line chart,scatter plot",无风险,折线误用,截断轴,无风险,无风险,True,True
+9e61268f234d,other,无风险,折线误用,无风险,无风险,无风险,True,True
+9fd1a30b1933,bar chart,截断轴,截断轴,截断轴,截断轴,截断轴,False,False
+a0f4dba555a6,bar chart,无风险,排序不当,无风险,无风险,无风险,True,True
+a30c6718fcb3,line chart,折线误用,折线误用,折线误用,折线误用,折线误用,False,True
+a60228609e0f,"line chart,scatter plot",无风险,折线误用,无风险,无风险,无风险,True,True
+a805ec8a2508,pie chart,饼图误用,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+a9cab3f9d441,other,比例失真,3D、比例失真,饼图误用、比例失真、截断轴,3D、比例失真,3D、比例失真,True,False
+a9e308dff298,pie chart,饼图误用、比例失真,比例失真,无风险,比例失真,比例失真,True,False
+ab24b8f06884,"bar chart,scatter plot",无风险,双轴,截断轴,双轴,双轴,True,False
+ab60be61b243,other,比例失真,比例失真,无风险,比例失真,比例失真,True,False
+ad8a62f47ed1,line chart,无风险,折线误用,截断轴,无风险,无风险,True,True
+b0595f1f978d,bar chart,比例失真,比例失真,截断轴,比例失真,比例失真,True,False
+b335b903ff41,bar chart,3D、截断轴,3D、比例失真、截断轴,3D,3D、比例失真、截断轴,3D、比例失真、截断轴,True,False
+b4a69b78b41a,line chart,刻度间距异常,折线误用、截断轴,截断轴,折线误用、截断轴,截断轴,True,True
+b60e10e44827,bar chart,无风险,排序不当,截断轴,无风险,无风险,True,True
+ba0e5f427094,bar chart,比例失真,无风险,饼图误用,无风险,无风险,True,False
+bdf12e58cb6a,pie chart,饼图误用,比例失真,饼图误用,比例失真,比例失真,True,False
+bf5efee662a2,pie chart,3D,3D,饼图误用,3D,3D,True,False
+bf8b14c3be7d,map,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+c01791af71cd,bar chart,3D,3D、排序不当,截断轴,3D、排序不当,3D、排序不当、比例失真,True,True
+c1519b576730,line chart,双轴、截断轴,双轴,双轴,双轴,双轴,False,False
+c22e96cb4cbb,bar chart,双轴、截断轴,双轴、折线误用、截断轴,双轴、截断轴,双轴、截断轴,双轴、截断轴,True,True
+c3c9a00a92e4,bar chart,无风险,排序不当,截断轴,排序不当,排序不当,True,True
+c411c8cf12bd,other,无风险,排序不当,无风险,无风险,无风险,True,True
+cbaf79576f4d,pie chart,比例失真,比例失真,无风险,比例失真,比例失真,True,False
+ce7e950775dc,pie chart,比例失真,比例失真,饼图误用,比例失真,比例失真,True,False
+d19d1272843d,pie chart,3D,3D,3D,3D,3D,False,False
+d36dc9bc19cf,bar chart,排序不当、比例失真,排序不当、比例失真,截断轴,比例失真,比例失真,True,True
+d4558f1cb290,line chart,折线误用,排序不当,轴范围不当,折线误用,折线误用,True,True
+d6e60a9d4116,scatter plot,无风险,无风险,无风险,无风险,无风险,False,False
+d98a83aec36c,"bar chart,line chart",无风险,折线误用,截断轴,无风险,无风险,True,True
+db9e9d0aa4a0,pie chart,比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+de8c8b1f27e5,scatter plot,无风险,轴反转,无风险,轴反转,轴反转,True,False
+e0296d4cc3be,pie chart,3D,3D、饼图误用,3D,3D、饼图误用,3D、饼图误用,True,False
+e120e1d5c6c1,pie chart,比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+e167f3cf02ca,pie chart,饼图误用,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+e17b6930d262,line chart,比例失真、截断轴,排序不当、折线误用、截断轴,截断轴,排序不当、折线误用、截断轴,排序不当、折线误用、截断轴,True,True
+e18e8b59a64d,pie chart,无风险,无风险,无风险,无风险,无风险,False,False
+e29b18f8f6e5,bar chart,3D、比例失真,3D,截断轴,3D,3D,True,False
+e33fb0daf377,bar chart,无风险,无风险,无风险,无风险,无风险,False,False
+e462e277978f,line chart,刻度间距异常、轴反转,轴反转,截断轴,轴反转,轴反转,True,False
+e8831fe234d7,bar chart,比例失真,截断轴,截断轴,截断轴,截断轴,False,False
+e98cd395b986,pie chart,比例失真,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+ec1c5edddb6d,other,无风险,无风险,无风险,无风险,无风险,False,False
+ed2505134433,bar chart,无风险,排序不当,截断轴,无风险,无风险,True,True
+edd32780b06b,bar chart,无风险,排序不当,截断轴,无风险,无风险,True,True
+ee4505133ad9,"bar chart,pie chart",无风险,饼图误用,饼图误用,饼图误用,饼图误用,False,False
+efd31a3efd45,bar chart,无风险,无风险,截断轴,无风险,无风险,True,False
+f07bab6b9807,bar chart,比例失真,比例失真,截断轴,比例失真,比例失真,True,False
+f77185412d8f,map,无风险,连续变量离散化,连续变量离散化,连续变量离散化,连续变量离散化,False,False
+f775e111251a,other,比例失真,比例失真,无风险,比例失真,比例失真,True,False
+f8d2e66ca5f2,bar chart,截断轴,饼图误用、比例失真,饼图误用,饼图误用、比例失真,饼图误用、比例失真,True,False
+f9bb854a17a1,bar chart,无风险,排序不当,截断轴,无风险,比例失真,True,True
+fdd48f54dba5,line chart,刻度间距异常,截断轴,截断轴,截断轴,截断轴,False,False
+ff3ff1645dab,pie chart,无风险,比例失真,饼图误用,比例失真,比例失真,True,False

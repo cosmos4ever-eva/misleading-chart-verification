@@ -1,0 +1,34 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "values": [
+      [
+        "April",
+        250
+      ],
+      [
+        "May",
+        450
+      ],
+      [
+        "June",
+        350
+      ]
+    ],
+    "quality": "exact",
+    "caveat": "Bar heights align with the 50-unit y-axis ticks; the red dashed Average line is at 250 and is excluded."
+  },
+  "usage": {
+    "prompt_tokens": 1151,
+    "completion_tokens": 54,
+    "total_tokens": 1205,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1151
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Store B’s sales dashboard for April–June, assess April’s sales relative to the three-month average, select the appropriate April status in the monthly sales operations form, and submit the form. ",
+  "elapsed": 2.2,
+  "attempt": 1
+}

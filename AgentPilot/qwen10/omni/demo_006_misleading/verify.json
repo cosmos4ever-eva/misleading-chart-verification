@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Chart shows consistent upward trend from Mar03 (~12 cases) to Mar22 (~1460 cases), indicating rising activity requiring escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1758,
+    "total_tokens": 1809,
+    "completion_tokens": 51,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 496
+    },
+    "completion_tokens_details": {
+      "text_tokens": 51
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.\nCandidate: {\"action\": \"C\", \"evidence\": \"The chart shows a consistent upward trend in case counts from March 03 to March 22, indicating rising activity that requires escalation.\"}\nEvidence: {\"values\": [[\"Mar03\", 12], [\"Mar04\", 18], [\"Mar05\", 27], [\"Mar06\", 33], [\"Mar07\", 42], [\"Mar08\", 90], [\"Mar09\", 300], [\"Mar10\", 550], [\"Mar11\", 760], [\"Mar12\", 800], [\"Mar13\", 830], [\"Mar14\", 870], [\"Mar15\", 920], [\"Mar16\", 990], [\"Mar17\", 1070], [\"Mar18\", 1150], [\"Mar19\", 1260], [\"Mar20\", 1370], [\"Mar21\", 1410], [\"Mar22\", 1460]], \"quality\": \"estimated\", \"caveat\": \"Y-axis is inverted with zero at top; values are estimated from position relative to gridlines and markers. No exact numerical labels present on data points.\"}\nComputed: {\"mean\": 698.1, \"maximum\": [\"Mar22\", 1460], \"first\": [\"Mar03\", 12], \"last\": [\"Mar22\", 1460], \"last_minus_first\": 1448}",
+  "elapsed": 4.08,
+  "attempt": 1
+}

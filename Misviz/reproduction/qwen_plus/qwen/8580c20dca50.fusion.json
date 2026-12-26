@@ -1,0 +1,33 @@
+{
+  "key": "3d1efbb929f4521cdc8c395fc987b43d1b6c49c65b640aa6fc40e6f7fe60c29b",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No line connects the year categories; the graphic uses discrete stacked 3D bars."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The vertical category sequence is chronological: 1954, 1964, 1974, 1984, 1994, 2004, 2014, 2024, 2034, 2044, 2054, 2064."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No value-axis tick marks are visible; the dollar values are printed on bars rather than positioned against a linear tick scale."
+    },
+    "M": {
+      "status": "high",
+      "why": "Printed values rise from $6,000 to $48,498,318 (about 8,083×), but the 2064 bar is only roughly 10× the 1954 bar's visible length; similarly $569,840 versus $206,720 is about 2.75× while the bars differ by roughly 1.5×."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2022,
+    "completion_tokens": 209,
+    "total_tokens": 2231,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1766
+  },
+  "created": 1797771667
+}

@@ -1,0 +1,87 @@
+{
+  "id": "15a329a9f2fe",
+  "key": "34c3eb053d0d5c51841834eb8193a84cae2017a2e9f920fbf4e86e182a056a1e",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "multi-panel bar charts with car photos",
+        "ticks": [
+          "1960-1970",
+          "1970-1980",
+          "1980-1990",
+          "1990-2000",
+          "2000-2010",
+          "2010-2020",
+          "2020-2030",
+          "Ford",
+          "Ferrari",
+          "Lamborghini",
+          "Porsche",
+          "Datsun",
+          "Nissan",
+          "Aston Martin",
+          "Mercedes",
+          "Toyota",
+          "BMW",
+          "Bugatti",
+          "Chevrolet",
+          "Honda",
+          "Mazda",
+          "Mclaren",
+          "Koenigsegg",
+          "Pagani",
+          "918",
+          "240z",
+          "911 GT2RS",
+          "Aventador",
+          "Chiron",
+          "Corvette",
+          "Countac",
+          "F40",
+          "GT (Ford)",
+          "LaFerrari",
+          "M1",
+          "Maybach",
+          "Mustang",
+          "NSX",
+          "RX-3",
+          "Skyline GT-R",
+          "Supra"
+        ],
+        "positions": [
+          1960,
+          1970,
+          1980,
+          1990,
+          2000,
+          2010,
+          2020
+        ],
+        "line": "categorical_x",
+        "order": "grouped_valid",
+        "evidence": "Three separate vertical bar charts are stacked on the left, with six car photographs on the right. The top chart's era categories run in chronological order from 1960-1970 through 2020-2030. The middle and bottom charts list manufacturers and models as nominal categories; their bars are not connected by lines. The middle chart is sorted by descending bar height, while the bottom chart is not sorted by height.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 1244,
+        "completion_tokens": 309,
+        "total_tokens": 1553,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1244
+      },
+      "model": "deepseek-flash",
+      "created": 1797753442
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

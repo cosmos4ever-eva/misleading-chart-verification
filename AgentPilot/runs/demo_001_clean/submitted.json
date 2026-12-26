@@ -1,0 +1,6 @@
+{
+  "direct": "C",
+  "reflect": "C",
+  "readback": "A",
+  "verify": "C"
+}

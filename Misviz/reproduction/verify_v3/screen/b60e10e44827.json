@@ -1,0 +1,69 @@
+{
+  "key": "8831341022b8a34f71e0263bf0e35a2a739f32ac2ab60fee667a9b2a69f9e842",
+  "data": {
+    "axes": "No visible axis or ticks; bars labeled with percentages of world population in 1950.",
+    "suspects": [],
+    "evidence": "Printed percentage labels above each bar encode the values.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        1,
+        88,
+        850,
+        842,
+        null
+      ],
+      [
+        7,
+        215,
+        850,
+        778,
+        null
+      ],
+      [
+        7,
+        405,
+        850,
+        778,
+        null
+      ],
+      [
+        9,
+        580,
+        850,
+        760,
+        null
+      ],
+      [
+        22,
+        750,
+        850,
+        610,
+        null
+      ],
+      [
+        55,
+        910,
+        850,
+        220,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 123,
+    "total_tokens": 735,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 484
+  },
+  "created": 1797754392
+}

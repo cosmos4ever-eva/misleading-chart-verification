@@ -1,0 +1,97 @@
+{
+  "key": "8975c5184ef5859f3a90bcf6cc918eafaadfa61fb6183ddaa3634c4d9aa5522e",
+  "data": {
+    "axes": "No visible axis or scale ticks; printed values on bars, units unspecified",
+    "suspects": [],
+    "evidence": "Printed numbers above or inside each bar encode values",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        20,
+        50,
+        1000,
+        20,
+        null
+      ],
+      [
+        7,
+        160,
+        1000,
+        530,
+        null
+      ],
+      [
+        6,
+        250,
+        1000,
+        580,
+        null
+      ],
+      [
+        4,
+        340,
+        1000,
+        650,
+        null
+      ],
+      [
+        4,
+        430,
+        1000,
+        650,
+        null
+      ],
+      [
+        4,
+        520,
+        1000,
+        650,
+        null
+      ],
+      [
+        3,
+        610,
+        1000,
+        700,
+        null
+      ],
+      [
+        3,
+        700,
+        1000,
+        700,
+        null
+      ],
+      [
+        3,
+        790,
+        1000,
+        700,
+        null
+      ],
+      [
+        3,
+        880,
+        1000,
+        700,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 466,
+    "completion_tokens": 164,
+    "total_tokens": 630,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 338
+  },
+  "created": 1797754401
+}

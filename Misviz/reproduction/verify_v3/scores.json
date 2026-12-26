@@ -1,0 +1,124 @@
+{
+  "usage": {
+    "tokens": 166945,
+    "bars": 22,
+    "axis": 55,
+    "axis_review": 22,
+    "ratio_review": 11,
+    "judged": 40
+  },
+  "V2": {
+    "metrics": [
+      84.4,
+      81.8,
+      97.6,
+      81.0,
+      43.37,
+      54.22
+    ],
+    "fp": 18,
+    "fn": 2,
+    "by_label": {
+      "misrepresentation": [
+        27,
+        10,
+        16,
+        67.5
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ]
+    }
+  },
+  "V3": {
+    "metrics": [
+      85.2,
+      82.0,
+      98.8,
+      81.8,
+      43.37,
+      54.22
+    ],
+    "fp": 18,
+    "fn": 1,
+    "by_label": {
+      "misrepresentation": [
+        30,
+        11,
+        13,
+        71.43
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ]
+    }
+  },
+  "V3+": {
+    "metrics": [
+      85.9,
+      82.2,
+      100.0,
+      82.6,
+      44.58,
+      55.42
+    ],
+    "fp": 18,
+    "fn": 0,
+    "by_label": {
+      "misrepresentation": [
+        31,
+        11,
+        12,
+        72.94
+      ],
+      "inconsistent tick intervals": [
+        0,
+        1,
+        7,
+        0.0
+      ],
+      "truncated axis": [
+        10,
+        8,
+        2,
+        66.67
+      ],
+      "inverted axis": [
+        2,
+        1,
+        0,
+        80.0
+      ]
+    }
+  }
+}

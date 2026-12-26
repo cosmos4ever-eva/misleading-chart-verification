@@ -1,0 +1,97 @@
+{
+  "key": "b0adfb5ba3616866264844565a2886eda36b0018950291abc0e64cc547cf633a",
+  "data": {
+    "axes": "Settlement in $bn; no printed scale ticks or axis line",
+    "suspects": [],
+    "evidence": "Printed values inside each horizontal bar encode settlement amounts",
+    "directive": "axis check",
+    "direction": "h",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": [
+      [
+        13.0,
+        190,
+        232,
+        590,
+        null
+      ],
+      [
+        11.8,
+        190,
+        232,
+        556,
+        null
+      ],
+      [
+        11.6,
+        190,
+        232,
+        550,
+        null
+      ],
+      [
+        9.3,
+        190,
+        232,
+        490,
+        null
+      ],
+      [
+        8.97,
+        190,
+        232,
+        478,
+        null
+      ],
+      [
+        5.3,
+        190,
+        232,
+        378,
+        null
+      ],
+      [
+        5.3,
+        190,
+        232,
+        378,
+        null
+      ],
+      [
+        5.1,
+        190,
+        232,
+        374,
+        null
+      ],
+      [
+        2.9,
+        190,
+        232,
+        314,
+        null
+      ],
+      [
+        2.6,
+        190,
+        232,
+        306,
+        null
+      ]
+    ]
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 173,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 574
+  },
+  "created": 1797754403
+}

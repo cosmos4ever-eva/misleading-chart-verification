@@ -1,0 +1,21 @@
+{
+  "key": "58a0abaf13ea03666ad753ddeb00af2c4752031a52fa55622fc5f7dd7133144d",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Vertical bars use a linear 0-900 axis with evenly spaced 100-unit ticks and a common baseline. Categories are nominal names, so no natural ordering is required. Bar heights align with the grid: Trey Parker and Matt Stone near 800, Matt Groening near 500, Hanna-Barbera near 300, John Lasseter near 100, and the remaining bars below 100. No connecting line, vertical time encoding, scrambled ordered axis, tick-gap conflict, or inconsistent magnitude label is visible.",
+    "directive": "No numerical confirmation needed; the chart shows no suspected L, O, T, or M risk."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 951,
+    "completion_tokens": 148,
+    "total_tokens": 1099,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 823
+  },
+  "created": 1797754030
+}

@@ -1,0 +1,2301 @@
+sample_id,prompt,gold_answer
+97,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+132,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1
+557,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+668,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+717,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+852,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+908,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+925,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+958,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+1055,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+1071,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+1181,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+1328,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+1408,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+1418,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+1487,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+1736,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1
+1886,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+1947,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+1948,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+1989,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+2106,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+2150,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+2208,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+2243,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1
+2344,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+2378,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+2435,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+2445,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+2543,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+2654,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+2761,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+2770,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+2781,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+2997,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+3020,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+3146,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+3184,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+3208,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+3355,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+3402,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1
+3477,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+3495,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+3577,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+3755,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+3845,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+3865,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+3885,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4009,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+4127,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+4243,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+4445,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+4553,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+4564,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4579,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4643,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4663,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4738,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+4774,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+4789,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+4977,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+5014,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+5154,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+5207,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+5231,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+5359,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+5434,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+5458,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+5751,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+5792,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+6014,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+6398,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+6475,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+6612,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+6671,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+6688,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+6690,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+6739,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+6816,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+6822,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+6825,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+6888,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+6931,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7099,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7106,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+7149,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+7203,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1
+7227,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7448,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",5
+7700,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+7740,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",3
+7789,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7834,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7889,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",2
+7907,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+7982,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+8165,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",6
+8357,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+8427,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",7
+8504,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question: How would you describe the overall trend of the line?
+
+Answer Options:
+1. Strong Decrease: A large and steep overall decline, spanning 75% to 100% of the Y-axis range.
+2. Moderate Decrease: A noticeable downward trend, covering from 25% to less than 75% of the Y-axis range.
+3. Slight Decrease: A gentle overall decline, changing by less than 25% of the Y-axis range.
+4. No Clear Trend: Little to no net change across the chart.
+5. Slight Increase: A gentle overall rise, changing by less than 25% of the Y-axis range.
+6. Moderate Increase: A noticeable upward trend, covering from 25% to less than 75% of the Y-axis range.
+7. Strong Increase: A large and steep overall rise, spanning 75% to 100% of the Y-axis range.",1

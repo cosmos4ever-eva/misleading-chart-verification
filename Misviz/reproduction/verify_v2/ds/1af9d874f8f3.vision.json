@@ -1,0 +1,21 @@
+{
+  "key": "339d15451ad633d9bab49d6ddabe7c856240fe4d31ab81fd9675fe4b3e8cbbd2",
+  "data": {
+    "axes": "time (years 1980–2010) vs percentage (0%–70%)",
+    "suspects": [],
+    "evidence": "L: colored lines connect ordered time points, not unordered categories; no vertical time encoding. O: horizontal axis is chronological 1980, 1990, 2000, 2010; no categorical axis to scramble. T: y-axis ticks 0%–70% are evenly spaced at 10% intervals, matching physical gaps; x-axis decade ticks are evenly spaced. M: no magnitude labels on marks; line heights align with the percentage grid (e.g., Online near 67% at 2010, Through friends near 30% around 1990).",
+    "directive": "No numerical confirmation needed; no risk identified."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1641,
+    "completion_tokens": 162,
+    "total_tokens": 1803,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1513
+  },
+  "created": 1797753996
+}

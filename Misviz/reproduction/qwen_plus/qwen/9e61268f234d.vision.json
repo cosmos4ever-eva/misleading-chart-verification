@@ -1,0 +1,24 @@
+{
+  "key": "486ef8a2bb3fb74d89854c2fb838e4e3d9f578da7257ab1d8f844ab3417ee91f",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "X-axis shows years (1950, 1960, 1970, 1980, 1990, 2000, 2010) with equal spacing → linear time axis, not scrambled (O no). Y-axis ticks at 0%, 25%, 50%, 75%, 100% with proportional vertical gaps → tick spacing matches value differences (T no). No area fills or bars—only lines; magnitude labels (percentages) match line heights relative to baseline (M no). Lines connect ordered time points; no unordered categories linked (L no). All visible marks consistent with standard line chart.",
+    "directive": "None—no risk evidence found; all four risks ruled out by visible tick/label geometry."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1039,
+    "completion_tokens": 197,
+    "total_tokens": 1236,
+    "completion_tokens_details": {
+      "text_tokens": 197
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 745,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772249
+}

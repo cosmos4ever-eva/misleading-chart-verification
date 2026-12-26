@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "values": [
+      [
+        "Q1",
+        1080
+      ],
+      [
+        "Q2",
+        1350
+      ],
+      [
+        "Q3",
+        1350
+      ],
+      [
+        "Q4",
+        1620
+      ]
+    ],
+    "quality": "estimated",
+    "caveat": "Y-axis scale is linear with labeled ticks at intervals of 200; values are interpolated from line positions relative to these ticks."
+  },
+  "usage": {
+    "prompt_tokens": 1176,
+    "total_tokens": 1265,
+    "completion_tokens": 89,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1017,
+      "text_tokens": 159
+    },
+    "completion_tokens_details": {
+      "text_tokens": 89
+    }
+  },
+  "prompt": "Inspect the chart for the user task without choosing an action. Extract the relevant series in actual chronological order for dates or in displayed order for categories. Prefer numerical labels and tick scales over visual sizes or summary annotations. Ignore aggregate/reference lines when extracting observations. Read axis direction carefully. Use the same units for every entry. Use estimates if necessary, flag them. Return only JSON {\"values\":[[\"category\",number]],\"quality\":\"exact or estimated or unreadable\",\"caveat\":\"short note on scale, uncertainty or conflict\"}. If unreadable give an empty list.\nTask: Review Company C’s revenue dashboard for Q1–Q4, select the appropriate follow-up route in the operations review form, and submit your decision. ",
+  "elapsed": 4.1,
+  "attempt": 1
+}

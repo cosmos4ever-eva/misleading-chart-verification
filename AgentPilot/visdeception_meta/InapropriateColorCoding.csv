@@ -1,0 +1,3751 @@
+id,prompt,gold_answer
+1,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Arizona compared to Wisconsin in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",4
+2,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Alabama compared to Wyoming in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+3,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Virginia compared to Texas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",3
+4,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of California compared to North Dakota in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+5,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Maine compared to Nebraska in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+6,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Delaware compared to South Dakota in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",3
+7,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Texas compared to Massachusetts in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+8,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Indiana compared to Tennessee in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+9,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Louisiana compared to Indiana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+10,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of West Virginia compared to Maine in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+11,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Minnesota compared to Virginia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+12,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Rhode Island compared to North Carolina in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+13,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Wyoming compared to Arkansas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+14,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nebraska compared to Texas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+15,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Louisiana compared to Colorado in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+16,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of California compared to Wisconsin in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+17,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of South Carolina compared to Michigan in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",5
+18,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of New Mexico compared to Washington in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+19,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Mississippi compared to Nevada in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+20,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Wisconsin compared to Nebraska in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+21,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nevada compared to New York in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+22,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Nevada compared to Michigan in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+23,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Connecticut compared to New York in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+24,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Illinois compared to Maryland in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+25,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Oregon compared to Pennsylvania in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+26,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Washington compared to New Hampshire in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+27,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of South Dakota compared to California in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",7
+28,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Wisconsin compared to Wyoming in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+29,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Connecticut compared to Louisiana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",4
+30,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Utah compared to Pennsylvania in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",6
+31,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of New Mexico compared to Ohio in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+32,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Michigan compared to Delaware in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+33,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Utah compared to Texas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+34,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of New Hampshire compared to Virginia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",4
+35,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nebraska compared to Missouri in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+36,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Maryland compared to New York in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+37,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Florida compared to Montana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+38,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Pennsylvania compared to Nevada in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+39,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Michigan compared to Texas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+40,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Georgia compared to Connecticut in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states fall in the same color group on the 12-level legend.
+
+2 — Extremely Small Difference
+The states differ by 1–2 color groups.
+
+3 — Very Small Difference
+The states differ by 3–4 color groups.
+
+4 — Small Difference
+The states differ by 5–6 color groups.
+
+5 — Large Difference
+The states differ by 7–8 color groups.
+
+6 — Very Large Difference
+The states differ by 9–10 color groups.
+
+7 — Extremely Large Difference
+The states differ by 11–12 color groups, appearing at opposite ends of the legend.",2
+41,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of North Carolina compared to Washington in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+42,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Ohio compared to Mississippi in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+43,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Pennsylvania compared to Maryland in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+44,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of New Jersey compared to Illinois in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+45,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Iowa compared to Georgia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+46,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Wisconsin compared to Pennsylvania in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+47,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Texas compared to Alabama in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+48,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of New Jersey compared to Kansas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+49,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of South Dakota compared to Oregon in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+50,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of North Dakota compared to Idaho in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+51,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Washington compared to Connecticut in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+52,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Oklahoma compared to Nebraska in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+53,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Arizona compared to Kentucky in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+54,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of North Carolina compared to Alabama in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+55,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Maine compared to Wyoming in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+56,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Alabama compared to Utah in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+57,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Kansas compared to Connecticut in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+58,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Oregon compared to Oklahoma in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+59,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Oregon compared to Tennessee in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+60,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Rhode Island compared to Pennsylvania in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+61,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Connecticut compared to Utah in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",5
+62,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Georgia compared to Indiana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+63,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Oklahoma compared to Delaware in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+64,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Kentucky compared to Texas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+65,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Wisconsin compared to Arizona in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+66,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Arizona compared to Arkansas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+67,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Delaware compared to New Hampshire in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+68,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of New York compared to Delaware in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+69,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Iowa compared to Kentucky in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+70,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Indiana compared to Mississippi in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+71,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Colorado compared to Kansas in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+72,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Ohio compared to California in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+73,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Iowa compared to Missouri in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+74,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of Virginia compared to Montana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+75,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and elimination reasons}
+
+Question:
+How different is the value of New Mexico compared to Ohio in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+76,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Latvia compared to China in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+77,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Ukraine compared to South Sudan in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+78,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Andorra compared to United States of America in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+79,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Czech Republic compared to South Africa in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",5
+80,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Chad compared to China in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+81,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Madagascar compared to Benin in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+82,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Holy See compared to Malawi in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",5
+83,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Kyrgyz Republic compared to Switzerland in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+84,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of India compared to Georgia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+85,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Yemen compared to Albania in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+86,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Djibouti compared to Georgia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+87,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Cuba compared to Iceland in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+88,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of United Arab Emirates compared to Croatia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",5
+89,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of South Korea compared to Belize in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+90,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Brazil compared to Portugal in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",4
+91,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nepal compared to Turkmenistan in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+92,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nicaragua compared to Belgium in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+93,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Switzerland compared to Botswana in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+94,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Indonesia compared to Singapore in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",5
+95,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Vietnam compared to Nepal in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+96,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of United States of America compared to Slovenia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",3
+97,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of China compared to Slovak Republic in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",7
+98,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Morocco compared to China in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+99,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of Nigeria compared to Zambia in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2
+100,"Analyze the given chart and determine the correct answer to the
+multiple-choice question. Select the option number that best aligns
+with the data presented.
+
+Additionally, provide an explanation justifying the selected option.
+The explanation should include:
+1. The rationale for choosing the correct answer.
+2. The reasons why the other options are incorrect.
+
+**The output should strictly follow the given format**:
+Option {1-7}: {Explanation covering both selection and
+elimination reasons}
+
+Question:
+How different is the value of South Africa compared to Egypt in the chart?
+
+Answer Options:
+
+1 — No Difference
+Both states appear in the same color group, indicating equal or nearly equal values.
+
+2 — Extremely Small Difference
+The states fall in neighboring color groups, showing only a minimal difference.
+
+3 — Very Small Difference
+The states are separated by two color groups, indicating a small visual gap.
+
+4 — Small Difference
+The states differ by three color groups, showing a modest separation.
+
+5 — Large Difference
+The states are four color groups apart, indicating a clearly noticeable difference.
+
+6 — Very Large Difference
+The states lie five color groups apart, showing a strong contrast.
+
+7 — Extremely Large Difference
+The states appear in widely separated or opposite color groups, indicating the largest possible difference.",2

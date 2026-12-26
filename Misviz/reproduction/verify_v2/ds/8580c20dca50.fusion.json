@@ -1,0 +1,33 @@
+{
+  "key": "1e3111238f5ce7eb07dd2bd080b80258909946bf979759036e51364101200e2c",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "The years are shown as separate stacked blocks, not connected by a data line, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year labels run chronologically from 1954 to 2064 in ten-year steps; no categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "There is no numeric value axis with ticks; the year labels are evenly spaced and the dollar values are annotations."
+    },
+    "M": {
+      "status": "high",
+      "why": "The printed values rise from $6,000 to $48,498,318, but the stacked block heights remain nearly uniform, so geometric size does not scale with the magnitude labels."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1711,
+    "completion_tokens": 185,
+    "total_tokens": 1896,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1455
+  },
+  "created": 1797754012
+}

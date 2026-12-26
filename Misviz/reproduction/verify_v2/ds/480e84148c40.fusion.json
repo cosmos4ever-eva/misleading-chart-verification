@@ -1,0 +1,33 @@
+{
+  "key": "18e12a6baf0c4c9351ae97883465e03b0a531d4b0a27c9789815d4d12cb69e1c",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "Five separate vertical bars have no connecting line, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The frequency categories run Everytime, Almost Everytime, Sometimes, Once or Twice, Never, which is a natural descending order; the bar heights need not be monotonic."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual horizontal ticks run 0.00% to 45.00% in even 5.00% steps, with matching even vertical spacing."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar heights from the 0.00% baseline match the printed values: 11.20%, 32.50%, 29.00%, 20.70%, and 6.50%."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1500,
+    "completion_tokens": 164,
+    "total_tokens": 1664,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1244
+  },
+  "created": 1797754006
+}

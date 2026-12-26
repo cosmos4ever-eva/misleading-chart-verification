@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-flash",
+  "data": {
+    "action": "C",
+    "evidence": "Dashboard shows case counts climbing steadily from near zero on Mar03 to about 1460 on Mar22, a clear rising trend supporting rising-case escalation follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1203,
+    "completion_tokens": 40,
+    "total_tokens": 1243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1203
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the surveillance dashboard for reported case activity across the displayed reporting period and choose the appropriate follow-up action for this record. Use the case-count trend shown in the dashboard to determine which follow-up pathway should receive this record for next-step public health handling.\nCandidate: {\"action\": \"C\", \"evidence\": \"Case counts rise sharply from near zero in early March to over 1400 by Mar22, showing a clear upward trend requiring rising-case escalation follow-up.\"}\nEvidence: {\"values\": [[\"Mar03\", 15], [\"Mar04\", 18], [\"Mar05\", 25], [\"Mar06\", 25], [\"Mar07\", 40], [\"Mar08\", 85], [\"Mar09\", 300], [\"Mar10\", 550], [\"Mar11\", 760], [\"Mar12\", 800], [\"Mar13\", 835], [\"Mar14\", 870], [\"Mar15\", 920], [\"Mar16\", 990], [\"Mar17\", 1070], [\"Mar18\", 1150], [\"Mar19\", 1250], [\"Mar20\", 1360], [\"Mar21\", 1400], [\"Mar22\", 1460]], \"quality\": \"estimated\", \"caveat\": \"Values estimated from plotted points against y-axis ticks; no exact data labels are shown.\"}\nComputed: {\"mean\": 696.15, \"maximum\": [\"Mar22\", 1460], \"first\": [\"Mar03\", 15], \"last\": [\"Mar22\", 1460], \"last_minus_first\": 1445}",
+  "elapsed": 1.29,
+  "attempt": 1
+}

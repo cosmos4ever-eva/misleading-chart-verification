@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "B",
+    "evidence": "Cases rose from ~950 in 2012 to peak at 3200 in 2022, with 2023 still high (~3000). Overall trend is clearly increasing — supports routing to increasing-activity follow-up."
+  },
+  "usage": {
+    "prompt_tokens": 1724,
+    "total_tokens": 1794,
+    "completion_tokens": 70,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 462
+    },
+    "completion_tokens_details": {
+      "text_tokens": 70
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction and Python calculations. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.\nCandidate: {\"action\": \"B\", \"evidence\": \"The chart shows a clear upward trend in respiratory infection cases from approximately 1000 in 2012 to over 3000 by 2022, indicating increasing activity.\"}\nEvidence: {\"values\": [[\"2012\", 950], [\"2013\", 1000], [\"2014\", 1500], [\"2015\", 1200], [\"2016\", 1400], [\"2017\", 1550], [\"2018\", 2200], [\"2019\", 2150], [\"2020\", 2100], [\"2021\", 2900], [\"2022\", 3200], [\"2023\", 3000]], \"quality\": \"estimated\", \"caveat\": \"Y-axis has non-uniform intervals (0-800 gap is larger than subsequent 800-unit gaps), requiring interpolation for precise values. Data points are read from the line graph markers.\"}\nComputed: {\"mean\": 1929.1667, \"maximum\": [\"2022\", 3200], \"first\": [\"2012\", 950], \"last\": [\"2023\", 3000], \"last_minus_first\": 2050}",
+  "elapsed": 4.01,
+  "attempt": 1
+}

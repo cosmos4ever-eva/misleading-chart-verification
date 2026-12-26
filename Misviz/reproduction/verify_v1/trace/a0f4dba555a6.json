@@ -1,0 +1,51 @@
+{
+  "id": "a0f4dba555a6",
+  "key": "a0dd167ba96a4b92ab02cf5687c364e10c6100cbb08fdcdd44ba2a36db1dde92",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "100% stacked bar chart",
+        "ticks": [
+          "$10k",
+          "$100K",
+          "$1M",
+          "$10M",
+          "$100M",
+          "$1B+"
+        ],
+        "positions": [
+          10000,
+          100000,
+          1000000,
+          10000000,
+          100000000,
+          1000000000
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Six vertical stacked bars are arranged left to right by increasing net-worth labels from $10k to $1B+, with the y-axis showing 0% to 100% of assets. The bars are discrete categories rather than connected data lines.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 438,
+        "completion_tokens": 132,
+        "total_tokens": 570,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 438
+      },
+      "model": "deepseek-flash",
+      "created": 1797753452
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

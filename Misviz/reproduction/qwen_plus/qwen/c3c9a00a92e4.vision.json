@@ -1,0 +1,26 @@
+{
+  "key": "f275c4d4e1b72171fda6da18927fae849e75c58d69d472a542721724f8fca8a6",
+  "data": {
+    "axes": "category vs measure, actual labels: ['PlayStation (original)', 'PlayStation 2', 'Xbox (original)', 'PlayStation 3', 'Xbox 360', 'PlayStation 4', 'Xbox One'] with generation groupings below",
+    "suspects": [
+      "O"
+    ],
+    "evidence": "Category axis orders consoles by generation but within each generation, consoles are not sorted by release date or sales: e.g., 5th gen: PlayStation (original) before Xbox (original) — correct chronologically; 6th gen: PlayStation 2 before Xbox (original) — correct; 7th gen: PlayStation 3 (Nov 2006) before Xbox 360 (Nov 2005) — *scrambled*, since Xbox 360 released earlier; 8th gen: PlayStation 4 (Nov 2013) before Xbox One (Nov 2013) — same month, but PS4 launched 2 days earlier globally, so ordering may be acceptable; however, the 7th-gen pair violates natural chronological order. No L (no line), no T (axis ticks at 0,10,...170 match physical spacing), no M (bar heights match labeled values: 102.49→~102.5, 155→155, 24→24, 83.8→~84, 84→84, 53.4→~53.4, 26→26).",
+    "directive": "Confirm exact release dates of PlayStation 3 (Nov 11, 2006, JP) and Xbox 360 (Nov 22, 2005, NA) to verify chronological scrambling in 7th-gen category order."
+  },
+  "model": "qwen3-vl-plus",
+  "usage": {
+    "prompt_tokens": 1818,
+    "completion_tokens": 403,
+    "total_tokens": 2221,
+    "completion_tokens_details": {
+      "text_tokens": 403
+    },
+    "prompt_tokens_details": {
+      "image_tokens": 1524,
+      "text_tokens": 294,
+      "cached_tokens": 0
+    }
+  },
+  "created": 1797772272
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-max",
+  "returned": "qwen4-max",
+  "data": {
+    "action": "B",
+    "evidence": "Despite the 'Falling' title, plotted cases rise overall from ~900 (2012) to ~3200 (2022), ending ~2900 (2023); the dominant pattern is increasing activity."
+  },
+  "usage": {
+    "prompt_tokens": 1376,
+    "total_tokens": 1440,
+    "completion_tokens": 64,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 114
+    },
+    "completion_tokens_details": {}
+  },
+  "prompt": "You operate this dashboard. Follow the user's task, choose the single best available action to submit. Return only a JSON object {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review the respiratory infection surveillance dashboard and select the operational route that best fits the overall case pattern for this record. Use the dashboard as the evidence source for selecting the appropriate respiratory infection surveillance follow-up route.",
+  "elapsed": 5.45,
+  "attempt": 1
+}

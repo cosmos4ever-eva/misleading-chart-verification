@@ -1,0 +1,26 @@
+{
+  "key": "4e6a9f7c5abb0aaae354d916e2028aff7cd8bd06e423150e1d42602baf50a7b2",
+  "data": {
+    "axes": "No numeric axis or scale ticks; infographic uses pie-like circles and a stepped arrow.",
+    "suspects": [],
+    "evidence": "Printed dollar amounts ($4.9 billion, $3.6 billion, $232 billion) and counts are annotations, not bar-length encodings.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "unknown",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 90,
+    "total_tokens": 980,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 762
+  },
+  "created": 1797754366
+}

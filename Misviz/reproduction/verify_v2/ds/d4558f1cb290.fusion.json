@@ -1,0 +1,33 @@
+{
+  "key": "6c738e5e91c2c3665be9025ce9f31f873f68a977843df7b377019a53ddfb0df0",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Three series (Day 1, Day 7, Day 30) are connected by lines across nominal country categories such as Argentina, Australia, Bangladesh, Brazil, and Canada; the countries are not an ordered progression."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The country axis is alphabetical (Argentina through Vietnam), which is appropriate for nominal categories; no naturally ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "The y-axis ticks 0%, 10%, 20%, 30%, and 40% are evenly spaced on a linear scale, matching their physical gaps."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Printed labels align with marker heights relative to the 0% baseline, e.g., Day 1 Argentina 28.8% near 30% and Day 30 Argentina 2.7% near 0%; no magnitude-geometry conflict is evident."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1878,
+    "completion_tokens": 194,
+    "total_tokens": 2072,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1622
+  },
+  "created": 1797754027
+}

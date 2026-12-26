@@ -1,0 +1,26 @@
+{
+  "key": "48e7599a03e5a08cbb7a7a912c483193214113a9872f3f4568418b6696d04511",
+  "data": {
+    "axes": "Logarithmic y-axis from 1 to 10000; x-axis shows dates.",
+    "suspects": [],
+    "evidence": "Line endpoints labeled with city names and values: Curitiba 364, Londrina (no value), Foz do Iguaçu 113, Cascavel 73.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "nonzero",
+    "baselineValue": 1,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 94,
+    "total_tokens": 908,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 686
+  },
+  "created": 1797754373
+}

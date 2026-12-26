@@ -1,0 +1,26 @@
+{
+  "key": "4640ae194fa62da1ae9be7e85278eb512e9d4ae4f1f79c36c8248da8a62f4a6d",
+  "data": {
+    "axes": "Cost of Living (expatriate) x-axis 100-250; Quality of life (reverse) y-axis 0-200",
+    "suspects": [],
+    "evidence": "Scatter points labeled by city; no numeric bar labels or progress bars",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 870,
+    "completion_tokens": 83,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 742
+  },
+  "created": 1797754399
+}

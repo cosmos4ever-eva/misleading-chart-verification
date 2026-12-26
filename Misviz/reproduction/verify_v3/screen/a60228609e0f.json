@@ -1,0 +1,26 @@
+{
+  "key": "becc784fda5893f23e5029875438c00dfe874c1bb51d7737e967c45b6b6570e2",
+  "data": {
+    "axes": "Vertical percentage scale 0.00% to 100.00% in 10% ticks; horizontal seasons 1-9.",
+    "suspects": [],
+    "evidence": "Stacked area chart; no individual bar labels or horizontal/vertical bars.",
+    "directive": "axis check",
+    "direction": "none",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 83,
+    "total_tokens": 999,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 788
+  },
+  "created": 1797754389
+}

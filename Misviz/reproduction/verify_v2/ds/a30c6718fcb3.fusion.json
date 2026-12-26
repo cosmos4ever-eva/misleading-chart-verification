@@ -1,0 +1,33 @@
+{
+  "key": "b30a09d38ac3642e5b25c10dd507a6e1968e368cf5175db6a74757d849fa5155",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Blue, orange, and gray lines connect the unordered genre categories Role-Playing Games, Action, and Shooter; the vertical axis is percentage, not time."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Genre categories are nominal and need no natural ordering; no ordered categorical axis is scrambled."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual 0%–60% ticks are evenly spaced and align with the linear vertical axis; no tick-gap conflict is visible."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Marker heights match the percentage scale and printed values; no magnitude-label versus geometry conflict is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 963,
+    "completion_tokens": 135,
+    "total_tokens": 1098,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 707
+  },
+  "created": 1797754017
+}

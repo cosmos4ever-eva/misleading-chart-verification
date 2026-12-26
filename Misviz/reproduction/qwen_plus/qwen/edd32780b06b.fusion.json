@@ -1,0 +1,33 @@
+{
+  "key": "0784019540dfece08304d162bf2f56734601b6828bdfe8cb6e551a39708cb135",
+  "data": {
+    "L": {
+      "status": "absent",
+      "why": "No data line connects categories; all marks are horizontal stacked bars, and time is not encoded vertically."
+    },
+    "O": {
+      "status": "absent",
+      "why": "Category axes follow natural orders: Sex (Male, Female), Race (White, Black, Hispanic/Latino, Asian, Other), Education (High school or less through Postgraduate study), and Income (Under $30,000 through $250,000 or more)."
+    },
+    "T": {
+      "status": "absent",
+      "why": "No numeric value axis with tick marks is shown; percentages are printed inside bars, so there are no tick gaps to compare."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Bar lengths match printed percentages relative to the common full-width baseline: e.g. Income $30,000–$49,999 blue 51% is slightly longer than red 42%, and Education College graduate blue 49% is slightly longer than red 45%; no magnitude-label conflict is visible."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 200,
+    "total_tokens": 2168,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1712
+  },
+  "created": 1797772296
+}

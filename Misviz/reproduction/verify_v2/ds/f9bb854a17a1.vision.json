@@ -1,0 +1,21 @@
+{
+  "key": "69f869dfbe42b95745bc26095867f11e655f676ad721bba9321f8a20248f083e",
+  "data": {
+    "axes": "category vs measure, actual labels",
+    "suspects": [],
+    "evidence": "Vertical bars for nominal countries (Canada, United States, United Kingdom, China) on a linear 0–3000 axis with ticks every 500. Bar heights align with printed values 2555, 1825, 1095, and 15; no connecting line, ordered-axis scrambling, tick-gap conflict, or label-size mismatch is visible.",
+    "directive": "No numerical confirmation needed; values and axis spacing are consistent."
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 1408,
+    "completion_tokens": 108,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 1280
+  },
+  "created": 1797754032
+}

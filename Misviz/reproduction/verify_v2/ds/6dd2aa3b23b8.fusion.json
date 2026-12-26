@@ -1,0 +1,33 @@
+{
+  "key": "acec4e2ca48f01f49cbf0eca03e40788df88ec98f7400d12648d7046d91fc822",
+  "data": {
+    "L": {
+      "status": "high",
+      "why": "Blue and orange lines connect year categories 1935, 1959, 1961, 1967, 1983, 1999, 2003, 2010, 2018 at nearly equal horizontal spacing despite unequal time gaps (e.g., 24 years between 1935 and 1959 versus 2 years between 1959 and 1961)."
+    },
+    "O": {
+      "status": "absent",
+      "why": "The year categories are in chronological order from 1935 through 2018; uneven time gaps are not scrambling."
+    },
+    "T": {
+      "status": "absent",
+      "why": "Actual y-axis ticks run 0% to 100% in 10% increments and are evenly spaced, consistent with the linear scale."
+    },
+    "M": {
+      "status": "absent",
+      "why": "Printed point labels match plotted heights against the gridlines, e.g., 50% at the 50% line, 89% near 90%, and 11% near 10%."
+    }
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2311,
+    "completion_tokens": 210,
+    "total_tokens": 2521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 2055
+  },
+  "created": 1797754007
+}

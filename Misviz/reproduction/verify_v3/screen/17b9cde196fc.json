@@ -1,0 +1,26 @@
+{
+  "key": "1294935d5010554a8e68e3df277d39ce866908a9bd8257d84701b34bfa7f86da",
+  "data": {
+    "axes": "Vertical scale 0 to 15, with 0 and 15 labeled; values are percentages.",
+    "suspects": [],
+    "evidence": "Green line connects points for years 1998–2019; printed values below are 6.7, 6.4, 8.6, 11.9, 8.1, 12.1, 8.4, 10.7, 8.9, and 22.0.",
+    "directive": "axis check",
+    "direction": "v",
+    "track": false,
+    "zero": "zero",
+    "baselineValue": 0,
+    "bars": []
+  },
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 129,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 622
+  },
+  "created": 1797754368
+}

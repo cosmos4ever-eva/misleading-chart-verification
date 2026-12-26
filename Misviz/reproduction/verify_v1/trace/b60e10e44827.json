@@ -1,0 +1,51 @@
+{
+  "id": "b60e10e44827",
+  "key": "7c665b70ef1fda5190684929dc4d642e8e78b88d341ac5fde75417a815984045",
+  "before": [
+    "inappropriate item order"
+  ],
+  "views": [
+    {
+      "data": {
+        "chart": "bar chart",
+        "ticks": [
+          "OCEANIA",
+          "LATIN AMERICA",
+          "NORTH AMERICA",
+          "AFRICA",
+          "EUROPE",
+          "ASIA"
+        ],
+        "positions": [
+          1,
+          7,
+          7,
+          9,
+          22,
+          55
+        ],
+        "line": "categorical_x",
+        "order": "monotone",
+        "evidence": "Six vertical bars are arranged left to right by region, with percentage labels 1%, 7%, 7%, 9%, 22%, and 55%; bar heights increase monotonically, with a tie between Latin America and North America.",
+        "crop": "none"
+      },
+      "usage": {
+        "prompt_tokens": 600,
+        "completion_tokens": 123,
+        "total_tokens": 723,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 600
+      },
+      "model": "deepseek-flash",
+      "created": 1797753455
+    }
+  ],
+  "sequence": "monotone",
+  "removed": [
+    "inappropriate item order"
+  ],
+  "after": []
+}

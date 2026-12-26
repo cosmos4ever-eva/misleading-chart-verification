@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.8-omni-flash",
+  "returned": "qwen3.8-omni-flash",
+  "data": {
+    "action": "C",
+    "evidence": "July bar reaches 200 on y-axis, visibly below the orange dashed average line at ~300. This confirms low visitor volume relative to three-month mean."
+  },
+  "usage": {
+    "prompt_tokens": 1508,
+    "total_tokens": 1553,
+    "completion_tokens": 45,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1262,
+      "text_tokens": 246
+    },
+    "completion_tokens_details": {
+      "text_tokens": 45
+    }
+  },
+  "prompt": "Before submitting, verify the candidate using the dashboard, an independent visual extraction. They may contain reading errors. Check the task criterion and scope. Resolve conflicts using visible evidence; don't change a supported answer just because you are checking. Return only JSON {\"action\":\"A or B or C\",\"evidence\":\"brief observable reason up to 35 words\"}.\nTask: Review Museum C’s visitor dashboard for July–September, assess July’s visitor count relative to the three-month average, select the appropriate July status in the monthly tourism operations form, and submit the form. \nCandidate: {\"action\": \"C\", \"evidence\": \"July has 200 visitors, below the three-month average of ~300 (dashed line), indicating low visitor volume requiring review.\"}\nEvidence: {\"values\": [[\"July\", 200], [\"August\", 400], [\"September\", 300]], \"quality\": \"exact\", \"caveat\": \"Visitor counts read directly from bar heights against y-axis; orange dashed line indicates three-month average (approx. 300) but ignored per instructions.\"}",
+  "elapsed": 4.83,
+  "attempt": 1
+}
